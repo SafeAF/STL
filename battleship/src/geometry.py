@@ -65,6 +65,13 @@ def union(base,*others):
 
 def cut(base,other): return boolean(base,other,'DIFFERENCE')
 
+def bevel_edges(ob,width=.4):
+    activate(ob)
+    mod=ob.modifiers.new('Armor edge easing','BEVEL');mod.width=width;mod.segments=2
+    mod.limit_method='ANGLE';mod.angle_limit=.2
+    bpy.ops.object.modifier_apply(modifier=mod.name)
+    return ob
+
 def shift(ob, offset):
     for v in ob.data.vertices:v.co+=Vector(offset)
     return ob

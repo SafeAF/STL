@@ -11,5 +11,5 @@
   "layer_height_mm": 0.16,
   "main_stations_mm": [145, 231, 575],
   "funnel_stations_mm": [365, 417],
-  "render_samples": 64
+  "render_samples": 96
 }

@@ -4,7 +4,7 @@ from pathlib import Path
 from mathutils import Vector
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'src'))
-from geometry import box,cylinder,loft,union,cut,shift,finalize,export_stl,rod_between
+from geometry import box,cylinder,loft,union,cut,shift,finalize,export_stl,rod_between,bevel_edges
 from studio import setup,render_views,material,wood
 
 def run():
@@ -47,8 +47,19 @@ def run():
         if deck:
             bpy.context.view_layer.update()
             coords=[ob.matrix_world@Vector(p) for p in ob.bound_box]
+            # Convex perimeter of the actual base-contact vertices, including bevels.
+            pts=sorted({(round((ob.matrix_world@v.co).x,5),round((ob.matrix_world@v.co).y,5)) for v in ob.data.vertices if abs(v.co.z)<.001})
+            def cross(o,a,b):return (a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0])
+            lower=[];upper=[]
+            for p in pts:
+                while len(lower)>=2 and cross(lower[-2],lower[-1],p)<=0:lower.pop()
+                lower.append(p)
+            for p in reversed(pts):
+                while len(upper)>=2 and cross(upper[-2],upper[-1],p)<=0:upper.pop()
+                upper.append(p)
             mounts.append(dict(id=id,part=name,x=pos[0],y=pos[1],
                 footprint_mm=[min(v.x for v in coords),min(v.y for v in coords),max(v.x for v in coords),max(v.y for v in coords)],
+                base_perimeter_mm=lower[:-1]+upper[:-1],
                 drills_mm=drills or []))
         return ob
 
@@ -70,17 +81,19 @@ def run():
         elif active and line.startswith('f '):faces.append(tuple(int(v.split('/')[0])-1 for v in line.split()[1:]))
     mesh=bpy.data.meshes.new('Original v0.1 wooden hull mesh');mesh.from_pydata(verts,[],faces);mesh.update()
     hull=bpy.data.objects.new('WOODEN HULL - existing, NEVER PRINT',mesh);bpy.context.scene.collection.objects.link(hull)
-    mesh.materials.append(timber);hull['reference_only']=True
+    mesh.materials.append(timber);mesh.materials.append(gray);hull['reference_only']=True
+    for face in mesh.polygons:face.material_index=0 if face.normal.z>.9 else 1
 
     # Main armor housing: independent mantlets, front sockets and rear access hatch.
     ob=loft([(62,52,0,7),(62,52,3,7),(57,48,17,7),(47,42,22,6)],gray)
+    bevel_edges(ob,.45)
     for y in [-13,0,13]:
         union(ob,cylinder(10.8,4.8,(-28.1,y,10),edge,'X'))
         cut(ob,cylinder(peg+gap,12,(-31,y,10),dark,'X'))
     union(ob,box((1.4,13,9),(27.3,0,9),edge,.5))
     for y in [-4,4]:union(ob,box((1.6,1.2,2),(28,y,9),dark,.15))
-    for x in [-10,10]:recess(ob,(.8,33,1.0),(x,0,21.9),.08)
-    recess(ob,(28,.8,1.0),(0,0,21.9),.08)
+    recess(ob,(.8,29,.8),(-10,0,22),.08)
+    union(ob,box((12,14,1.2),(7,0,22.2),edge,.45))
     pin_hole(ob,0,0,2.9,6.2,pivot+gap)
     register('main_turret',ob,'turrets',notes='Socket roofs span 5.35 mm. Inspect bridging; localized support may help mantlet undersides.')
     ob=loft([(peg,peg,0,0),(peg,peg,4,0),(8,8,4.8,0),(8,8,10,0),(6,6,12,0),(4.1,4.1,50,0),(4.1,4.1,52,0)],dark,ellipse=True)
@@ -97,7 +110,7 @@ def run():
               drills=[dict(x=x-17,y=0,diameter=2,depth=3),dict(x=x+17,y=0,diameter=2,depth=3)])
         place('pivot_pin',id+' pivot',(x,0,h-6))
         place('main_turret',id+' armor',(x,0,h+.3),(0,0,angle))
-        for i,y in enumerate([-13,0,13]):place('main_barrel_solid',id+' barrel '+str(i+1),(x+(25 if rev else -25),y,h+10.3),(0,math.pi/2 if rev else -math.pi/2,0))
+        for i,y in enumerate([-13,0,13]):place('main_barrel_solid',id+' barrel '+str(i+1),(x+(26.6 if rev else -26.6),y,h+10.3),(0,math.pi/2 if rev else -math.pi/2,0))
 
     # A flat top provides the bridge's full adhesive landing and boat cradles.
     ob=loft([(160,72,0,13),(160,72,2,13),(158,70,3,12),(158,70,15,12)],gray)
@@ -186,9 +199,9 @@ def run():
         for side in [-1,1]:
             angle=math.pi/2 if side<0 else -math.pi/2;id=f'Secondary {x} '+('port' if side<0 else 'starboard')
             place('secondary_turret',id,(x,side*44,0),(0,0,angle),True,[dict(x=x,y=side*44,diameter=2,depth=3)])
-            # Root is local (-9, +/-5,7); rotate with the housing.
+            # Root is local (-9.6, +/-5,7); shoulder clears the mantlet face.
             for j,y in enumerate([-5,5]):
-                pt=Vector((-9,y,7));pt.rotate(__import__('mathutils').Euler((0,0,angle)))
+                pt=Vector((-9.6,y,7));pt.rotate(__import__('mathutils').Euler((0,0,angle)))
                 place('secondary_barrel_solid',id+' barrel '+str(j+1),(x+pt.x,side*44+pt.y,7),(-side*math.pi/2,0,0))
 
     if not args.major_only:
@@ -196,6 +209,8 @@ def run():
         build_fittings(P,gray,edge,dark,brass,canvas,register,place,metal,mounts,fabrication)
 
     scene=setup();scene.cycles.samples=P['render_samples']
+    from presentation import exploded_scene
+    exploded=exploded_scene(scene)
     bpy.context.scene.camera=bpy.data.objects['CAM bow_three_quarter']
     output=ROOT/'models'/'battleship.blend';output.parent.mkdir(exist_ok=True)
     bpy.ops.wm.save_as_mainfile(filepath=str(output))
@@ -207,5 +222,10 @@ def run():
     if args.render:
         views=['bow_three_quarter','bridge_closeup','turrets_closeup'] if args.major_only else ['bow_three_quarter','stern_three_quarter','port_elevation','overhead','bridge_closeup','turrets_closeup']
         render_views(ROOT/'renders'/('major_assemblies' if args.major_only else 'final'),views)
+        if not args.major_only:
+            bpy.context.window.scene=exploded
+            exploded.render.filepath=str(ROOT/'renders/final/exploded.png')
+            bpy.ops.render.render(write_still=True)
+            bpy.context.window.scene=scene
 
 if __name__=='__main__':run()

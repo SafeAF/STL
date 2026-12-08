@@ -108,7 +108,7 @@
       365,
       417
     ],
-    "render_samples": 64
+    "render_samples": 96
   },
   "parts": {
     "main_turret": {
@@ -116,7 +116,7 @@
       "dimensions_mm": [
         62.0,
         52.0,
-        22.0
+        22.8
       ],
       "orientation": "Flat base down",
       "notes": "Socket roofs span 5.35 mm. Inspect bridging; localized support may help mantlet undersides.",
@@ -302,6 +302,246 @@
       "notes": "Solid decorative barrel; no muzzle bore.",
       "test_piece": false,
       "quantity": 8
+    },
+    "anchor_windlass": {
+      "file": "parts/deck_fittings/anchor_windlass.stl",
+      "dimensions_mm": [
+        22.0,
+        14.0,
+        11.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "Localized supports beneath horizontal drum; 2 mm plate on bed.",
+      "test_piece": false,
+      "quantity": 1
+    },
+    "bollard_pair": {
+      "file": "parts/deck_fittings/bollard_pair.stl",
+      "dimensions_mm": [
+        13.0,
+        8.0,
+        6.7
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 4
+    },
+    "mooring_cleat": {
+      "file": "parts/deck_fittings/mooring_cleat.stl",
+      "dimensions_mm": [
+        14.0,
+        7.0,
+        6.5
+      ],
+      "orientation": "Flat base down",
+      "notes": "Small horn overhangs; inspect bridging.",
+      "test_piece": false,
+      "quantity": 4
+    },
+    "deck_hatch": {
+      "file": "parts/deck_fittings/deck_hatch.stl",
+      "dimensions_mm": [
+        12.0,
+        10.0,
+        3.15
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 5
+    },
+    "cowl_ventilator": {
+      "file": "parts/deck_fittings/cowl_ventilator.stl",
+      "dimensions_mm": [
+        11.0,
+        11.0,
+        13.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 4
+    },
+    "skylight": {
+      "file": "parts/deck_fittings/skylight.stl",
+      "dimensions_mm": [
+        20.0,
+        12.0,
+        7.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 1
+    },
+    "storage_locker": {
+      "file": "parts/deck_fittings/storage_locker.stl",
+      "dimensions_mm": [
+        14.0,
+        7.5,
+        9.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 4
+    },
+    "cable_reel": {
+      "file": "parts/deck_fittings/cable_reel.stl",
+      "dimensions_mm": [
+        13.0,
+        10.0,
+        9.5
+      ],
+      "orientation": "Flat base down",
+      "notes": "Localized support under reel rims.",
+      "test_piece": false,
+      "quantity": 2
+    },
+    "lifeboat": {
+      "file": "parts/deck_fittings/lifeboat.stl",
+      "dimensions_mm": [
+        38.0,
+        15.0,
+        7.0
+      ],
+      "orientation": "Flat keel down",
+      "notes": "Support seat undersides inside cockpit; remove through open top.",
+      "test_piece": false,
+      "quantity": 2
+    },
+    "boat_cradle": {
+      "file": "parts/deck_fittings/boat_cradle.stl",
+      "dimensions_mm": [
+        28.0,
+        13.0,
+        3.2
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 2
+    },
+    "davit_socket": {
+      "file": "parts/deck_fittings/davit_socket.stl",
+      "dimensions_mm": [
+        5.0,
+        5.0,
+        4.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 4
+    },
+    "searchlight": {
+      "file": "parts/deck_fittings/searchlight.stl",
+      "dimensions_mm": [
+        9.0,
+        9.0,
+        14.75
+      ],
+      "orientation": "Flat base down",
+      "notes": "Supports beneath light housing; paint blind lens recess ivory.",
+      "test_piece": false,
+      "quantity": 2
+    },
+    "light_aa_mount": {
+      "file": "parts/deck_fittings/light_aa_mount.stl",
+      "dimensions_mm": [
+        17.0,
+        12.0,
+        8.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "Integral solid decorative barrels need support from bed. Delicate; slow printing.",
+      "test_piece": false,
+      "quantity": 4
+    },
+    "mast_foot": {
+      "file": "parts/superstructure/mast_foot.stl",
+      "dimensions_mm": [
+        9.0,
+        9.0,
+        5.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 1
+    },
+    "mast_platform": {
+      "file": "parts/superstructure/mast_platform.stl",
+      "dimensions_mm": [
+        20.0,
+        20.0,
+        2.4
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 1
+    },
+    "tripod_socket": {
+      "file": "parts/superstructure/tripod_socket.stl",
+      "dimensions_mm": [
+        7.0,
+        7.0,
+        5.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "Angled 1.6 mm bore for 1.2 mm stay. Ream after printing; marked orientation follows mast.",
+      "test_piece": false,
+      "quantity": 2
+    },
+    "radar_array": {
+      "file": "parts/superstructure/radar_array.stl",
+      "dimensions_mm": [
+        14.0,
+        28.0,
+        1.744
+      ],
+      "orientation": "Large frame flat on bed",
+      "notes": "Rotate Y=90 deg in assembly; saddle notch sits against 2 mm mast, glue or lash.",
+      "test_piece": false,
+      "quantity": 1
+    },
+    "railing_shoe": {
+      "file": "parts/deck_fittings/railing_shoe.stl",
+      "dimensions_mm": [
+        3.6,
+        3.6,
+        2.4
+      ],
+      "orientation": "Flat base down",
+      "notes": "Optional glue-on shoe for 0.8 mm brass stanchion; avoids drilling hull edge.",
+      "test_piece": false,
+      "quantity": 18
+    },
+    "ladder_foot": {
+      "file": "parts/deck_fittings/ladder_foot.stl",
+      "dimensions_mm": [
+        7.0,
+        3.2,
+        2.4
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 2
+    },
+    "clearance_coupon": {
+      "file": "parts/test_pieces/clearance_coupon.stl",
+      "dimensions_mm": [
+        64.0,
+        24.0,
+        6.7
+      ],
+      "orientation": "Flat base down",
+      "notes": "Print one. One/two/three ticks = +0.20/+0.35/+0.50 mm diametral allowance; 4 mm row Y=-5, 5 mm row Y=+5.",
+      "test_piece": true,
+      "quantity": 0
     }
   },
   "instances": [
@@ -354,7 +594,7 @@
       "id": "A barrel 1",
       "part": "main_barrel_solid",
       "position_mm": [
-        120,
+        118.4,
         -13,
         17.3
       ],
@@ -369,7 +609,7 @@
       "id": "A barrel 2",
       "part": "main_barrel_solid",
       "position_mm": [
-        120,
+        118.4,
         0,
         17.3
       ],
@@ -384,7 +624,7 @@
       "id": "A barrel 3",
       "part": "main_barrel_solid",
       "position_mm": [
-        120,
+        118.4,
         13,
         17.3
       ],
@@ -444,7 +684,7 @@
       "id": "B barrel 1",
       "part": "main_barrel_solid",
       "position_mm": [
-        206,
+        204.4,
         -13,
         36.3
       ],
@@ -459,7 +699,7 @@
       "id": "B barrel 2",
       "part": "main_barrel_solid",
       "position_mm": [
-        206,
+        204.4,
         0,
         36.3
       ],
@@ -474,7 +714,7 @@
       "id": "B barrel 3",
       "part": "main_barrel_solid",
       "position_mm": [
-        206,
+        204.4,
         13,
         36.3
       ],
@@ -534,7 +774,7 @@
       "id": "Y barrel 1",
       "part": "main_barrel_solid",
       "position_mm": [
-        600,
+        601.6,
         -13,
         17.3
       ],
@@ -549,7 +789,7 @@
       "id": "Y barrel 2",
       "part": "main_barrel_solid",
       "position_mm": [
-        600,
+        601.6,
         0,
         17.3
       ],
@@ -564,7 +804,7 @@
       "id": "Y barrel 3",
       "part": "main_barrel_solid",
       "position_mm": [
-        600,
+        601.6,
         13,
         17.3
       ],
@@ -760,7 +1000,7 @@
       "part": "secondary_barrel_solid",
       "position_mm": [
         285.00000047683716,
-        -53.0,
+        -53.60000038146973,
         7
       ],
       "rotation_deg": [
@@ -775,7 +1015,7 @@
       "part": "secondary_barrel_solid",
       "position_mm": [
         275.00000047683716,
-        -53.0,
+        -53.60000038146973,
         7
       ],
       "rotation_deg": [
@@ -805,7 +1045,7 @@
       "part": "secondary_barrel_solid",
       "position_mm": [
         275.00000047683716,
-        53.0,
+        53.60000038146973,
         7
       ],
       "rotation_deg": [
@@ -820,7 +1060,7 @@
       "part": "secondary_barrel_solid",
       "position_mm": [
         285.00000047683716,
-        53.0,
+        53.60000038146973,
         7
       ],
       "rotation_deg": [
@@ -850,7 +1090,7 @@
       "part": "secondary_barrel_solid",
       "position_mm": [
         460.00000047683716,
-        -53.0,
+        -53.60000038146973,
         7
       ],
       "rotation_deg": [
@@ -865,7 +1105,7 @@
       "part": "secondary_barrel_solid",
       "position_mm": [
         450.00000047683716,
-        -53.0,
+        -53.60000038146973,
         7
       ],
       "rotation_deg": [
@@ -895,7 +1135,7 @@
       "part": "secondary_barrel_solid",
       "position_mm": [
         450.00000047683716,
-        53.0,
+        53.60000038146973,
         7
       ],
       "rotation_deg": [
@@ -910,7 +1150,7 @@
       "part": "secondary_barrel_solid",
       "position_mm": [
         460.00000047683716,
-        53.0,
+        53.60000038146973,
         7
       ],
       "rotation_deg": [
@@ -919,6 +1159,966 @@
         0.0
       ],
       "deck_mounted": false
+    },
+    {
+      "id": "Anchor windlass",
+      "part": "anchor_windlass",
+      "position_mm": [
+        67,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Bollards 43 -1",
+      "part": "bollard_pair",
+      "position_mm": [
+        43,
+        -13,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Bollards 43 1",
+      "part": "bollard_pair",
+      "position_mm": [
+        43,
+        13,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Bollards 652 -1",
+      "part": "bollard_pair",
+      "position_mm": [
+        652,
+        -15,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Bollards 652 1",
+      "part": "bollard_pair",
+      "position_mm": [
+        652,
+        15,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Cleat 102 -1",
+      "part": "mooring_cleat",
+      "position_mm": [
+        102,
+        -30,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Cleat 102 1",
+      "part": "mooring_cleat",
+      "position_mm": [
+        102,
+        30,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Cleat 611 -1",
+      "part": "mooring_cleat",
+      "position_mm": [
+        611,
+        -30,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Cleat 611 1",
+      "part": "mooring_cleat",
+      "position_mm": [
+        611,
+        30,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Hatch 95 0",
+      "part": "deck_hatch",
+      "position_mm": [
+        95,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Hatch 193 32",
+      "part": "deck_hatch",
+      "position_mm": [
+        193,
+        32,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Hatch 193 -32",
+      "part": "deck_hatch",
+      "position_mm": [
+        193,
+        -32,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Hatch 514 0",
+      "part": "deck_hatch",
+      "position_mm": [
+        514,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Hatch 620 0",
+      "part": "deck_hatch",
+      "position_mm": [
+        620,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Ventilator 104 -1",
+      "part": "cowl_ventilator",
+      "position_mm": [
+        104,
+        -21,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Ventilator 104 1",
+      "part": "cowl_ventilator",
+      "position_mm": [
+        104,
+        21,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Ventilator 525 -1",
+      "part": "cowl_ventilator",
+      "position_mm": [
+        525,
+        -21,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Ventilator 525 1",
+      "part": "cowl_ventilator",
+      "position_mm": [
+        525,
+        21,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Aft machinery skylight",
+      "part": "skylight",
+      "position_mm": [
+        530,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Locker 348 -1",
+      "part": "storage_locker",
+      "position_mm": [
+        348,
+        -45,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Locker 348 1",
+      "part": "storage_locker",
+      "position_mm": [
+        348,
+        45,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Locker 434 -1",
+      "part": "storage_locker",
+      "position_mm": [
+        434,
+        -45,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Locker 434 1",
+      "part": "storage_locker",
+      "position_mm": [
+        434,
+        45,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Cable reel -1",
+      "part": "cable_reel",
+      "position_mm": [
+        492,
+        -36,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Cable reel 1",
+      "part": "cable_reel",
+      "position_mm": [
+        492,
+        36,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Boat cradle -1",
+      "part": "boat_cradle",
+      "position_mm": [
+        391,
+        -25,
+        15
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Lifeboat -1",
+      "part": "lifeboat",
+      "position_mm": [
+        391,
+        -25,
+        18.2
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Boat cradle 1",
+      "part": "boat_cradle",
+      "position_mm": [
+        391,
+        25,
+        15
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Lifeboat 1",
+      "part": "lifeboat",
+      "position_mm": [
+        391,
+        25,
+        18.2
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Davit foot 370 -1",
+      "part": "davit_socket",
+      "position_mm": [
+        370,
+        -32,
+        15
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Davit foot 412 -1",
+      "part": "davit_socket",
+      "position_mm": [
+        412,
+        -32,
+        15
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Davit foot 370 1",
+      "part": "davit_socket",
+      "position_mm": [
+        370,
+        32,
+        15
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Davit foot 412 1",
+      "part": "davit_socket",
+      "position_mm": [
+        412,
+        32,
+        15
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Wing searchlight -1",
+      "part": "searchlight",
+      "position_mm": [
+        321,
+        -21,
+        63.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Wing searchlight 1",
+      "part": "searchlight",
+      "position_mm": [
+        321,
+        21,
+        63.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Light AA 265 -1",
+      "part": "light_aa_mount",
+      "position_mm": [
+        265,
+        -22,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Light AA 265 1",
+      "part": "light_aa_mount",
+      "position_mm": [
+        265,
+        22,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Light AA 503 -1",
+      "part": "light_aa_mount",
+      "position_mm": [
+        503,
+        -22,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Light AA 503 1",
+      "part": "light_aa_mount",
+      "position_mm": [
+        503,
+        22,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Main mast socket",
+      "part": "mast_foot",
+      "position_mm": [
+        340,
+        0,
+        15
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Mast lookout",
+      "part": "mast_platform",
+      "position_mm": [
+        340,
+        0,
+        103
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Mast stay foot -1",
+      "part": "tripod_socket",
+      "position_mm": [
+        353,
+        -19,
+        15
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        -55.62
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Mast stay foot 1",
+      "part": "tripod_socket",
+      "position_mm": [
+        353,
+        19,
+        15
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        55.62
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Air search radar",
+      "part": "radar_array",
+      "position_mm": [
+        340,
+        0,
+        133
+      ],
+      "rotation_deg": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Rail foot 76 -1",
+      "part": "railing_shoe",
+      "position_mm": [
+        76,
+        -33.60235714285714,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Rail foot 112 -1",
+      "part": "railing_shoe",
+      "position_mm": [
+        112,
+        -43.53325,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Rail foot 195 -1",
+      "part": "railing_shoe",
+      "position_mm": [
+        195,
+        -54.53725510204082,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Rail foot 335 -1",
+      "part": "railing_shoe",
+      "position_mm": [
+        335,
+        -56.325,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Rail foot 405 -1",
+      "part": "railing_shoe",
+      "position_mm": [
+        405,
+        -55.90598214285715,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Rail foot 535 -1",
+      "part": "railing_shoe",
+      "position_mm": [
+        535,
+        -52.93926785714286,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Rail foot 614 -1",
+      "part": "railing_shoe",
+      "position_mm": [
+        614,
+        -39.43467857142857,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Rail foot 650 -1",
+      "part": "railing_shoe",
+      "position_mm": [
+        650,
+        -27.622785714285747,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Rail foot 76 1",
+      "part": "railing_shoe",
+      "position_mm": [
+        76,
+        33.60235714285714,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Rail foot 112 1",
+      "part": "railing_shoe",
+      "position_mm": [
+        112,
+        43.53325,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Rail foot 195 1",
+      "part": "railing_shoe",
+      "position_mm": [
+        195,
+        54.53725510204082,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Rail foot 335 1",
+      "part": "railing_shoe",
+      "position_mm": [
+        335,
+        56.325,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Rail foot 405 1",
+      "part": "railing_shoe",
+      "position_mm": [
+        405,
+        55.90598214285715,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Rail foot 535 1",
+      "part": "railing_shoe",
+      "position_mm": [
+        535,
+        52.93926785714286,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Rail foot 614 1",
+      "part": "railing_shoe",
+      "position_mm": [
+        614,
+        39.43467857142857,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Rail foot 650 1",
+      "part": "railing_shoe",
+      "position_mm": [
+        650,
+        27.622785714285747,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Aft rigging foot -1",
+      "part": "railing_shoe",
+      "position_mm": [
+        660,
+        -22,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Aft rigging foot 1",
+      "part": "railing_shoe",
+      "position_mm": [
+        660,
+        22,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Bridge ladder shoe",
+      "part": "ladder_foot",
+      "position_mm": [
+        326,
+        -25,
+        15
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Aft ladder shoe",
+      "part": "ladder_foot",
+      "position_mm": [
+        475,
+        -19,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
     }
   ],
   "deck_mounts": [
@@ -932,6 +2132,264 @@
         -27.5,
         172.5,
         27.5
+      ],
+      "base_perimeter_mm": [
+        [
+          117.5,
+          0.0
+        ],
+        [
+          117.63242,
+          -2.69547
+        ],
+        [
+          118.0284,
+          -5.36498
+        ],
+        [
+          118.68414,
+          -7.98283
+        ],
+        [
+          119.59332,
+          -10.52379
+        ],
+        [
+          120.74716,
+          -12.96341
+        ],
+        [
+          122.13458,
+          -15.27818
+        ],
+        [
+          123.74221,
+          -17.44582
+        ],
+        [
+          125.55457,
+          -19.44544
+        ],
+        [
+          127.55418,
+          -21.25779
+        ],
+        [
+          129.72182,
+          -22.86541
+        ],
+        [
+          132.03659,
+          -24.25283
+        ],
+        [
+          134.47621,
+          -25.40669
+        ],
+        [
+          137.01717,
+          -26.31586
+        ],
+        [
+          139.63501,
+          -26.9716
+        ],
+        [
+          142.30453,
+          -27.36758
+        ],
+        [
+          145.0,
+          -27.5
+        ],
+        [
+          147.69547,
+          -27.36758
+        ],
+        [
+          150.36499,
+          -26.9716
+        ],
+        [
+          152.98283,
+          -26.31586
+        ],
+        [
+          155.52379,
+          -25.40669
+        ],
+        [
+          157.96341,
+          -24.25283
+        ],
+        [
+          160.27818,
+          -22.86541
+        ],
+        [
+          162.44582,
+          -21.25779
+        ],
+        [
+          164.44543,
+          -19.44544
+        ],
+        [
+          166.25778,
+          -17.44582
+        ],
+        [
+          167.86542,
+          -15.27818
+        ],
+        [
+          169.25284,
+          -12.96341
+        ],
+        [
+          170.40669,
+          -10.52379
+        ],
+        [
+          171.31586,
+          -7.98283
+        ],
+        [
+          171.97159,
+          -5.36498
+        ],
+        [
+          172.36758,
+          -2.69547
+        ],
+        [
+          172.5,
+          0.0
+        ],
+        [
+          172.36758,
+          2.69547
+        ],
+        [
+          171.97159,
+          5.36498
+        ],
+        [
+          171.31586,
+          7.98283
+        ],
+        [
+          170.40669,
+          10.52379
+        ],
+        [
+          169.25284,
+          12.96341
+        ],
+        [
+          167.86542,
+          15.27818
+        ],
+        [
+          166.25778,
+          17.44582
+        ],
+        [
+          164.44543,
+          19.44544
+        ],
+        [
+          162.44582,
+          21.25779
+        ],
+        [
+          160.27818,
+          22.86541
+        ],
+        [
+          157.96341,
+          24.25283
+        ],
+        [
+          155.52379,
+          25.40669
+        ],
+        [
+          152.98283,
+          26.31586
+        ],
+        [
+          150.36499,
+          26.9716
+        ],
+        [
+          147.69547,
+          27.36758
+        ],
+        [
+          145.0,
+          27.5
+        ],
+        [
+          142.30453,
+          27.36758
+        ],
+        [
+          139.63501,
+          26.9716
+        ],
+        [
+          137.01717,
+          26.31586
+        ],
+        [
+          134.47621,
+          25.40669
+        ],
+        [
+          132.03659,
+          24.25283
+        ],
+        [
+          129.72182,
+          22.86541
+        ],
+        [
+          127.55418,
+          21.25779
+        ],
+        [
+          125.55457,
+          19.44544
+        ],
+        [
+          123.74221,
+          17.44582
+        ],
+        [
+          122.13458,
+          15.27818
+        ],
+        [
+          120.74716,
+          12.96341
+        ],
+        [
+          119.59332,
+          10.52379
+        ],
+        [
+          118.68414,
+          7.98283
+        ],
+        [
+          118.0284,
+          5.36498
+        ],
+        [
+          117.63242,
+          2.69547
+        ]
       ],
       "drills_mm": [
         {
@@ -959,6 +2417,264 @@
         258.5,
         27.5
       ],
+      "base_perimeter_mm": [
+        [
+          203.5,
+          0.0
+        ],
+        [
+          203.63242,
+          -2.69547
+        ],
+        [
+          204.02841,
+          -5.36498
+        ],
+        [
+          204.68414,
+          -7.98283
+        ],
+        [
+          205.59331,
+          -10.52379
+        ],
+        [
+          206.74716,
+          -12.96341
+        ],
+        [
+          208.13458,
+          -15.27818
+        ],
+        [
+          209.74222,
+          -17.44582
+        ],
+        [
+          211.55457,
+          -19.44544
+        ],
+        [
+          213.55418,
+          -21.25779
+        ],
+        [
+          215.72182,
+          -22.86541
+        ],
+        [
+          218.03659,
+          -24.25283
+        ],
+        [
+          220.47621,
+          -25.40669
+        ],
+        [
+          223.01717,
+          -26.31586
+        ],
+        [
+          225.63501,
+          -26.9716
+        ],
+        [
+          228.30453,
+          -27.36758
+        ],
+        [
+          231.0,
+          -27.5
+        ],
+        [
+          233.69547,
+          -27.36758
+        ],
+        [
+          236.36499,
+          -26.9716
+        ],
+        [
+          238.98283,
+          -26.31586
+        ],
+        [
+          241.52379,
+          -25.40669
+        ],
+        [
+          243.96341,
+          -24.25283
+        ],
+        [
+          246.27818,
+          -22.86541
+        ],
+        [
+          248.44582,
+          -21.25779
+        ],
+        [
+          250.44543,
+          -19.44544
+        ],
+        [
+          252.25778,
+          -17.44582
+        ],
+        [
+          253.86542,
+          -15.27818
+        ],
+        [
+          255.25284,
+          -12.96341
+        ],
+        [
+          256.40668,
+          -10.52379
+        ],
+        [
+          257.31586,
+          -7.98283
+        ],
+        [
+          257.97159,
+          -5.36498
+        ],
+        [
+          258.36758,
+          -2.69547
+        ],
+        [
+          258.5,
+          0.0
+        ],
+        [
+          258.36758,
+          2.69547
+        ],
+        [
+          257.97159,
+          5.36498
+        ],
+        [
+          257.31586,
+          7.98283
+        ],
+        [
+          256.40668,
+          10.52379
+        ],
+        [
+          255.25284,
+          12.96341
+        ],
+        [
+          253.86542,
+          15.27818
+        ],
+        [
+          252.25778,
+          17.44582
+        ],
+        [
+          250.44543,
+          19.44544
+        ],
+        [
+          248.44582,
+          21.25779
+        ],
+        [
+          246.27818,
+          22.86541
+        ],
+        [
+          243.96341,
+          24.25283
+        ],
+        [
+          241.52379,
+          25.40669
+        ],
+        [
+          238.98283,
+          26.31586
+        ],
+        [
+          236.36499,
+          26.9716
+        ],
+        [
+          233.69547,
+          27.36758
+        ],
+        [
+          231.0,
+          27.5
+        ],
+        [
+          228.30453,
+          27.36758
+        ],
+        [
+          225.63501,
+          26.9716
+        ],
+        [
+          223.01717,
+          26.31586
+        ],
+        [
+          220.47621,
+          25.40669
+        ],
+        [
+          218.03659,
+          24.25283
+        ],
+        [
+          215.72182,
+          22.86541
+        ],
+        [
+          213.55418,
+          21.25779
+        ],
+        [
+          211.55457,
+          19.44544
+        ],
+        [
+          209.74222,
+          17.44582
+        ],
+        [
+          208.13458,
+          15.27818
+        ],
+        [
+          206.74716,
+          12.96341
+        ],
+        [
+          205.59331,
+          10.52379
+        ],
+        [
+          204.68414,
+          7.98283
+        ],
+        [
+          204.02841,
+          5.36498
+        ],
+        [
+          203.63242,
+          2.69547
+        ]
+      ],
       "drills_mm": [
         {
           "x": 214,
@@ -985,6 +2701,264 @@
         602.5,
         27.5
       ],
+      "base_perimeter_mm": [
+        [
+          547.5,
+          0.0
+        ],
+        [
+          547.63245,
+          -2.69547
+        ],
+        [
+          548.02838,
+          -5.36498
+        ],
+        [
+          548.68414,
+          -7.98283
+        ],
+        [
+          549.59332,
+          -10.52379
+        ],
+        [
+          550.74719,
+          -12.96341
+        ],
+        [
+          552.13458,
+          -15.27818
+        ],
+        [
+          553.74219,
+          -17.44582
+        ],
+        [
+          555.55457,
+          -19.44544
+        ],
+        [
+          557.5542,
+          -21.25779
+        ],
+        [
+          559.7218,
+          -22.86541
+        ],
+        [
+          562.03656,
+          -24.25283
+        ],
+        [
+          564.4762,
+          -25.40669
+        ],
+        [
+          567.01715,
+          -26.31586
+        ],
+        [
+          569.63501,
+          -26.9716
+        ],
+        [
+          572.3045,
+          -27.36758
+        ],
+        [
+          575.0,
+          -27.5
+        ],
+        [
+          577.6955,
+          -27.36758
+        ],
+        [
+          580.36499,
+          -26.9716
+        ],
+        [
+          582.98285,
+          -26.31586
+        ],
+        [
+          585.5238,
+          -25.40669
+        ],
+        [
+          587.96344,
+          -24.25283
+        ],
+        [
+          590.2782,
+          -22.86541
+        ],
+        [
+          592.4458,
+          -21.25779
+        ],
+        [
+          594.44543,
+          -19.44544
+        ],
+        [
+          596.25781,
+          -17.44582
+        ],
+        [
+          597.86542,
+          -15.27818
+        ],
+        [
+          599.25281,
+          -12.96341
+        ],
+        [
+          600.40668,
+          -10.52379
+        ],
+        [
+          601.31586,
+          -7.98283
+        ],
+        [
+          601.97162,
+          -5.36498
+        ],
+        [
+          602.36755,
+          -2.69547
+        ],
+        [
+          602.5,
+          0.0
+        ],
+        [
+          602.36755,
+          2.69547
+        ],
+        [
+          601.97162,
+          5.36498
+        ],
+        [
+          601.31586,
+          7.98283
+        ],
+        [
+          600.40668,
+          10.52379
+        ],
+        [
+          599.25281,
+          12.96341
+        ],
+        [
+          597.86542,
+          15.27818
+        ],
+        [
+          596.25781,
+          17.44582
+        ],
+        [
+          594.44543,
+          19.44544
+        ],
+        [
+          592.4458,
+          21.25779
+        ],
+        [
+          590.2782,
+          22.86541
+        ],
+        [
+          587.96344,
+          24.25283
+        ],
+        [
+          585.5238,
+          25.40669
+        ],
+        [
+          582.98285,
+          26.31586
+        ],
+        [
+          580.36499,
+          26.9716
+        ],
+        [
+          577.6955,
+          27.36758
+        ],
+        [
+          575.0,
+          27.5
+        ],
+        [
+          572.3045,
+          27.36758
+        ],
+        [
+          569.63501,
+          26.9716
+        ],
+        [
+          567.01715,
+          26.31586
+        ],
+        [
+          564.4762,
+          25.40669
+        ],
+        [
+          562.03656,
+          24.25283
+        ],
+        [
+          559.7218,
+          22.86541
+        ],
+        [
+          557.5542,
+          21.25779
+        ],
+        [
+          555.55457,
+          19.44544
+        ],
+        [
+          553.74219,
+          17.44582
+        ],
+        [
+          552.13458,
+          15.27818
+        ],
+        [
+          550.74719,
+          12.96341
+        ],
+        [
+          549.59332,
+          10.52379
+        ],
+        [
+          548.68414,
+          7.98283
+        ],
+        [
+          548.02838,
+          5.36498
+        ],
+        [
+          547.63245,
+          2.69547
+        ]
+      ],
       "drills_mm": [
         {
           "x": 558,
@@ -1010,6 +2984,40 @@
         -36.0,
         445.0,
         36.0
+      ],
+      "base_perimeter_mm": [
+        [
+          285.0,
+          -23.0
+        ],
+        [
+          298.0,
+          -36.0
+        ],
+        [
+          432.0,
+          -36.0
+        ],
+        [
+          445.0,
+          -23.0
+        ],
+        [
+          445.0,
+          23.0
+        ],
+        [
+          432.0,
+          36.0
+        ],
+        [
+          298.0,
+          36.0
+        ],
+        [
+          285.0,
+          23.0
+        ]
       ],
       "drills_mm": [
         {
@@ -1049,6 +3057,40 @@
         494.0,
         17.5
       ],
+      "base_perimeter_mm": [
+        [
+          457.0,
+          -11.0
+        ],
+        [
+          462.0,
+          -16.0
+        ],
+        [
+          488.0,
+          -16.0
+        ],
+        [
+          493.0,
+          -11.0
+        ],
+        [
+          493.0,
+          11.0
+        ],
+        [
+          488.0,
+          16.0
+        ],
+        [
+          462.0,
+          16.0
+        ],
+        [
+          457.0,
+          11.0
+        ]
+      ],
       "drills_mm": [
         {
           "x": 465,
@@ -1075,6 +3117,40 @@
         291.0,
         -31.0
       ],
+      "base_perimeter_mm": [
+        [
+          269.0,
+          -53.0
+        ],
+        [
+          273.0,
+          -57.0
+        ],
+        [
+          287.0,
+          -57.0
+        ],
+        [
+          291.0,
+          -53.0
+        ],
+        [
+          291.0,
+          -35.0
+        ],
+        [
+          287.0,
+          -31.0
+        ],
+        [
+          273.0,
+          -31.0
+        ],
+        [
+          269.0,
+          -35.0
+        ]
+      ],
       "drills_mm": [
         {
           "x": 280,
@@ -1094,6 +3170,40 @@
         31.0,
         291.0,
         57.0
+      ],
+      "base_perimeter_mm": [
+        [
+          269.0,
+          35.0
+        ],
+        [
+          273.0,
+          31.0
+        ],
+        [
+          287.0,
+          31.0
+        ],
+        [
+          291.0,
+          35.0
+        ],
+        [
+          291.0,
+          53.0
+        ],
+        [
+          287.0,
+          57.0
+        ],
+        [
+          273.0,
+          57.0
+        ],
+        [
+          269.0,
+          53.0
+        ]
       ],
       "drills_mm": [
         {
@@ -1115,6 +3225,40 @@
         466.0,
         -31.0
       ],
+      "base_perimeter_mm": [
+        [
+          444.0,
+          -53.0
+        ],
+        [
+          448.0,
+          -57.0
+        ],
+        [
+          462.0,
+          -57.0
+        ],
+        [
+          466.0,
+          -53.0
+        ],
+        [
+          466.0,
+          -35.0
+        ],
+        [
+          462.0,
+          -31.0
+        ],
+        [
+          448.0,
+          -31.0
+        ],
+        [
+          444.0,
+          -35.0
+        ]
+      ],
       "drills_mm": [
         {
           "x": 455,
@@ -1135,6 +3279,40 @@
         466.0,
         57.0
       ],
+      "base_perimeter_mm": [
+        [
+          444.0,
+          35.0
+        ],
+        [
+          448.0,
+          31.0
+        ],
+        [
+          462.0,
+          31.0
+        ],
+        [
+          466.0,
+          35.0
+        ],
+        [
+          466.0,
+          53.0
+        ],
+        [
+          462.0,
+          57.0
+        ],
+        [
+          448.0,
+          57.0
+        ],
+        [
+          444.0,
+          53.0
+        ]
+      ],
       "drills_mm": [
         {
           "x": 455,
@@ -1143,7 +3321,3998 @@
           "depth": 3
         }
       ]
+    },
+    {
+      "id": "Anchor windlass",
+      "part": "anchor_windlass",
+      "x": 67,
+      "y": 0,
+      "footprint_mm": [
+        56.0,
+        -7.0,
+        78.0,
+        7.0
+      ],
+      "base_perimeter_mm": [
+        [
+          56.6,
+          -6.4
+        ],
+        [
+          77.4,
+          -6.4
+        ],
+        [
+          77.4,
+          6.4
+        ],
+        [
+          56.6,
+          6.4
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Bollards 43 -1",
+      "part": "bollard_pair",
+      "x": 43,
+      "y": -13,
+      "footprint_mm": [
+        36.5,
+        -17.0,
+        49.5,
+        -9.0
+      ],
+      "base_perimeter_mm": [
+        [
+          36.9,
+          -16.6
+        ],
+        [
+          49.1,
+          -16.6
+        ],
+        [
+          49.1,
+          -9.4
+        ],
+        [
+          36.9,
+          -9.4
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Bollards 43 1",
+      "part": "bollard_pair",
+      "x": 43,
+      "y": 13,
+      "footprint_mm": [
+        36.5,
+        9.0,
+        49.5,
+        17.0
+      ],
+      "base_perimeter_mm": [
+        [
+          36.9,
+          9.4
+        ],
+        [
+          49.1,
+          9.4
+        ],
+        [
+          49.1,
+          16.6
+        ],
+        [
+          36.9,
+          16.6
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Bollards 652 -1",
+      "part": "bollard_pair",
+      "x": 652,
+      "y": -15,
+      "footprint_mm": [
+        645.5,
+        -19.0,
+        658.5,
+        -11.0
+      ],
+      "base_perimeter_mm": [
+        [
+          645.90002,
+          -18.6
+        ],
+        [
+          658.09998,
+          -18.6
+        ],
+        [
+          658.09998,
+          -11.4
+        ],
+        [
+          645.90002,
+          -11.4
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Bollards 652 1",
+      "part": "bollard_pair",
+      "x": 652,
+      "y": 15,
+      "footprint_mm": [
+        645.5,
+        11.0,
+        658.5,
+        19.0
+      ],
+      "base_perimeter_mm": [
+        [
+          645.90002,
+          11.4
+        ],
+        [
+          658.09998,
+          11.4
+        ],
+        [
+          658.09998,
+          18.6
+        ],
+        [
+          645.90002,
+          18.6
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Cleat 102 -1",
+      "part": "mooring_cleat",
+      "x": 102,
+      "y": -30,
+      "footprint_mm": [
+        95.0,
+        -33.5,
+        109.0,
+        -26.5
+      ],
+      "base_perimeter_mm": [
+        [
+          95.4,
+          -33.1
+        ],
+        [
+          108.6,
+          -33.1
+        ],
+        [
+          108.6,
+          -26.9
+        ],
+        [
+          95.4,
+          -26.9
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Cleat 102 1",
+      "part": "mooring_cleat",
+      "x": 102,
+      "y": 30,
+      "footprint_mm": [
+        95.0,
+        26.5,
+        109.0,
+        33.5
+      ],
+      "base_perimeter_mm": [
+        [
+          95.4,
+          26.9
+        ],
+        [
+          108.6,
+          26.9
+        ],
+        [
+          108.6,
+          33.1
+        ],
+        [
+          95.4,
+          33.1
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Cleat 611 -1",
+      "part": "mooring_cleat",
+      "x": 611,
+      "y": -30,
+      "footprint_mm": [
+        604.0,
+        -33.5,
+        618.0,
+        -26.5
+      ],
+      "base_perimeter_mm": [
+        [
+          604.40002,
+          -33.1
+        ],
+        [
+          617.59998,
+          -33.1
+        ],
+        [
+          617.59998,
+          -26.9
+        ],
+        [
+          604.40002,
+          -26.9
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Cleat 611 1",
+      "part": "mooring_cleat",
+      "x": 611,
+      "y": 30,
+      "footprint_mm": [
+        604.0,
+        26.5,
+        618.0,
+        33.5
+      ],
+      "base_perimeter_mm": [
+        [
+          604.40002,
+          26.9
+        ],
+        [
+          617.59998,
+          26.9
+        ],
+        [
+          617.59998,
+          33.1
+        ],
+        [
+          604.40002,
+          33.1
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Hatch 95 0",
+      "part": "deck_hatch",
+      "x": 95,
+      "y": 0,
+      "footprint_mm": [
+        89.0,
+        -5.0,
+        101.0,
+        5.0
+      ],
+      "base_perimeter_mm": [
+        [
+          89.5,
+          -4.5
+        ],
+        [
+          100.5,
+          -4.5
+        ],
+        [
+          100.5,
+          4.5
+        ],
+        [
+          89.5,
+          4.5
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Hatch 193 32",
+      "part": "deck_hatch",
+      "x": 193,
+      "y": 32,
+      "footprint_mm": [
+        187.0,
+        27.0,
+        199.0,
+        37.0
+      ],
+      "base_perimeter_mm": [
+        [
+          187.5,
+          27.5
+        ],
+        [
+          198.5,
+          27.5
+        ],
+        [
+          198.5,
+          36.5
+        ],
+        [
+          187.5,
+          36.5
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Hatch 193 -32",
+      "part": "deck_hatch",
+      "x": 193,
+      "y": -32,
+      "footprint_mm": [
+        187.0,
+        -37.0,
+        199.0,
+        -27.0
+      ],
+      "base_perimeter_mm": [
+        [
+          187.5,
+          -36.5
+        ],
+        [
+          198.5,
+          -36.5
+        ],
+        [
+          198.5,
+          -27.5
+        ],
+        [
+          187.5,
+          -27.5
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Hatch 514 0",
+      "part": "deck_hatch",
+      "x": 514,
+      "y": 0,
+      "footprint_mm": [
+        508.0,
+        -5.0,
+        520.0,
+        5.0
+      ],
+      "base_perimeter_mm": [
+        [
+          508.5,
+          -4.5
+        ],
+        [
+          519.5,
+          -4.5
+        ],
+        [
+          519.5,
+          4.5
+        ],
+        [
+          508.5,
+          4.5
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Hatch 620 0",
+      "part": "deck_hatch",
+      "x": 620,
+      "y": 0,
+      "footprint_mm": [
+        614.0,
+        -5.0,
+        626.0,
+        5.0
+      ],
+      "base_perimeter_mm": [
+        [
+          614.5,
+          -4.5
+        ],
+        [
+          625.5,
+          -4.5
+        ],
+        [
+          625.5,
+          4.5
+        ],
+        [
+          614.5,
+          4.5
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Ventilator 104 -1",
+      "part": "cowl_ventilator",
+      "x": 104,
+      "y": -21,
+      "footprint_mm": [
+        98.5,
+        -26.5,
+        109.5,
+        -15.5
+      ],
+      "base_perimeter_mm": [
+        [
+          98.5,
+          -21.0
+        ],
+        [
+          98.56771,
+          -21.86039
+        ],
+        [
+          98.76919,
+          -22.69959
+        ],
+        [
+          99.09946,
+          -23.49695
+        ],
+        [
+          99.55041,
+          -24.23282
+        ],
+        [
+          100.11092,
+          -24.88909
+        ],
+        [
+          100.76718,
+          -25.44959
+        ],
+        [
+          101.50305,
+          -25.90054
+        ],
+        [
+          102.30041,
+          -26.23081
+        ],
+        [
+          103.13961,
+          -26.43229
+        ],
+        [
+          104.0,
+          -26.5
+        ],
+        [
+          104.86039,
+          -26.43229
+        ],
+        [
+          105.69959,
+          -26.23081
+        ],
+        [
+          106.49695,
+          -25.90054
+        ],
+        [
+          107.23282,
+          -25.44959
+        ],
+        [
+          107.88908,
+          -24.88909
+        ],
+        [
+          108.44959,
+          -24.23282
+        ],
+        [
+          108.90054,
+          -23.49695
+        ],
+        [
+          109.23081,
+          -22.69959
+        ],
+        [
+          109.43229,
+          -21.86039
+        ],
+        [
+          109.5,
+          -21.0
+        ],
+        [
+          109.43229,
+          -20.13961
+        ],
+        [
+          109.23081,
+          -19.30041
+        ],
+        [
+          108.90054,
+          -18.50305
+        ],
+        [
+          108.44959,
+          -17.76718
+        ],
+        [
+          107.88908,
+          -17.11091
+        ],
+        [
+          107.23282,
+          -16.55041
+        ],
+        [
+          106.49695,
+          -16.09946
+        ],
+        [
+          105.69959,
+          -15.76919
+        ],
+        [
+          104.86039,
+          -15.56771
+        ],
+        [
+          104.0,
+          -15.5
+        ],
+        [
+          103.13961,
+          -15.56771
+        ],
+        [
+          102.30041,
+          -15.76919
+        ],
+        [
+          101.50305,
+          -16.09946
+        ],
+        [
+          100.76718,
+          -16.55041
+        ],
+        [
+          100.11092,
+          -17.11091
+        ],
+        [
+          99.55041,
+          -17.76718
+        ],
+        [
+          99.09946,
+          -18.50305
+        ],
+        [
+          98.76919,
+          -19.30041
+        ],
+        [
+          98.56771,
+          -20.13961
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Ventilator 104 1",
+      "part": "cowl_ventilator",
+      "x": 104,
+      "y": 21,
+      "footprint_mm": [
+        98.5,
+        15.5,
+        109.5,
+        26.5
+      ],
+      "base_perimeter_mm": [
+        [
+          98.5,
+          21.0
+        ],
+        [
+          98.56771,
+          20.13961
+        ],
+        [
+          98.76919,
+          19.30041
+        ],
+        [
+          99.09946,
+          18.50305
+        ],
+        [
+          99.55041,
+          17.76718
+        ],
+        [
+          100.11092,
+          17.11091
+        ],
+        [
+          100.76718,
+          16.55041
+        ],
+        [
+          101.50305,
+          16.09946
+        ],
+        [
+          102.30041,
+          15.76919
+        ],
+        [
+          103.13961,
+          15.56771
+        ],
+        [
+          104.0,
+          15.5
+        ],
+        [
+          104.86039,
+          15.56771
+        ],
+        [
+          105.69959,
+          15.76919
+        ],
+        [
+          106.49695,
+          16.09946
+        ],
+        [
+          107.23282,
+          16.55041
+        ],
+        [
+          107.88908,
+          17.11091
+        ],
+        [
+          108.44959,
+          17.76718
+        ],
+        [
+          108.90054,
+          18.50305
+        ],
+        [
+          109.23081,
+          19.30041
+        ],
+        [
+          109.43229,
+          20.13961
+        ],
+        [
+          109.5,
+          21.0
+        ],
+        [
+          109.43229,
+          21.86039
+        ],
+        [
+          109.23081,
+          22.69959
+        ],
+        [
+          108.90054,
+          23.49695
+        ],
+        [
+          108.44959,
+          24.23282
+        ],
+        [
+          107.88908,
+          24.88909
+        ],
+        [
+          107.23282,
+          25.44959
+        ],
+        [
+          106.49695,
+          25.90054
+        ],
+        [
+          105.69959,
+          26.23081
+        ],
+        [
+          104.86039,
+          26.43229
+        ],
+        [
+          104.0,
+          26.5
+        ],
+        [
+          103.13961,
+          26.43229
+        ],
+        [
+          102.30041,
+          26.23081
+        ],
+        [
+          101.50305,
+          25.90054
+        ],
+        [
+          100.76718,
+          25.44959
+        ],
+        [
+          100.11092,
+          24.88909
+        ],
+        [
+          99.55041,
+          24.23282
+        ],
+        [
+          99.09946,
+          23.49695
+        ],
+        [
+          98.76919,
+          22.69959
+        ],
+        [
+          98.56771,
+          21.86039
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Ventilator 525 -1",
+      "part": "cowl_ventilator",
+      "x": 525,
+      "y": -21,
+      "footprint_mm": [
+        519.5,
+        -26.5,
+        530.5,
+        -15.5
+      ],
+      "base_perimeter_mm": [
+        [
+          519.5,
+          -21.0
+        ],
+        [
+          519.56769,
+          -21.86039
+        ],
+        [
+          519.76917,
+          -22.69959
+        ],
+        [
+          520.09949,
+          -23.49695
+        ],
+        [
+          520.55042,
+          -24.23282
+        ],
+        [
+          521.1109,
+          -24.88909
+        ],
+        [
+          521.76715,
+          -25.44959
+        ],
+        [
+          522.50305,
+          -25.90054
+        ],
+        [
+          523.30042,
+          -26.23081
+        ],
+        [
+          524.13959,
+          -26.43229
+        ],
+        [
+          525.0,
+          -26.5
+        ],
+        [
+          525.86041,
+          -26.43229
+        ],
+        [
+          526.69958,
+          -26.23081
+        ],
+        [
+          527.49695,
+          -25.90054
+        ],
+        [
+          528.23285,
+          -25.44959
+        ],
+        [
+          528.8891,
+          -24.88909
+        ],
+        [
+          529.44958,
+          -24.23282
+        ],
+        [
+          529.90051,
+          -23.49695
+        ],
+        [
+          530.23083,
+          -22.69959
+        ],
+        [
+          530.43231,
+          -21.86039
+        ],
+        [
+          530.5,
+          -21.0
+        ],
+        [
+          530.43231,
+          -20.13961
+        ],
+        [
+          530.23083,
+          -19.30041
+        ],
+        [
+          529.90051,
+          -18.50305
+        ],
+        [
+          529.44958,
+          -17.76718
+        ],
+        [
+          528.8891,
+          -17.11091
+        ],
+        [
+          528.23285,
+          -16.55041
+        ],
+        [
+          527.49695,
+          -16.09946
+        ],
+        [
+          526.69958,
+          -15.76919
+        ],
+        [
+          525.86041,
+          -15.56771
+        ],
+        [
+          525.0,
+          -15.5
+        ],
+        [
+          524.13959,
+          -15.56771
+        ],
+        [
+          523.30042,
+          -15.76919
+        ],
+        [
+          522.50305,
+          -16.09946
+        ],
+        [
+          521.76715,
+          -16.55041
+        ],
+        [
+          521.1109,
+          -17.11091
+        ],
+        [
+          520.55042,
+          -17.76718
+        ],
+        [
+          520.09949,
+          -18.50305
+        ],
+        [
+          519.76917,
+          -19.30041
+        ],
+        [
+          519.56769,
+          -20.13961
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Ventilator 525 1",
+      "part": "cowl_ventilator",
+      "x": 525,
+      "y": 21,
+      "footprint_mm": [
+        519.5,
+        15.5,
+        530.5,
+        26.5
+      ],
+      "base_perimeter_mm": [
+        [
+          519.5,
+          21.0
+        ],
+        [
+          519.56769,
+          20.13961
+        ],
+        [
+          519.76917,
+          19.30041
+        ],
+        [
+          520.09949,
+          18.50305
+        ],
+        [
+          520.55042,
+          17.76718
+        ],
+        [
+          521.1109,
+          17.11091
+        ],
+        [
+          521.76715,
+          16.55041
+        ],
+        [
+          522.50305,
+          16.09946
+        ],
+        [
+          523.30042,
+          15.76919
+        ],
+        [
+          524.13959,
+          15.56771
+        ],
+        [
+          525.0,
+          15.5
+        ],
+        [
+          525.86041,
+          15.56771
+        ],
+        [
+          526.69958,
+          15.76919
+        ],
+        [
+          527.49695,
+          16.09946
+        ],
+        [
+          528.23285,
+          16.55041
+        ],
+        [
+          528.8891,
+          17.11091
+        ],
+        [
+          529.44958,
+          17.76718
+        ],
+        [
+          529.90051,
+          18.50305
+        ],
+        [
+          530.23083,
+          19.30041
+        ],
+        [
+          530.43231,
+          20.13961
+        ],
+        [
+          530.5,
+          21.0
+        ],
+        [
+          530.43231,
+          21.86039
+        ],
+        [
+          530.23083,
+          22.69959
+        ],
+        [
+          529.90051,
+          23.49695
+        ],
+        [
+          529.44958,
+          24.23282
+        ],
+        [
+          528.8891,
+          24.88909
+        ],
+        [
+          528.23285,
+          25.44959
+        ],
+        [
+          527.49695,
+          25.90054
+        ],
+        [
+          526.69958,
+          26.23081
+        ],
+        [
+          525.86041,
+          26.43229
+        ],
+        [
+          525.0,
+          26.5
+        ],
+        [
+          524.13959,
+          26.43229
+        ],
+        [
+          523.30042,
+          26.23081
+        ],
+        [
+          522.50305,
+          25.90054
+        ],
+        [
+          521.76715,
+          25.44959
+        ],
+        [
+          521.1109,
+          24.88909
+        ],
+        [
+          520.55042,
+          24.23282
+        ],
+        [
+          520.09949,
+          23.49695
+        ],
+        [
+          519.76917,
+          22.69959
+        ],
+        [
+          519.56769,
+          21.86039
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Aft machinery skylight",
+      "part": "skylight",
+      "x": 530,
+      "y": 0,
+      "footprint_mm": [
+        520.0,
+        -6.0,
+        540.0,
+        6.0
+      ],
+      "base_perimeter_mm": [
+        [
+          520.5,
+          -5.5
+        ],
+        [
+          539.5,
+          -5.5
+        ],
+        [
+          539.5,
+          5.5
+        ],
+        [
+          520.5,
+          5.5
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Locker 348 -1",
+      "part": "storage_locker",
+      "x": 348,
+      "y": -45,
+      "footprint_mm": [
+        341.0,
+        -49.0,
+        355.0,
+        -41.5
+      ],
+      "base_perimeter_mm": [
+        [
+          341.60001,
+          -47.9
+        ],
+        [
+          354.39999,
+          -47.9
+        ],
+        [
+          354.39999,
+          -42.1
+        ],
+        [
+          341.60001,
+          -42.1
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Locker 348 1",
+      "part": "storage_locker",
+      "x": 348,
+      "y": 45,
+      "footprint_mm": [
+        341.0,
+        41.0,
+        355.0,
+        48.5
+      ],
+      "base_perimeter_mm": [
+        [
+          341.60001,
+          42.1
+        ],
+        [
+          354.39999,
+          42.1
+        ],
+        [
+          354.39999,
+          47.9
+        ],
+        [
+          341.60001,
+          47.9
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Locker 434 -1",
+      "part": "storage_locker",
+      "x": 434,
+      "y": -45,
+      "footprint_mm": [
+        427.0,
+        -49.0,
+        441.0,
+        -41.5
+      ],
+      "base_perimeter_mm": [
+        [
+          427.60001,
+          -47.9
+        ],
+        [
+          440.39999,
+          -47.9
+        ],
+        [
+          440.39999,
+          -42.1
+        ],
+        [
+          427.60001,
+          -42.1
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Locker 434 1",
+      "part": "storage_locker",
+      "x": 434,
+      "y": 45,
+      "footprint_mm": [
+        427.0,
+        41.0,
+        441.0,
+        48.5
+      ],
+      "base_perimeter_mm": [
+        [
+          427.60001,
+          42.1
+        ],
+        [
+          440.39999,
+          42.1
+        ],
+        [
+          440.39999,
+          47.9
+        ],
+        [
+          427.60001,
+          47.9
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Cable reel -1",
+      "part": "cable_reel",
+      "x": 492,
+      "y": -36,
+      "footprint_mm": [
+        485.5,
+        -41.0,
+        498.5,
+        -31.0
+      ],
+      "base_perimeter_mm": [
+        [
+          485.89999,
+          -40.6
+        ],
+        [
+          498.10001,
+          -40.6
+        ],
+        [
+          498.10001,
+          -31.4
+        ],
+        [
+          485.89999,
+          -31.4
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Cable reel 1",
+      "part": "cable_reel",
+      "x": 492,
+      "y": 36,
+      "footprint_mm": [
+        485.5,
+        31.0,
+        498.5,
+        41.0
+      ],
+      "base_perimeter_mm": [
+        [
+          485.89999,
+          31.4
+        ],
+        [
+          498.10001,
+          31.4
+        ],
+        [
+          498.10001,
+          40.6
+        ],
+        [
+          485.89999,
+          40.6
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Light AA 265 -1",
+      "part": "light_aa_mount",
+      "x": 265,
+      "y": -22,
+      "footprint_mm": [
+        254.0,
+        -28.0,
+        271.0,
+        -16.0
+      ],
+      "base_perimeter_mm": [
+        [
+          259.0,
+          -22.0
+        ],
+        [
+          259.05133,
+          -22.78316
+        ],
+        [
+          259.20444,
+          -23.55291
+        ],
+        [
+          259.45673,
+          -24.2961
+        ],
+        [
+          259.80383,
+          -25.0
+        ],
+        [
+          260.23987,
+          -25.65257
+        ],
+        [
+          260.75735,
+          -26.24264
+        ],
+        [
+          261.34744,
+          -26.76012
+        ],
+        [
+          262.0,
+          -27.19615
+        ],
+        [
+          262.70389,
+          -27.54328
+        ],
+        [
+          263.44708,
+          -27.79556
+        ],
+        [
+          264.21686,
+          -27.94867
+        ],
+        [
+          265.0,
+          -28.0
+        ],
+        [
+          265.78314,
+          -27.94867
+        ],
+        [
+          266.55292,
+          -27.79556
+        ],
+        [
+          267.29611,
+          -27.54328
+        ],
+        [
+          268.0,
+          -27.19615
+        ],
+        [
+          268.65256,
+          -26.76012
+        ],
+        [
+          269.24265,
+          -26.24264
+        ],
+        [
+          269.76013,
+          -25.65257
+        ],
+        [
+          270.19617,
+          -25.0
+        ],
+        [
+          270.54327,
+          -24.2961
+        ],
+        [
+          270.79556,
+          -23.55291
+        ],
+        [
+          270.94867,
+          -22.78316
+        ],
+        [
+          271.0,
+          -22.0
+        ],
+        [
+          270.94867,
+          -21.21684
+        ],
+        [
+          270.79556,
+          -20.44709
+        ],
+        [
+          270.54327,
+          -19.7039
+        ],
+        [
+          270.19617,
+          -19.0
+        ],
+        [
+          269.76013,
+          -18.34743
+        ],
+        [
+          269.24265,
+          -17.75736
+        ],
+        [
+          268.65256,
+          -17.23988
+        ],
+        [
+          268.0,
+          -16.80385
+        ],
+        [
+          267.29611,
+          -16.45672
+        ],
+        [
+          266.55292,
+          -16.20444
+        ],
+        [
+          265.78314,
+          -16.05133
+        ],
+        [
+          265.0,
+          -16.0
+        ],
+        [
+          264.21686,
+          -16.05133
+        ],
+        [
+          263.44708,
+          -16.20444
+        ],
+        [
+          262.70389,
+          -16.45672
+        ],
+        [
+          262.0,
+          -16.80385
+        ],
+        [
+          261.34744,
+          -17.23988
+        ],
+        [
+          260.75735,
+          -17.75736
+        ],
+        [
+          260.23987,
+          -18.34743
+        ],
+        [
+          259.80383,
+          -19.0
+        ],
+        [
+          259.45673,
+          -19.7039
+        ],
+        [
+          259.20444,
+          -20.44709
+        ],
+        [
+          259.05133,
+          -21.21684
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Light AA 265 1",
+      "part": "light_aa_mount",
+      "x": 265,
+      "y": 22,
+      "footprint_mm": [
+        254.0,
+        16.0,
+        271.0,
+        28.0
+      ],
+      "base_perimeter_mm": [
+        [
+          259.0,
+          22.0
+        ],
+        [
+          259.05133,
+          21.21684
+        ],
+        [
+          259.20444,
+          20.44709
+        ],
+        [
+          259.45673,
+          19.7039
+        ],
+        [
+          259.80383,
+          19.0
+        ],
+        [
+          260.23987,
+          18.34743
+        ],
+        [
+          260.75735,
+          17.75736
+        ],
+        [
+          261.34744,
+          17.23988
+        ],
+        [
+          262.0,
+          16.80385
+        ],
+        [
+          262.70389,
+          16.45672
+        ],
+        [
+          263.44708,
+          16.20444
+        ],
+        [
+          264.21686,
+          16.05133
+        ],
+        [
+          265.0,
+          16.0
+        ],
+        [
+          265.78314,
+          16.05133
+        ],
+        [
+          266.55292,
+          16.20444
+        ],
+        [
+          267.29611,
+          16.45672
+        ],
+        [
+          268.0,
+          16.80385
+        ],
+        [
+          268.65256,
+          17.23988
+        ],
+        [
+          269.24265,
+          17.75736
+        ],
+        [
+          269.76013,
+          18.34743
+        ],
+        [
+          270.19617,
+          19.0
+        ],
+        [
+          270.54327,
+          19.7039
+        ],
+        [
+          270.79556,
+          20.44709
+        ],
+        [
+          270.94867,
+          21.21684
+        ],
+        [
+          271.0,
+          22.0
+        ],
+        [
+          270.94867,
+          22.78316
+        ],
+        [
+          270.79556,
+          23.55291
+        ],
+        [
+          270.54327,
+          24.2961
+        ],
+        [
+          270.19617,
+          25.0
+        ],
+        [
+          269.76013,
+          25.65257
+        ],
+        [
+          269.24265,
+          26.24264
+        ],
+        [
+          268.65256,
+          26.76012
+        ],
+        [
+          268.0,
+          27.19615
+        ],
+        [
+          267.29611,
+          27.54328
+        ],
+        [
+          266.55292,
+          27.79556
+        ],
+        [
+          265.78314,
+          27.94867
+        ],
+        [
+          265.0,
+          28.0
+        ],
+        [
+          264.21686,
+          27.94867
+        ],
+        [
+          263.44708,
+          27.79556
+        ],
+        [
+          262.70389,
+          27.54328
+        ],
+        [
+          262.0,
+          27.19615
+        ],
+        [
+          261.34744,
+          26.76012
+        ],
+        [
+          260.75735,
+          26.24264
+        ],
+        [
+          260.23987,
+          25.65257
+        ],
+        [
+          259.80383,
+          25.0
+        ],
+        [
+          259.45673,
+          24.2961
+        ],
+        [
+          259.20444,
+          23.55291
+        ],
+        [
+          259.05133,
+          22.78316
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Light AA 503 -1",
+      "part": "light_aa_mount",
+      "x": 503,
+      "y": -22,
+      "footprint_mm": [
+        497.0,
+        -28.0,
+        514.0,
+        -15.999999046325684
+      ],
+      "base_perimeter_mm": [
+        [
+          497.0,
+          -22.0
+        ],
+        [
+          497.05133,
+          -22.78316
+        ],
+        [
+          497.20444,
+          -23.55292
+        ],
+        [
+          497.45673,
+          -24.2961
+        ],
+        [
+          497.80383,
+          -25.0
+        ],
+        [
+          498.23987,
+          -25.65257
+        ],
+        [
+          498.75735,
+          -26.24264
+        ],
+        [
+          499.34744,
+          -26.76012
+        ],
+        [
+          500.0,
+          -27.19615
+        ],
+        [
+          500.70389,
+          -27.54328
+        ],
+        [
+          501.44708,
+          -27.79556
+        ],
+        [
+          502.21686,
+          -27.94867
+        ],
+        [
+          503.0,
+          -28.0
+        ],
+        [
+          503.78317,
+          -27.94867
+        ],
+        [
+          504.55292,
+          -27.79556
+        ],
+        [
+          505.29611,
+          -27.54328
+        ],
+        [
+          506.0,
+          -27.19615
+        ],
+        [
+          506.65256,
+          -26.76012
+        ],
+        [
+          507.24265,
+          -26.24264
+        ],
+        [
+          507.76013,
+          -25.65257
+        ],
+        [
+          508.19617,
+          -25.0
+        ],
+        [
+          508.54327,
+          -24.2961
+        ],
+        [
+          508.79556,
+          -23.55291
+        ],
+        [
+          508.94867,
+          -22.78316
+        ],
+        [
+          509.0,
+          -22.0
+        ],
+        [
+          508.94867,
+          -21.21684
+        ],
+        [
+          508.79556,
+          -20.44708
+        ],
+        [
+          508.54327,
+          -19.7039
+        ],
+        [
+          508.19617,
+          -19.0
+        ],
+        [
+          507.76013,
+          -18.34743
+        ],
+        [
+          507.24265,
+          -17.75736
+        ],
+        [
+          506.65256,
+          -17.23988
+        ],
+        [
+          506.0,
+          -16.80385
+        ],
+        [
+          505.29611,
+          -16.45672
+        ],
+        [
+          504.55292,
+          -16.20444
+        ],
+        [
+          503.78314,
+          -16.05133
+        ],
+        [
+          503.0,
+          -16.0
+        ],
+        [
+          502.21683,
+          -16.05133
+        ],
+        [
+          501.44708,
+          -16.20444
+        ],
+        [
+          500.70389,
+          -16.45672
+        ],
+        [
+          500.0,
+          -16.80385
+        ],
+        [
+          499.34744,
+          -17.23988
+        ],
+        [
+          498.75735,
+          -17.75736
+        ],
+        [
+          498.23987,
+          -18.34743
+        ],
+        [
+          497.80383,
+          -19.0
+        ],
+        [
+          497.45673,
+          -19.7039
+        ],
+        [
+          497.20444,
+          -20.44709
+        ],
+        [
+          497.05133,
+          -21.21684
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Light AA 503 1",
+      "part": "light_aa_mount",
+      "x": 503,
+      "y": 22,
+      "footprint_mm": [
+        497.0,
+        15.999999046325684,
+        514.0,
+        28.000001907348633
+      ],
+      "base_perimeter_mm": [
+        [
+          497.0,
+          22.0
+        ],
+        [
+          497.05133,
+          21.21684
+        ],
+        [
+          497.20444,
+          20.44708
+        ],
+        [
+          497.45673,
+          19.7039
+        ],
+        [
+          497.80383,
+          19.0
+        ],
+        [
+          498.23987,
+          18.34743
+        ],
+        [
+          498.75735,
+          17.75736
+        ],
+        [
+          499.34744,
+          17.23988
+        ],
+        [
+          500.0,
+          16.80385
+        ],
+        [
+          500.70389,
+          16.45672
+        ],
+        [
+          501.44708,
+          16.20444
+        ],
+        [
+          502.21686,
+          16.05133
+        ],
+        [
+          503.0,
+          16.0
+        ],
+        [
+          503.78317,
+          16.05133
+        ],
+        [
+          504.55292,
+          16.20444
+        ],
+        [
+          505.29611,
+          16.45672
+        ],
+        [
+          506.0,
+          16.80385
+        ],
+        [
+          506.65256,
+          17.23988
+        ],
+        [
+          507.24265,
+          17.75736
+        ],
+        [
+          507.76013,
+          18.34743
+        ],
+        [
+          508.19617,
+          19.0
+        ],
+        [
+          508.54327,
+          19.7039
+        ],
+        [
+          508.79556,
+          20.44709
+        ],
+        [
+          508.94867,
+          21.21684
+        ],
+        [
+          509.0,
+          22.0
+        ],
+        [
+          508.94867,
+          22.78316
+        ],
+        [
+          508.79556,
+          23.55292
+        ],
+        [
+          508.54327,
+          24.2961
+        ],
+        [
+          508.19617,
+          25.0
+        ],
+        [
+          507.76013,
+          25.65257
+        ],
+        [
+          507.24265,
+          26.24264
+        ],
+        [
+          506.65256,
+          26.76012
+        ],
+        [
+          506.0,
+          27.19615
+        ],
+        [
+          505.29611,
+          27.54328
+        ],
+        [
+          504.55292,
+          27.79556
+        ],
+        [
+          503.78314,
+          27.94867
+        ],
+        [
+          503.0,
+          28.0
+        ],
+        [
+          502.21683,
+          27.94867
+        ],
+        [
+          501.44708,
+          27.79556
+        ],
+        [
+          500.70389,
+          27.54328
+        ],
+        [
+          500.0,
+          27.19615
+        ],
+        [
+          499.34744,
+          26.76012
+        ],
+        [
+          498.75735,
+          26.24264
+        ],
+        [
+          498.23987,
+          25.65257
+        ],
+        [
+          497.80383,
+          25.0
+        ],
+        [
+          497.45673,
+          24.2961
+        ],
+        [
+          497.20444,
+          23.55291
+        ],
+        [
+          497.05133,
+          22.78316
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 76 -1",
+      "part": "railing_shoe",
+      "x": 76,
+      "y": -33.60235714285714,
+      "footprint_mm": [
+        74.19999694824219,
+        -35.4023551940918,
+        77.80000305175781,
+        -31.802356719970703
+      ],
+      "base_perimeter_mm": [
+        [
+          74.55,
+          -35.05236
+        ],
+        [
+          77.45,
+          -35.05236
+        ],
+        [
+          77.45,
+          -32.15236
+        ],
+        [
+          74.55,
+          -32.15236
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 112 -1",
+      "part": "railing_shoe",
+      "x": 112,
+      "y": -43.53325,
+      "footprint_mm": [
+        110.19999694824219,
+        -45.333248138427734,
+        113.80000305175781,
+        -41.73324966430664
+      ],
+      "base_perimeter_mm": [
+        [
+          110.55,
+          -44.98325
+        ],
+        [
+          113.45,
+          -44.98325
+        ],
+        [
+          113.45,
+          -42.08325
+        ],
+        [
+          110.55,
+          -42.08325
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 195 -1",
+      "part": "railing_shoe",
+      "x": 195,
+      "y": -54.53725510204082,
+      "footprint_mm": [
+        193.1999969482422,
+        -56.33725357055664,
+        196.8000030517578,
+        -52.73725509643555
+      ],
+      "base_perimeter_mm": [
+        [
+          193.55,
+          -55.98726
+        ],
+        [
+          196.45,
+          -55.98726
+        ],
+        [
+          196.45,
+          -53.08725
+        ],
+        [
+          193.55,
+          -53.08725
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 335 -1",
+      "part": "railing_shoe",
+      "x": 335,
+      "y": -56.325,
+      "footprint_mm": [
+        333.20001220703125,
+        -58.125,
+        336.79998779296875,
+        -54.525001525878906
+      ],
+      "base_perimeter_mm": [
+        [
+          333.54999,
+          -57.775
+        ],
+        [
+          336.45001,
+          -57.775
+        ],
+        [
+          336.45001,
+          -54.875
+        ],
+        [
+          333.54999,
+          -54.875
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 405 -1",
+      "part": "railing_shoe",
+      "x": 405,
+      "y": -55.90598214285715,
+      "footprint_mm": [
+        403.20001220703125,
+        -57.70598220825195,
+        406.79998779296875,
+        -54.10598373413086
+      ],
+      "base_perimeter_mm": [
+        [
+          403.54999,
+          -57.35598
+        ],
+        [
+          406.45001,
+          -57.35598
+        ],
+        [
+          406.45001,
+          -54.45598
+        ],
+        [
+          403.54999,
+          -54.45598
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 535 -1",
+      "part": "railing_shoe",
+      "x": 535,
+      "y": -52.93926785714286,
+      "footprint_mm": [
+        533.2000122070312,
+        -54.73926544189453,
+        536.7999877929688,
+        -51.13926696777344
+      ],
+      "base_perimeter_mm": [
+        [
+          533.54999,
+          -54.38927
+        ],
+        [
+          536.45001,
+          -54.38927
+        ],
+        [
+          536.45001,
+          -51.48927
+        ],
+        [
+          533.54999,
+          -51.48927
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 614 -1",
+      "part": "railing_shoe",
+      "x": 614,
+      "y": -39.43467857142857,
+      "footprint_mm": [
+        612.2000122070312,
+        -41.234676361083984,
+        615.7999877929688,
+        -37.63467788696289
+      ],
+      "base_perimeter_mm": [
+        [
+          612.54999,
+          -40.88468
+        ],
+        [
+          615.45001,
+          -40.88468
+        ],
+        [
+          615.45001,
+          -37.98468
+        ],
+        [
+          612.54999,
+          -37.98468
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 650 -1",
+      "part": "railing_shoe",
+      "x": 650,
+      "y": -27.622785714285747,
+      "footprint_mm": [
+        648.2000122070312,
+        -29.42278480529785,
+        651.7999877929688,
+        -25.822786331176758
+      ],
+      "base_perimeter_mm": [
+        [
+          648.54999,
+          -29.07279
+        ],
+        [
+          651.45001,
+          -29.07279
+        ],
+        [
+          651.45001,
+          -26.17278
+        ],
+        [
+          648.54999,
+          -26.17278
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 76 1",
+      "part": "railing_shoe",
+      "x": 76,
+      "y": 33.60235714285714,
+      "footprint_mm": [
+        74.19999694824219,
+        31.802356719970703,
+        77.80000305175781,
+        35.4023551940918
+      ],
+      "base_perimeter_mm": [
+        [
+          74.55,
+          32.15236
+        ],
+        [
+          77.45,
+          32.15236
+        ],
+        [
+          77.45,
+          35.05236
+        ],
+        [
+          74.55,
+          35.05236
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 112 1",
+      "part": "railing_shoe",
+      "x": 112,
+      "y": 43.53325,
+      "footprint_mm": [
+        110.19999694824219,
+        41.73324966430664,
+        113.80000305175781,
+        45.333248138427734
+      ],
+      "base_perimeter_mm": [
+        [
+          110.55,
+          42.08325
+        ],
+        [
+          113.45,
+          42.08325
+        ],
+        [
+          113.45,
+          44.98325
+        ],
+        [
+          110.55,
+          44.98325
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 195 1",
+      "part": "railing_shoe",
+      "x": 195,
+      "y": 54.53725510204082,
+      "footprint_mm": [
+        193.1999969482422,
+        52.73725509643555,
+        196.8000030517578,
+        56.33725357055664
+      ],
+      "base_perimeter_mm": [
+        [
+          193.55,
+          53.08725
+        ],
+        [
+          196.45,
+          53.08725
+        ],
+        [
+          196.45,
+          55.98726
+        ],
+        [
+          193.55,
+          55.98726
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 335 1",
+      "part": "railing_shoe",
+      "x": 335,
+      "y": 56.325,
+      "footprint_mm": [
+        333.20001220703125,
+        54.525001525878906,
+        336.79998779296875,
+        58.125
+      ],
+      "base_perimeter_mm": [
+        [
+          333.54999,
+          54.875
+        ],
+        [
+          336.45001,
+          54.875
+        ],
+        [
+          336.45001,
+          57.775
+        ],
+        [
+          333.54999,
+          57.775
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 405 1",
+      "part": "railing_shoe",
+      "x": 405,
+      "y": 55.90598214285715,
+      "footprint_mm": [
+        403.20001220703125,
+        54.10598373413086,
+        406.79998779296875,
+        57.70598220825195
+      ],
+      "base_perimeter_mm": [
+        [
+          403.54999,
+          54.45598
+        ],
+        [
+          406.45001,
+          54.45598
+        ],
+        [
+          406.45001,
+          57.35598
+        ],
+        [
+          403.54999,
+          57.35598
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 535 1",
+      "part": "railing_shoe",
+      "x": 535,
+      "y": 52.93926785714286,
+      "footprint_mm": [
+        533.2000122070312,
+        51.13926696777344,
+        536.7999877929688,
+        54.73926544189453
+      ],
+      "base_perimeter_mm": [
+        [
+          533.54999,
+          51.48927
+        ],
+        [
+          536.45001,
+          51.48927
+        ],
+        [
+          536.45001,
+          54.38927
+        ],
+        [
+          533.54999,
+          54.38927
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 614 1",
+      "part": "railing_shoe",
+      "x": 614,
+      "y": 39.43467857142857,
+      "footprint_mm": [
+        612.2000122070312,
+        37.63467788696289,
+        615.7999877929688,
+        41.234676361083984
+      ],
+      "base_perimeter_mm": [
+        [
+          612.54999,
+          37.98468
+        ],
+        [
+          615.45001,
+          37.98468
+        ],
+        [
+          615.45001,
+          40.88468
+        ],
+        [
+          612.54999,
+          40.88468
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Rail foot 650 1",
+      "part": "railing_shoe",
+      "x": 650,
+      "y": 27.622785714285747,
+      "footprint_mm": [
+        648.2000122070312,
+        25.822786331176758,
+        651.7999877929688,
+        29.42278480529785
+      ],
+      "base_perimeter_mm": [
+        [
+          648.54999,
+          26.17278
+        ],
+        [
+          651.45001,
+          26.17278
+        ],
+        [
+          651.45001,
+          29.07279
+        ],
+        [
+          648.54999,
+          29.07279
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Aft rigging foot -1",
+      "part": "railing_shoe",
+      "x": 660,
+      "y": -22,
+      "footprint_mm": [
+        658.2000122070312,
+        -23.799999237060547,
+        661.7999877929688,
+        -20.200000762939453
+      ],
+      "base_perimeter_mm": [
+        [
+          658.54999,
+          -23.45
+        ],
+        [
+          661.45001,
+          -23.45
+        ],
+        [
+          661.45001,
+          -20.55
+        ],
+        [
+          658.54999,
+          -20.55
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Aft rigging foot 1",
+      "part": "railing_shoe",
+      "x": 660,
+      "y": 22,
+      "footprint_mm": [
+        658.2000122070312,
+        20.200000762939453,
+        661.7999877929688,
+        23.799999237060547
+      ],
+      "base_perimeter_mm": [
+        [
+          658.54999,
+          20.55
+        ],
+        [
+          661.45001,
+          20.55
+        ],
+        [
+          661.45001,
+          23.45
+        ],
+        [
+          658.54999,
+          23.45
+        ]
+      ],
+      "drills_mm": []
+    },
+    {
+      "id": "Aft ladder shoe",
+      "part": "ladder_foot",
+      "x": 475,
+      "y": -19,
+      "footprint_mm": [
+        471.5,
+        -20.600000381469727,
+        478.5,
+        -17.399999618530273
+      ],
+      "base_perimeter_mm": [
+        [
+          471.79999,
+          -20.3
+        ],
+        [
+          478.20001,
+          -20.3
+        ],
+        [
+          478.20001,
+          -17.7
+        ],
+        [
+          471.79999,
+          -17.7
+        ]
+      ],
+      "drills_mm": []
     }
   ],
-  "fabrication": []
+  "fabrication": [
+    {
+      "id": "Davit upright 370 -1",
+      "stock": "brass rod",
+      "diameter_mm": 1.2,
+      "length_mm": 14.0,
+      "start_mm": [
+        370,
+        -32,
+        16
+      ],
+      "end_mm": [
+        370,
+        -32,
+        30
+      ]
+    },
+    {
+      "id": "Davit arm 370 -1",
+      "stock": "brass rod",
+      "diameter_mm": 1.2,
+      "length_mm": 11.79,
+      "start_mm": [
+        370,
+        -32,
+        30
+      ],
+      "end_mm": [
+        379,
+        -25,
+        33
+      ]
+    },
+    {
+      "id": "Davit hoist 370 -1",
+      "stock": "wire/thread",
+      "diameter_mm": 0.35,
+      "length_mm": 7.8,
+      "start_mm": [
+        379,
+        -25,
+        33
+      ],
+      "end_mm": [
+        379,
+        -25,
+        25.2
+      ]
+    },
+    {
+      "id": "Davit upright 412 -1",
+      "stock": "brass rod",
+      "diameter_mm": 1.2,
+      "length_mm": 14.0,
+      "start_mm": [
+        412,
+        -32,
+        16
+      ],
+      "end_mm": [
+        412,
+        -32,
+        30
+      ]
+    },
+    {
+      "id": "Davit arm 412 -1",
+      "stock": "brass rod",
+      "diameter_mm": 1.2,
+      "length_mm": 11.79,
+      "start_mm": [
+        412,
+        -32,
+        30
+      ],
+      "end_mm": [
+        403,
+        -25,
+        33
+      ]
+    },
+    {
+      "id": "Davit hoist 412 -1",
+      "stock": "wire/thread",
+      "diameter_mm": 0.35,
+      "length_mm": 7.8,
+      "start_mm": [
+        403,
+        -25,
+        33
+      ],
+      "end_mm": [
+        403,
+        -25,
+        25.2
+      ]
+    },
+    {
+      "id": "Davit upright 370 1",
+      "stock": "brass rod",
+      "diameter_mm": 1.2,
+      "length_mm": 14.0,
+      "start_mm": [
+        370,
+        32,
+        16
+      ],
+      "end_mm": [
+        370,
+        32,
+        30
+      ]
+    },
+    {
+      "id": "Davit arm 370 1",
+      "stock": "brass rod",
+      "diameter_mm": 1.2,
+      "length_mm": 11.79,
+      "start_mm": [
+        370,
+        32,
+        30
+      ],
+      "end_mm": [
+        379,
+        25,
+        33
+      ]
+    },
+    {
+      "id": "Davit hoist 370 1",
+      "stock": "wire/thread",
+      "diameter_mm": 0.35,
+      "length_mm": 7.8,
+      "start_mm": [
+        379,
+        25,
+        33
+      ],
+      "end_mm": [
+        379,
+        25,
+        25.2
+      ]
+    },
+    {
+      "id": "Davit upright 412 1",
+      "stock": "brass rod",
+      "diameter_mm": 1.2,
+      "length_mm": 14.0,
+      "start_mm": [
+        412,
+        32,
+        16
+      ],
+      "end_mm": [
+        412,
+        32,
+        30
+      ]
+    },
+    {
+      "id": "Davit arm 412 1",
+      "stock": "brass rod",
+      "diameter_mm": 1.2,
+      "length_mm": 11.79,
+      "start_mm": [
+        412,
+        32,
+        30
+      ],
+      "end_mm": [
+        403,
+        25,
+        33
+      ]
+    },
+    {
+      "id": "Davit hoist 412 1",
+      "stock": "wire/thread",
+      "diameter_mm": 0.35,
+      "length_mm": 7.8,
+      "start_mm": [
+        403,
+        25,
+        33
+      ],
+      "end_mm": [
+        403,
+        25,
+        25.2
+      ]
+    },
+    {
+      "id": "Main mast",
+      "stock": "brass rod",
+      "diameter_mm": 2,
+      "length_mm": 129.0,
+      "start_mm": [
+        340,
+        0,
+        16
+      ],
+      "end_mm": [
+        340,
+        0,
+        145
+      ]
+    },
+    {
+      "id": "Tripod stay -1",
+      "stock": "brass rod",
+      "diameter_mm": 1.2,
+      "length_mm": 88.062,
+      "start_mm": [
+        353,
+        -19,
+        16
+      ],
+      "end_mm": [
+        340,
+        0,
+        101
+      ]
+    },
+    {
+      "id": "Tripod stay 1",
+      "stock": "brass rod",
+      "diameter_mm": 1.2,
+      "length_mm": 88.062,
+      "start_mm": [
+        353,
+        19,
+        16
+      ],
+      "end_mm": [
+        340,
+        0,
+        101
+      ]
+    },
+    {
+      "id": "Upper yard",
+      "stock": "brass rod",
+      "diameter_mm": 1,
+      "length_mm": 46.0,
+      "start_mm": [
+        340,
+        -23,
+        121
+      ],
+      "end_mm": [
+        340,
+        23,
+        121
+      ]
+    },
+    {
+      "id": "Rail stanchion 76 -1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        76,
+        -33.60235714285714,
+        0.8
+      ],
+      "end_mm": [
+        76,
+        -33.60235714285714,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail stanchion 112 -1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        112,
+        -43.53325,
+        0.8
+      ],
+      "end_mm": [
+        112,
+        -43.53325,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail stanchion 195 -1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        195,
+        -54.53725510204082,
+        0.8
+      ],
+      "end_mm": [
+        195,
+        -54.53725510204082,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail run 76-112 -1 z5.3",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 37.345,
+      "start_mm": [
+        76,
+        -33.60235714285714,
+        5.3
+      ],
+      "end_mm": [
+        112,
+        -43.53325,
+        5.3
+      ]
+    },
+    {
+      "id": "Rail run 76-112 -1 z9.0",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 37.345,
+      "start_mm": [
+        76,
+        -33.60235714285714,
+        9.0
+      ],
+      "end_mm": [
+        112,
+        -43.53325,
+        9.0
+      ]
+    },
+    {
+      "id": "Rail run 112-195 -1 z5.3",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 83.726,
+      "start_mm": [
+        112,
+        -43.53325,
+        5.3
+      ],
+      "end_mm": [
+        195,
+        -54.53725510204082,
+        5.3
+      ]
+    },
+    {
+      "id": "Rail run 112-195 -1 z9.0",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 83.726,
+      "start_mm": [
+        112,
+        -43.53325,
+        9.0
+      ],
+      "end_mm": [
+        195,
+        -54.53725510204082,
+        9.0
+      ]
+    },
+    {
+      "id": "Rail stanchion 335 -1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        335,
+        -56.325,
+        0.8
+      ],
+      "end_mm": [
+        335,
+        -56.325,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail stanchion 405 -1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        405,
+        -55.90598214285715,
+        0.8
+      ],
+      "end_mm": [
+        405,
+        -55.90598214285715,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail run 335-405 -1 z5.3",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 70.001,
+      "start_mm": [
+        335,
+        -56.325,
+        5.3
+      ],
+      "end_mm": [
+        405,
+        -55.90598214285715,
+        5.3
+      ]
+    },
+    {
+      "id": "Rail run 335-405 -1 z9.0",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 70.001,
+      "start_mm": [
+        335,
+        -56.325,
+        9.0
+      ],
+      "end_mm": [
+        405,
+        -55.90598214285715,
+        9.0
+      ]
+    },
+    {
+      "id": "Rail stanchion 535 -1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        535,
+        -52.93926785714286,
+        0.8
+      ],
+      "end_mm": [
+        535,
+        -52.93926785714286,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail stanchion 614 -1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        614,
+        -39.43467857142857,
+        0.8
+      ],
+      "end_mm": [
+        614,
+        -39.43467857142857,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail stanchion 650 -1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        650,
+        -27.622785714285747,
+        0.8
+      ],
+      "end_mm": [
+        650,
+        -27.622785714285747,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail run 535-614 -1 z5.3",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 80.146,
+      "start_mm": [
+        535,
+        -52.93926785714286,
+        5.3
+      ],
+      "end_mm": [
+        614,
+        -39.43467857142857,
+        5.3
+      ]
+    },
+    {
+      "id": "Rail run 535-614 -1 z9.0",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 80.146,
+      "start_mm": [
+        535,
+        -52.93926785714286,
+        9.0
+      ],
+      "end_mm": [
+        614,
+        -39.43467857142857,
+        9.0
+      ]
+    },
+    {
+      "id": "Rail run 614-650 -1 z5.3",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 37.888,
+      "start_mm": [
+        614,
+        -39.43467857142857,
+        5.3
+      ],
+      "end_mm": [
+        650,
+        -27.622785714285747,
+        5.3
+      ]
+    },
+    {
+      "id": "Rail run 614-650 -1 z9.0",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 37.888,
+      "start_mm": [
+        614,
+        -39.43467857142857,
+        9.0
+      ],
+      "end_mm": [
+        650,
+        -27.622785714285747,
+        9.0
+      ]
+    },
+    {
+      "id": "Rail stanchion 76 1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        76,
+        33.60235714285714,
+        0.8
+      ],
+      "end_mm": [
+        76,
+        33.60235714285714,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail stanchion 112 1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        112,
+        43.53325,
+        0.8
+      ],
+      "end_mm": [
+        112,
+        43.53325,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail stanchion 195 1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        195,
+        54.53725510204082,
+        0.8
+      ],
+      "end_mm": [
+        195,
+        54.53725510204082,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail run 76-112 1 z5.3",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 37.345,
+      "start_mm": [
+        76,
+        33.60235714285714,
+        5.3
+      ],
+      "end_mm": [
+        112,
+        43.53325,
+        5.3
+      ]
+    },
+    {
+      "id": "Rail run 76-112 1 z9.0",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 37.345,
+      "start_mm": [
+        76,
+        33.60235714285714,
+        9.0
+      ],
+      "end_mm": [
+        112,
+        43.53325,
+        9.0
+      ]
+    },
+    {
+      "id": "Rail run 112-195 1 z5.3",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 83.726,
+      "start_mm": [
+        112,
+        43.53325,
+        5.3
+      ],
+      "end_mm": [
+        195,
+        54.53725510204082,
+        5.3
+      ]
+    },
+    {
+      "id": "Rail run 112-195 1 z9.0",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 83.726,
+      "start_mm": [
+        112,
+        43.53325,
+        9.0
+      ],
+      "end_mm": [
+        195,
+        54.53725510204082,
+        9.0
+      ]
+    },
+    {
+      "id": "Rail stanchion 335 1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        335,
+        56.325,
+        0.8
+      ],
+      "end_mm": [
+        335,
+        56.325,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail stanchion 405 1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        405,
+        55.90598214285715,
+        0.8
+      ],
+      "end_mm": [
+        405,
+        55.90598214285715,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail run 335-405 1 z5.3",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 70.001,
+      "start_mm": [
+        335,
+        56.325,
+        5.3
+      ],
+      "end_mm": [
+        405,
+        55.90598214285715,
+        5.3
+      ]
+    },
+    {
+      "id": "Rail run 335-405 1 z9.0",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 70.001,
+      "start_mm": [
+        335,
+        56.325,
+        9.0
+      ],
+      "end_mm": [
+        405,
+        55.90598214285715,
+        9.0
+      ]
+    },
+    {
+      "id": "Rail stanchion 535 1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        535,
+        52.93926785714286,
+        0.8
+      ],
+      "end_mm": [
+        535,
+        52.93926785714286,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail stanchion 614 1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        614,
+        39.43467857142857,
+        0.8
+      ],
+      "end_mm": [
+        614,
+        39.43467857142857,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail stanchion 650 1",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 8.6,
+      "start_mm": [
+        650,
+        27.622785714285747,
+        0.8
+      ],
+      "end_mm": [
+        650,
+        27.622785714285747,
+        9.4
+      ]
+    },
+    {
+      "id": "Rail run 535-614 1 z5.3",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 80.146,
+      "start_mm": [
+        535,
+        52.93926785714286,
+        5.3
+      ],
+      "end_mm": [
+        614,
+        39.43467857142857,
+        5.3
+      ]
+    },
+    {
+      "id": "Rail run 535-614 1 z9.0",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 80.146,
+      "start_mm": [
+        535,
+        52.93926785714286,
+        9.0
+      ],
+      "end_mm": [
+        614,
+        39.43467857142857,
+        9.0
+      ]
+    },
+    {
+      "id": "Rail run 614-650 1 z5.3",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 37.888,
+      "start_mm": [
+        614,
+        39.43467857142857,
+        5.3
+      ],
+      "end_mm": [
+        650,
+        27.622785714285747,
+        5.3
+      ]
+    },
+    {
+      "id": "Rail run 614-650 1 z9.0",
+      "stock": "brass wire",
+      "diameter_mm": 0.45,
+      "length_mm": 37.888,
+      "start_mm": [
+        614,
+        39.43467857142857,
+        9.0
+      ],
+      "end_mm": [
+        650,
+        27.622785714285747,
+        9.0
+      ]
+    },
+    {
+      "id": "Aft mast rigging -1",
+      "stock": "dark thread",
+      "diameter_mm": 0.25,
+      "length_mm": 350.701,
+      "start_mm": [
+        340,
+        0,
+        143
+      ],
+      "end_mm": [
+        660,
+        -22,
+        1.2
+      ]
+    },
+    {
+      "id": "Aft mast rigging 1",
+      "stock": "dark thread",
+      "diameter_mm": 0.25,
+      "length_mm": 350.701,
+      "start_mm": [
+        340,
+        0,
+        143
+      ],
+      "end_mm": [
+        660,
+        22,
+        1.2
+      ]
+    },
+    {
+      "id": "Bridge ladder stile -2.2",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 19.0,
+      "start_mm": [
+        323.8,
+        -25,
+        16
+      ],
+      "end_mm": [
+        323.8,
+        -25,
+        35
+      ]
+    },
+    {
+      "id": "Bridge ladder stile 2.2",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 19.0,
+      "start_mm": [
+        328.2,
+        -25,
+        16
+      ],
+      "end_mm": [
+        328.2,
+        -25,
+        35
+      ]
+    },
+    {
+      "id": "Bridge ladder rung 4",
+      "stock": "brass wire",
+      "diameter_mm": 0.6,
+      "length_mm": 4.4,
+      "start_mm": [
+        323.8,
+        -25,
+        19
+      ],
+      "end_mm": [
+        328.2,
+        -25,
+        19
+      ]
+    },
+    {
+      "id": "Bridge ladder rung 7",
+      "stock": "brass wire",
+      "diameter_mm": 0.6,
+      "length_mm": 4.4,
+      "start_mm": [
+        323.8,
+        -25,
+        22
+      ],
+      "end_mm": [
+        328.2,
+        -25,
+        22
+      ]
+    },
+    {
+      "id": "Bridge ladder rung 10",
+      "stock": "brass wire",
+      "diameter_mm": 0.6,
+      "length_mm": 4.4,
+      "start_mm": [
+        323.8,
+        -25,
+        25
+      ],
+      "end_mm": [
+        328.2,
+        -25,
+        25
+      ]
+    },
+    {
+      "id": "Bridge ladder rung 13",
+      "stock": "brass wire",
+      "diameter_mm": 0.6,
+      "length_mm": 4.4,
+      "start_mm": [
+        323.8,
+        -25,
+        28
+      ],
+      "end_mm": [
+        328.2,
+        -25,
+        28
+      ]
+    },
+    {
+      "id": "Bridge ladder rung 16",
+      "stock": "brass wire",
+      "diameter_mm": 0.6,
+      "length_mm": 4.4,
+      "start_mm": [
+        323.8,
+        -25,
+        31
+      ],
+      "end_mm": [
+        328.2,
+        -25,
+        31
+      ]
+    },
+    {
+      "id": "Bridge ladder rung 19",
+      "stock": "brass wire",
+      "diameter_mm": 0.6,
+      "length_mm": 4.4,
+      "start_mm": [
+        323.8,
+        -25,
+        34
+      ],
+      "end_mm": [
+        328.2,
+        -25,
+        34
+      ]
+    },
+    {
+      "id": "Bridge ladder top bracket -2.2",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 5.5,
+      "start_mm": [
+        323.8,
+        -25,
+        35
+      ],
+      "end_mm": [
+        323.8,
+        -19.5,
+        35
+      ]
+    },
+    {
+      "id": "Bridge ladder top bracket 2.2",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 5.5,
+      "start_mm": [
+        328.2,
+        -25,
+        35
+      ],
+      "end_mm": [
+        328.2,
+        -19.5,
+        35
+      ]
+    },
+    {
+      "id": "Aft ladder stile -2.2",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 26.0,
+      "start_mm": [
+        472.8,
+        -19,
+        1
+      ],
+      "end_mm": [
+        472.8,
+        -19,
+        27
+      ]
+    },
+    {
+      "id": "Aft ladder stile 2.2",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 26.0,
+      "start_mm": [
+        477.2,
+        -19,
+        1
+      ],
+      "end_mm": [
+        477.2,
+        -19,
+        27
+      ]
+    },
+    {
+      "id": "Aft ladder rung 4",
+      "stock": "brass wire",
+      "diameter_mm": 0.6,
+      "length_mm": 4.4,
+      "start_mm": [
+        472.8,
+        -19,
+        4
+      ],
+      "end_mm": [
+        477.2,
+        -19,
+        4
+      ]
+    },
+    {
+      "id": "Aft ladder rung 7",
+      "stock": "brass wire",
+      "diameter_mm": 0.6,
+      "length_mm": 4.4,
+      "start_mm": [
+        472.8,
+        -19,
+        7
+      ],
+      "end_mm": [
+        477.2,
+        -19,
+        7
+      ]
+    },
+    {
+      "id": "Aft ladder rung 10",
+      "stock": "brass wire",
+      "diameter_mm": 0.6,
+      "length_mm": 4.4,
+      "start_mm": [
+        472.8,
+        -19,
+        10
+      ],
+      "end_mm": [
+        477.2,
+        -19,
+        10
+      ]
+    },
+    {
+      "id": "Aft ladder rung 13",
+      "stock": "brass wire",
+      "diameter_mm": 0.6,
+      "length_mm": 4.4,
+      "start_mm": [
+        472.8,
+        -19,
+        13
+      ],
+      "end_mm": [
+        477.2,
+        -19,
+        13
+      ]
+    },
+    {
+      "id": "Aft ladder rung 16",
+      "stock": "brass wire",
+      "diameter_mm": 0.6,
+      "length_mm": 4.4,
+      "start_mm": [
+        472.8,
+        -19,
+        16
+      ],
+      "end_mm": [
+        477.2,
+        -19,
+        16
+      ]
+    },
+    {
+      "id": "Aft ladder rung 19",
+      "stock": "brass wire",
+      "diameter_mm": 0.6,
+      "length_mm": 4.4,
+      "start_mm": [
+        472.8,
+        -19,
+        19
+      ],
+      "end_mm": [
+        477.2,
+        -19,
+        19
+      ]
+    },
+    {
+      "id": "Aft ladder rung 22",
+      "stock": "brass wire",
+      "diameter_mm": 0.6,
+      "length_mm": 4.4,
+      "start_mm": [
+        472.8,
+        -19,
+        22
+      ],
+      "end_mm": [
+        477.2,
+        -19,
+        22
+      ]
+    },
+    {
+      "id": "Aft ladder rung 25",
+      "stock": "brass wire",
+      "diameter_mm": 0.6,
+      "length_mm": 4.4,
+      "start_mm": [
+        472.8,
+        -19,
+        25
+      ],
+      "end_mm": [
+        477.2,
+        -19,
+        25
+      ]
+    },
+    {
+      "id": "Aft ladder top bracket -2.2",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 4.0,
+      "start_mm": [
+        472.8,
+        -19,
+        27
+      ],
+      "end_mm": [
+        472.8,
+        -15,
+        27
+      ]
+    },
+    {
+      "id": "Aft ladder top bracket 2.2",
+      "stock": "brass rod",
+      "diameter_mm": 0.8,
+      "length_mm": 4.0,
+      "start_mm": [
+        477.2,
+        -19,
+        27
+      ],
+      "end_mm": [
+        477.2,
+        -15,
+        27
+      ]
+    },
+    {
+      "id": "Anchor chains",
+      "stock": "miniature chain, 1.5-2 mm link pitch",
+      "quantity": 2,
+      "length_mm": 26
+    }
+  ]
 }
