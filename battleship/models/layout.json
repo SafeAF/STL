@@ -1,0 +1,1149 @@
+{
+  "version": "0.2",
+  "units": "mm",
+  "hull": {
+    "length": 711.2,
+    "beam": 120.65,
+    "depth": 38.1,
+    "stations": [
+      [
+        0,
+        0
+      ],
+      [
+        0.025,
+        0.23
+      ],
+      [
+        0.05,
+        0.38
+      ],
+      [
+        0.1,
+        0.6
+      ],
+      [
+        0.15,
+        0.77
+      ],
+      [
+        0.2,
+        0.89
+      ],
+      [
+        0.25,
+        0.96
+      ],
+      [
+        0.32,
+        0.99
+      ],
+      [
+        0.42,
+        1
+      ],
+      [
+        0.5,
+        1
+      ],
+      [
+        0.6,
+        0.99
+      ],
+      [
+        0.7,
+        0.97
+      ],
+      [
+        0.76,
+        0.94
+      ],
+      [
+        0.82,
+        0.85
+      ],
+      [
+        0.87,
+        0.7
+      ],
+      [
+        0.92,
+        0.5
+      ],
+      [
+        0.96,
+        0.3
+      ],
+      [
+        0.985,
+        0.13
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "parameters": {
+    "version": "0.2",
+    "units": "mm",
+    "hull_dimensions_mm": [
+      711.2,
+      120.65,
+      38.1
+    ],
+    "diametral_clearance_mm": 0.35,
+    "pivot_diameter_mm": 4.0,
+    "main_barrel_peg_diameter_mm": 5.0,
+    "metal_socket_diameter_mm": 1.6,
+    "metal_rod_diameter_mm": 1.2,
+    "minimum_wall_mm": 1.2,
+    "layer_height_mm": 0.16,
+    "main_stations_mm": [
+      145,
+      231,
+      575
+    ],
+    "funnel_stations_mm": [
+      365,
+      417
+    ],
+    "render_samples": 64
+  },
+  "parts": {
+    "main_turret": {
+      "file": "parts/turrets/main_turret.stl",
+      "dimensions_mm": [
+        62.0,
+        52.0,
+        22.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "Socket roofs span 5.35 mm. Inspect bridging; localized support may help mantlet undersides.",
+      "test_piece": false,
+      "quantity": 3
+    },
+    "main_barrel_solid": {
+      "file": "parts/turrets/main_barrel_solid.stl",
+      "dimensions_mm": [
+        8.0,
+        8.0,
+        52.0
+      ],
+      "orientation": "Peg down, vertical; 4 mm brim",
+      "notes": "Solid decorative replica. Adhesive shoulder; no muzzle bore. Slow outer walls.",
+      "test_piece": false,
+      "quantity": 9
+    },
+    "barbette_low": {
+      "file": "parts/turrets/barbette_low.stl",
+      "dimensions_mm": [
+        55.0,
+        55.0,
+        7.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 2
+    },
+    "barbette_high": {
+      "file": "parts/turrets/barbette_high.stl",
+      "dimensions_mm": [
+        55.0,
+        55.0,
+        26.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 1
+    },
+    "pivot_pin": {
+      "file": "parts/turrets/pivot_pin.stl",
+      "dimensions_mm": [
+        4.0,
+        4.0,
+        12.0
+      ],
+      "orientation": "Flat end down; brim",
+      "notes": "Optional: substitute 4 mm steel/brass pin, deburr ends. Do not glue rotating half.",
+      "test_piece": false,
+      "quantity": 3
+    },
+    "deckhouse": {
+      "file": "parts/superstructure/deckhouse.stl",
+      "dimensions_mm": [
+        160.0,
+        72.0,
+        15.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 1
+    },
+    "conning_level": {
+      "file": "parts/superstructure/conning_level.stl",
+      "dimensions_mm": [
+        50.0,
+        44.0,
+        20.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 1
+    },
+    "bridge_level": {
+      "file": "parts/superstructure/bridge_level.stl",
+      "dimensions_mm": [
+        46.0,
+        52.0,
+        26.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "Flat bottom; support the underside of outer braces/roof lip if preview requires.",
+      "test_piece": false,
+      "quantity": 1
+    },
+    "observation_deck": {
+      "file": "parts/superstructure/observation_deck.stl",
+      "dimensions_mm": [
+        56.0,
+        58.0,
+        6.2
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 1
+    },
+    "wheelhouse": {
+      "file": "parts/superstructure/wheelhouse.stl",
+      "dimensions_mm": [
+        36.0,
+        36.0,
+        17.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 1
+    },
+    "director_pedestal": {
+      "file": "parts/superstructure/director_pedestal.stl",
+      "dimensions_mm": [
+        19.0,
+        19.0,
+        8.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 1
+    },
+    "rangefinder": {
+      "file": "parts/superstructure/rangefinder.stl",
+      "dimensions_mm": [
+        17.0,
+        42.0,
+        8.45
+      ],
+      "orientation": "Flat base down",
+      "notes": "Horizontal optical tube needs localized supports under outboard ends.",
+      "test_piece": false,
+      "quantity": 2
+    },
+    "aft_director_tower": {
+      "file": "parts/superstructure/aft_director_tower.stl",
+      "dimensions_mm": [
+        38.0,
+        35.0,
+        29.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "Roof lip may need localized support.",
+      "test_piece": false,
+      "quantity": 1
+    },
+    "funnel_open": {
+      "file": "parts/funnels/funnel_open.stl",
+      "dimensions_mm": [
+        32.0,
+        27.0,
+        44.0
+      ],
+      "orientation": "Flat base down",
+      "notes": "No supports expected; inspect preview",
+      "test_piece": false,
+      "quantity": 2
+    },
+    "secondary_turret": {
+      "file": "parts/turrets/secondary_turret.stl",
+      "dimensions_mm": [
+        26.0,
+        22.0,
+        13.5
+      ],
+      "orientation": "Flat base down",
+      "notes": "Twin decorative sockets; inspect bridging and mantlet undersides.",
+      "test_piece": false,
+      "quantity": 4
+    },
+    "secondary_barrel_solid": {
+      "file": "parts/turrets/secondary_barrel_solid.stl",
+      "dimensions_mm": [
+        4.2,
+        4.2,
+        24.0
+      ],
+      "orientation": "Peg down, vertical; 3 mm brim",
+      "notes": "Solid decorative barrel; no muzzle bore.",
+      "test_piece": false,
+      "quantity": 8
+    }
+  },
+  "instances": [
+    {
+      "id": "A barbette",
+      "part": "barbette_low",
+      "position_mm": [
+        145,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "A pivot",
+      "part": "pivot_pin",
+      "position_mm": [
+        145,
+        0,
+        1
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "A armor",
+      "part": "main_turret",
+      "position_mm": [
+        145,
+        0,
+        7.3
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "A barrel 1",
+      "part": "main_barrel_solid",
+      "position_mm": [
+        120,
+        -13,
+        17.3
+      ],
+      "rotation_deg": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "A barrel 2",
+      "part": "main_barrel_solid",
+      "position_mm": [
+        120,
+        0,
+        17.3
+      ],
+      "rotation_deg": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "A barrel 3",
+      "part": "main_barrel_solid",
+      "position_mm": [
+        120,
+        13,
+        17.3
+      ],
+      "rotation_deg": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "B barbette",
+      "part": "barbette_high",
+      "position_mm": [
+        231,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "B pivot",
+      "part": "pivot_pin",
+      "position_mm": [
+        231,
+        0,
+        20
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "B armor",
+      "part": "main_turret",
+      "position_mm": [
+        231,
+        0,
+        26.3
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "B barrel 1",
+      "part": "main_barrel_solid",
+      "position_mm": [
+        206,
+        -13,
+        36.3
+      ],
+      "rotation_deg": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "B barrel 2",
+      "part": "main_barrel_solid",
+      "position_mm": [
+        206,
+        0,
+        36.3
+      ],
+      "rotation_deg": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "B barrel 3",
+      "part": "main_barrel_solid",
+      "position_mm": [
+        206,
+        13,
+        36.3
+      ],
+      "rotation_deg": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Y barbette",
+      "part": "barbette_low",
+      "position_mm": [
+        575,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Y pivot",
+      "part": "pivot_pin",
+      "position_mm": [
+        575,
+        0,
+        1
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Y armor",
+      "part": "main_turret",
+      "position_mm": [
+        575,
+        0,
+        7.3
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Y barrel 1",
+      "part": "main_barrel_solid",
+      "position_mm": [
+        600,
+        -13,
+        17.3
+      ],
+      "rotation_deg": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Y barrel 2",
+      "part": "main_barrel_solid",
+      "position_mm": [
+        600,
+        0,
+        17.3
+      ],
+      "rotation_deg": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Y barrel 3",
+      "part": "main_barrel_solid",
+      "position_mm": [
+        600,
+        13,
+        17.3
+      ],
+      "rotation_deg": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Main deckhouse",
+      "part": "deckhouse",
+      "position_mm": [
+        365,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Armored conning level",
+      "part": "conning_level",
+      "position_mm": [
+        309,
+        0,
+        15
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Windowed bridge",
+      "part": "bridge_level",
+      "position_mm": [
+        309,
+        0,
+        35
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Bridge observation wings",
+      "part": "observation_deck",
+      "position_mm": [
+        309,
+        0,
+        61
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Upper wheelhouse",
+      "part": "wheelhouse",
+      "position_mm": [
+        305,
+        0,
+        63.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Forward director pedestal",
+      "part": "director_pedestal",
+      "position_mm": [
+        305,
+        0,
+        80.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Forward optical director",
+      "part": "rangefinder",
+      "position_mm": [
+        305,
+        0,
+        88.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Aft director tower",
+      "part": "aft_director_tower",
+      "position_mm": [
+        475,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Aft optical director",
+      "part": "rangefinder",
+      "position_mm": [
+        475,
+        0,
+        29
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Forward funnel",
+      "part": "funnel_open",
+      "position_mm": [
+        365,
+        0,
+        15
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Aft funnel",
+      "part": "funnel_open",
+      "position_mm": [
+        417,
+        0,
+        15
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Secondary 280 port",
+      "part": "secondary_turret",
+      "position_mm": [
+        280,
+        -44,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Secondary 280 port barrel 1",
+      "part": "secondary_barrel_solid",
+      "position_mm": [
+        285.00000047683716,
+        -53.0,
+        7
+      ],
+      "rotation_deg": [
+        90.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Secondary 280 port barrel 2",
+      "part": "secondary_barrel_solid",
+      "position_mm": [
+        275.00000047683716,
+        -53.0,
+        7
+      ],
+      "rotation_deg": [
+        90.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Secondary 280 starboard",
+      "part": "secondary_turret",
+      "position_mm": [
+        280,
+        44,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Secondary 280 starboard barrel 1",
+      "part": "secondary_barrel_solid",
+      "position_mm": [
+        275.00000047683716,
+        53.0,
+        7
+      ],
+      "rotation_deg": [
+        -90.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Secondary 280 starboard barrel 2",
+      "part": "secondary_barrel_solid",
+      "position_mm": [
+        285.00000047683716,
+        53.0,
+        7
+      ],
+      "rotation_deg": [
+        -90.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Secondary 455 port",
+      "part": "secondary_turret",
+      "position_mm": [
+        455,
+        -44,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Secondary 455 port barrel 1",
+      "part": "secondary_barrel_solid",
+      "position_mm": [
+        460.00000047683716,
+        -53.0,
+        7
+      ],
+      "rotation_deg": [
+        90.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Secondary 455 port barrel 2",
+      "part": "secondary_barrel_solid",
+      "position_mm": [
+        450.00000047683716,
+        -53.0,
+        7
+      ],
+      "rotation_deg": [
+        90.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Secondary 455 starboard",
+      "part": "secondary_turret",
+      "position_mm": [
+        455,
+        44,
+        0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Secondary 455 starboard barrel 1",
+      "part": "secondary_barrel_solid",
+      "position_mm": [
+        450.00000047683716,
+        53.0,
+        7
+      ],
+      "rotation_deg": [
+        -90.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Secondary 455 starboard barrel 2",
+      "part": "secondary_barrel_solid",
+      "position_mm": [
+        460.00000047683716,
+        53.0,
+        7
+      ],
+      "rotation_deg": [
+        -90.0,
+        0.0,
+        0.0
+      ],
+      "deck_mounted": false
+    }
+  ],
+  "deck_mounts": [
+    {
+      "id": "A barbette",
+      "part": "barbette_low",
+      "x": 145,
+      "y": 0,
+      "footprint_mm": [
+        117.5,
+        -27.5,
+        172.5,
+        27.5
+      ],
+      "drills_mm": [
+        {
+          "x": 128,
+          "y": 0,
+          "diameter": 2,
+          "depth": 3
+        },
+        {
+          "x": 162,
+          "y": 0,
+          "diameter": 2,
+          "depth": 3
+        }
+      ]
+    },
+    {
+      "id": "B barbette",
+      "part": "barbette_high",
+      "x": 231,
+      "y": 0,
+      "footprint_mm": [
+        203.5,
+        -27.5,
+        258.5,
+        27.5
+      ],
+      "drills_mm": [
+        {
+          "x": 214,
+          "y": 0,
+          "diameter": 2,
+          "depth": 3
+        },
+        {
+          "x": 248,
+          "y": 0,
+          "diameter": 2,
+          "depth": 3
+        }
+      ]
+    },
+    {
+      "id": "Y barbette",
+      "part": "barbette_low",
+      "x": 575,
+      "y": 0,
+      "footprint_mm": [
+        547.5,
+        -27.5,
+        602.5,
+        27.5
+      ],
+      "drills_mm": [
+        {
+          "x": 558,
+          "y": 0,
+          "diameter": 2,
+          "depth": 3
+        },
+        {
+          "x": 592,
+          "y": 0,
+          "diameter": 2,
+          "depth": 3
+        }
+      ]
+    },
+    {
+      "id": "Main deckhouse",
+      "part": "deckhouse",
+      "x": 365,
+      "y": 0,
+      "footprint_mm": [
+        285.0,
+        -36.0,
+        445.0,
+        36.0
+      ],
+      "drills_mm": [
+        {
+          "x": 305,
+          "y": -22,
+          "diameter": 2,
+          "depth": 3
+        },
+        {
+          "x": 305,
+          "y": 22,
+          "diameter": 2,
+          "depth": 3
+        },
+        {
+          "x": 425,
+          "y": -22,
+          "diameter": 2,
+          "depth": 3
+        },
+        {
+          "x": 425,
+          "y": 22,
+          "diameter": 2,
+          "depth": 3
+        }
+      ]
+    },
+    {
+      "id": "Aft director tower",
+      "part": "aft_director_tower",
+      "x": 475,
+      "y": 0,
+      "footprint_mm": [
+        456.0,
+        -17.5,
+        494.0,
+        17.5
+      ],
+      "drills_mm": [
+        {
+          "x": 465,
+          "y": 0,
+          "diameter": 2,
+          "depth": 3
+        },
+        {
+          "x": 485,
+          "y": 0,
+          "diameter": 2,
+          "depth": 3
+        }
+      ]
+    },
+    {
+      "id": "Secondary 280 port",
+      "part": "secondary_turret",
+      "x": 280,
+      "y": -44,
+      "footprint_mm": [
+        269.0,
+        -57.0,
+        291.0,
+        -31.0
+      ],
+      "drills_mm": [
+        {
+          "x": 280,
+          "y": -44,
+          "diameter": 2,
+          "depth": 3
+        }
+      ]
+    },
+    {
+      "id": "Secondary 280 starboard",
+      "part": "secondary_turret",
+      "x": 280,
+      "y": 44,
+      "footprint_mm": [
+        269.0,
+        31.0,
+        291.0,
+        57.0
+      ],
+      "drills_mm": [
+        {
+          "x": 280,
+          "y": 44,
+          "diameter": 2,
+          "depth": 3
+        }
+      ]
+    },
+    {
+      "id": "Secondary 455 port",
+      "part": "secondary_turret",
+      "x": 455,
+      "y": -44,
+      "footprint_mm": [
+        444.0,
+        -57.0,
+        466.0,
+        -31.0
+      ],
+      "drills_mm": [
+        {
+          "x": 455,
+          "y": -44,
+          "diameter": 2,
+          "depth": 3
+        }
+      ]
+    },
+    {
+      "id": "Secondary 455 starboard",
+      "part": "secondary_turret",
+      "x": 455,
+      "y": 44,
+      "footprint_mm": [
+        444.0,
+        31.0,
+        466.0,
+        57.0
+      ],
+      "drills_mm": [
+        {
+          "x": 455,
+          "y": 44,
+          "diameter": 2,
+          "depth": 3
+        }
+      ]
+    }
+  ],
+  "fabrication": []
+}

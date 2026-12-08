@@ -1,0 +1,15 @@
+{
+  "version": "0.2",
+  "units": "mm",
+  "hull_dimensions_mm": [711.2, 120.65, 38.1],
+  "diametral_clearance_mm": 0.35,
+  "pivot_diameter_mm": 4.0,
+  "main_barrel_peg_diameter_mm": 5.0,
+  "metal_socket_diameter_mm": 1.6,
+  "metal_rod_diameter_mm": 1.2,
+  "minimum_wall_mm": 1.2,
+  "layer_height_mm": 0.16,
+  "main_stations_mm": [145, 231, 575],
+  "funnel_stations_mm": [365, 417],
+  "render_samples": 64
+}
