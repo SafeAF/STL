@@ -1,0 +1,5 @@
+=> Processing triangulated mesh
+Exporting to verification/slices_pass05.svg...Error in function from_SV_check at src/perlglue.cpp:473: Not a valid Slic3r::Point object (got Slic3r::Polygon::Ref)
+	 at /usr/lib/slic3r/Slic3r/Print.pm line 242.
+	Slic3r::Print::export_svg(Slic3r::Print=SCALAR(0x557a7cb2fe58), "output_file", "verification/slices_pass05.svg") called at /usr/lib/slic3r/Slic3r/Print/Simple.pm line 142
+	Slic3r::Print::Simple::export_svg(Slic3r::Print::Simple=HASH(0x557a7cbbd168)) called at /usr/bin/slic3r line 275

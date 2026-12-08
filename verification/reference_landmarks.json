@@ -1,0 +1,30 @@
+{
+  "source": "doghead.jpg",
+  "source_size_pixels": [400, 400],
+  "reference_png": "not present; user named doghead.jpg at start of request",
+  "approximate_landmarks_pixels": {
+    "nose_center": [165, 257],
+    "nose_bounds": [110, 210, 216, 309],
+    "image_left_eye": [64, 167],
+    "image_right_eye": [234, 112],
+    "forehead_crown": [184, 32],
+    "image_left_mouth_corner": [127, 320],
+    "image_right_mouth_corner": [313, 192],
+    "lower_chin": [203, 370],
+    "image_left_ear": [35, 134],
+    "image_right_ear": [329, 87]
+  },
+  "priority": [
+    "broad wrinkled forehead and compressed eye cushions",
+    "nearly closed upward slanting squints",
+    "short broad muzzle and large rounded trapezoidal nose",
+    "asymmetric crescent grin with two small rooted tooth rows",
+    "short folded triangular ears and heavy neck"
+  ],
+  "inferences": [
+    "rear skull, occiput, ear backs and rear neck inferred from short-coated broad-headed dog anatomy",
+    "unseen teeth represented as small robust incisor-like crowns, rather than exact dental reconstruction",
+    "head tilt moderated for an upright integrated bust",
+    "chain collar omitted from sculpture"
+  ]
+}

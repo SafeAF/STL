@@ -1,0 +1,25 @@
+{
+  "gcode": "verification/grinning_dog_pass05.gcode",
+  "all_extrusion_heights": 1167,
+  "model_layers": 562,
+  "first_extrusion_z_mm": 0.2,
+  "last_extrusion_z_mm": 89.96,
+  "extrusion_segment_counts": {
+    "skirt": 67,
+    "perimeter": 287270,
+    "infill": 95711,
+    "support": 634693
+  },
+  "extruded_volume_mm3": {
+    "skirt": 21.029211066931886,
+    "perimeter": 18572.288968249824,
+    "infill": 33381.26109409052,
+    "support": 17037.282765510954
+  },
+  "support_fraction_of_model_volume": 0.32793298523522446,
+  "nonfinite_or_out_of_envelope_extrusions": 0,
+  "raster_island_method": "Consecutive model layers only (support-only heights skipped). Actual strokes at 0.12 mm, nominal bead 0.48 mm, 8-connectivity; islands >=0.2 mm2; previous-model-layer contact within 0.36 mm. Diagnostic only.",
+  "max_separate_model_regions_per_layer": 4,
+  "note": "Separate regions in a horizontal layer can belong to a single connected 3D solid. This check excludes supports and detects potential unsupported starts, not 3D disconnected shells."
+}
+POTENTIAL_UNSUPPORTED_STARTS 11 [{'z_mm': 43.72, 'x_bed_mm': 100.51661016949151, 'y_bed_mm': 95.97898305084746, 'area_mm2': 2.5487999999999995}, {'z_mm': 44.36, 'x_bed_mm': 107.40685714285715, 'y_bed_mm': 91.38171428571428, 'area_mm2': 1.008}, {'z_mm': 45.0, 'x_bed_mm': 109.79862857142857, 'y_bed_mm': 90.20022857142857, 'area_mm2': 2.52}, {'z_mm': 45.8, 'x_bed_mm': 112.06291666666667, 'y_bed_mm': 89.24083333333333, 'area_mm2': 4.1472}, {'z_mm': 46.6, 'x_bed_mm': 114.23846153846154, 'y_bed_mm': 88.72923076923077, 'area_mm2': 1.1232}, {'z_mm': 47.72, 'x_bed_mm': 116.55199999999999, 'y_bed_mm': 88.764, 'area_mm2': 1.7279999999999998}, {'z_mm': 49.0, 'x_bed_mm': 118.84682926829268, 'y_bed_mm': 89.03268292682927, 'area_mm2': 2.3615999999999997}, {'z_mm': 50.44, 'x_bed_mm': 121.08064864864863, 'y_bed_mm': 89.65427027027027, 'area_mm2': 2.6639999999999997}, {'z_mm': 52.04, 'x_bed_mm': 123.30222222222221, 'y_bed_mm': 90.48888888888888, 'area_mm2': 2.7216}, {'z_mm': 55.72, 'x_bed_mm': 127.62741573033708, 'y_bed_mm': 92.59550561797752, 'area_mm2': 1.2815999999999999}, {'z_mm': 57.8, 'x_bed_mm': 81.98347826086956, 'y_bed_mm': 112.28869565217391, 'area_mm2': 0.6623999999999999}]

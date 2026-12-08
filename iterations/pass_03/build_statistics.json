@@ -1,0 +1,15 @@
+{
+  "vertices": 425286,
+  "edges": 850148,
+  "faces": 424860,
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "volume_mm3": 175030.0865091593,
+  "dimensions_mm": [
+    72.5519027709961,
+    71.92007446289062,
+    90.0
+  ],
+  "voxel_mm_before_scaling": 0.26,
+  "final_scale": 1.0023267035425294
+}

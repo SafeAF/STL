@@ -1,0 +1,5 @@
+pa_write() failed while trying to wake up the mainloop: Operation not permitted
+{'blender': '3.4.1', 'python': '3.11.2 (main, Oct  7 2026, 12:35:07) [GCC 12.2.0]', 'object_voxel_remesh': True, 'legacy_stl_export': True, 'legacy_stl_import': True, 'boolean_solver_values': ['FAST', 'EXACT'], 'remesh_properties': ['rna_type', 'name', 'type', 'show_viewport', 'show_render', 'show_in_editmode', 'show_on_cage', 'show_expanded', 'is_active', 'is_override_data', 'use_apply_on_spline', 'mode', 'scale', 'threshold', 'octree_depth', 'sharpness', 'voxel_size', 'adaptivity', 'use_remove_disconnected', 'use_smooth_shade']}
+Blender 3.4.1
+
+Blender quit

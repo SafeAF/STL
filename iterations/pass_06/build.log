@@ -1,0 +1,15 @@
+pa_write() failed while trying to wake up the mainloop: Operation not permitted
+Constructing anatomical volumes
+Consolidating continuous skin
+Conforming forehead, facial and neck skin rolls to the actual skin surface
+Blending embedded skin folds into anatomical envelope
+Cutting robust geometric whisker follicles into the muzzle
+Carving mouth, nostrils, eyes and ear interiors
+Integrating lip, gum and rooted tooth geometry
+Blender 3.4.1
+Info: Total files 0 | Changed 0 | Failed 0
+Info: Saved "grinning_dog.blend"
+Info: Saved "grinning_dog.blend"
+BUILD COMPLETE {"vertices": 300002, "edges": 900000, "faces": 600000, "boundary_edges": 0, "nonmanifold_edges": 0, "volume_mm3": 178999.28312156975, "dimensions_mm": [72.488037109375, 68.73360443115234, 90.0], "voxel_mm_before_scaling": 0.2, "final_scale": 1.0046366060797158}
+
+Blender quit

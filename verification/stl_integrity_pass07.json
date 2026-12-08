@@ -1,0 +1,43 @@
+{
+  "source": "Fresh factory-startup Blender process; imported exported binary STL only",
+  "blender_version": "3.4.1",
+  "bytes": 30000084,
+  "vertices": 299998,
+  "edges": 900000,
+  "triangles": 600000,
+  "bounding_box_min_mm": [
+    -40.828670501708984,
+    -42.88022232055664,
+    0.0
+  ],
+  "bounding_box_max_mm": [
+    31.659378051757812,
+    25.853384017944336,
+    90.0
+  ],
+  "dimensions_mm": [
+    72.4880485534668,
+    68.73360633850098,
+    90.0
+  ],
+  "connected_components": 1,
+  "component_vertex_counts": [
+    299998
+  ],
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "nonmanifold_vertices": 0,
+  "loose_vertices": 0,
+  "loose_edges": 0,
+  "inconsistent_winding_edges": 0,
+  "degenerate_faces": 0,
+  "duplicate_faces": 0,
+  "signed_volume_mm3": 179091.04991066243,
+  "surface_area_mm2": 21336.876694496896,
+  "euler_characteristic": -2,
+  "planar_bed_contact_area_mm2": 2315.748093556147,
+  "downward_over_45deg_area_mm2_above_base": 1060.5995878696558,
+  "nonadjacent_bvh_intersection_pairs": 0,
+  "intersection_pair_examples": [],
+  "passed": true
+}

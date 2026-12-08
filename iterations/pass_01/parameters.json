@@ -1,0 +1,17 @@
+{
+  "head_width": 1.0,
+  "muzzle_width": 1.0,
+  "brow_weight": 1.0,
+  "wrinkle_radius": 1.5,
+  "eye_aperture": 0.56,
+  "grin_asymmetry": 2.5,
+  "tooth_width": 1.7,
+  "tooth_height": 2.3,
+  "head_roll": -9.0,
+  "head_yaw": -5.0,
+  "nose_width": 11.0,
+  "fold_depth": 0.8,
+  "cheek_width": 1.0,
+  "ear_width": 1.0,
+  "mouth_depth": 1.0
+}

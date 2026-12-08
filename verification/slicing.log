@@ -1,0 +1,10 @@
+=> Infilling layers
+=> Processing triangulated mesh
+=> Preparing infill
+=> Generating support material
+=> Weight: 0.0g, Cost: 0.0
+=> Generating skirt
+=> Generating brim
+=> Exporting G-code to verification/grinning_dog.gcode
+Done. Process took 0 minutes and 32.617 seconds
+Filament required: 26762.7mm (64.4cm3)

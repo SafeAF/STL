@@ -1,0 +1,213 @@
+{
+  "final_iteration": 7,
+  "all_28_intermediate_views_verified": [
+    {
+      "path": "iterations/pass_01/front.png",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "iterations/pass_01/reference_angle.png",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "iterations/pass_01/three_quarter.png",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "iterations/pass_01/side.png",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "iterations/pass_02/front.png",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "iterations/pass_02/reference_angle.png",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "iterations/pass_02/three_quarter.png",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "iterations/pass_02/side.png",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "path": "iterations/pass_03/front.png",
+      "size": [
+        900,
+        900
+      ]
+    },
+    {
+      "path": "iterations/pass_03/reference_angle.png",
+      "size": [
+        900,
+        900
+      ]
+    },
+    {
+      "path": "iterations/pass_03/three_quarter.png",
+      "size": [
+        900,
+        900
+      ]
+    },
+    {
+      "path": "iterations/pass_03/side.png",
+      "size": [
+        900,
+        900
+      ]
+    },
+    {
+      "path": "iterations/pass_04/front.png",
+      "size": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "path": "iterations/pass_04/reference_angle.png",
+      "size": [
+        900,
+        900
+      ]
+    },
+    {
+      "path": "iterations/pass_04/three_quarter.png",
+      "size": [
+        900,
+        900
+      ]
+    },
+    {
+      "path": "iterations/pass_04/side.png",
+      "size": [
+        900,
+        900
+      ]
+    },
+    {
+      "path": "iterations/pass_05/front.png",
+      "size": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "path": "iterations/pass_05/reference_angle.png",
+      "size": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "path": "iterations/pass_05/three_quarter.png",
+      "size": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "path": "iterations/pass_05/side.png",
+      "size": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "path": "iterations/pass_06/front.png",
+      "size": [
+        1100,
+        1100
+      ]
+    },
+    {
+      "path": "iterations/pass_06/reference_angle.png",
+      "size": [
+        1100,
+        1100
+      ]
+    },
+    {
+      "path": "iterations/pass_06/three_quarter.png",
+      "size": [
+        1100,
+        1100
+      ]
+    },
+    {
+      "path": "iterations/pass_06/side.png",
+      "size": [
+        1100,
+        1100
+      ]
+    },
+    {
+      "path": "iterations/pass_07/front.png",
+      "size": [
+        1100,
+        1100
+      ]
+    },
+    {
+      "path": "iterations/pass_07/reference_angle.png",
+      "size": [
+        1100,
+        1100
+      ]
+    },
+    {
+      "path": "iterations/pass_07/three_quarter.png",
+      "size": [
+        1100,
+        1100
+      ]
+    },
+    {
+      "path": "iterations/pass_07/side.png",
+      "size": [
+        1100,
+        1100
+      ]
+    }
+  ],
+  "hashes": {
+    "build.py": "e826750ea5e368fa6f45d1e366d3ea3335911839b71da0a6441bb109eee14de9",
+    "grinning_dog.blend": "ec3d92630630315ae98f74226c7082143ea3d581f8b856eafd65049911442198",
+    "grinning_dog.stl": "2ef6326bcb7535c12dcc8396e3d1f60128b4d99d64e72e4917d10bd6481e5a55",
+    "doghead.jpg": "315cbd0d1c0061a1ab5af68fbd34c691f0e6b039eef925b90262b0c99999a4a7",
+    "renders/front.png": "3c40e7aca15dce0fa4420ec26bf3e46256553b7ed2c51afc69378261c739d278",
+    "renders/reference_angle.png": "992467bed6ce26e003f116af265d66c07dc37193b86d01a606a6a4c7f668974a",
+    "renders/three_quarter.png": "c5833e0c925a3b9081816674d0f16e769b6a0a77e75f3a8345e4fe582319d51d",
+    "renders/side.png": "ff2ca74b256bbfb76957f9e80db9e34ae0cb116d27e5e69767d04e7d46e9c9eb"
+  },
+  "stl_integrity_passed": true,
+  "mouth_region_new_starts": 0
+}

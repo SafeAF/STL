@@ -1,0 +1,381 @@
+#!/usr/bin/env python3
+"""Grinning Dog: deterministic, offline Blender 3.4+ sculpture generator.
+
+Run: blender -b --factory-startup -t 8 --python build.py -- --pass 1
+One Blender unit is one millimeter. All visible expression is solid geometry.
+The hidden SOURCE collection retains the editable anatomical construction.
+"""
+import bpy
+import bmesh
+import math
+import argparse
+import json
+import shutil
+import sys
+import time
+from pathlib import Path
+from mathutils import Vector, Matrix
+
+ROOT = Path(__file__).resolve().parent
+parser = argparse.ArgumentParser()
+parser.add_argument('--pass', dest='iteration', type=int, default=1)
+parser.add_argument('--voxel', type=float, default=.28)
+parser.add_argument('--resolution', type=int, default=800)
+parser.add_argument('--samples', type=int, default=32)
+parser.add_argument('--views', nargs='+', default=['front','reference_angle','three_quarter','side'])
+ARGS = parser.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else [])
+OUT = ROOT / 'iterations' / ('pass_%02d' % ARGS.iteration)
+OUT.mkdir(parents=True, exist_ok=True)
+
+# Public artistic controls, in mm/degrees. Saved alongside each iteration.
+P = dict(head_width=1., muzzle_width=1., brow_weight=1., wrinkle_radius=1.5,
+         eye_aperture=.56, grin_asymmetry=2.5, tooth_width=1.7,
+         tooth_height=2.3, head_roll=-9., head_yaw=-5., nose_width=11.,
+         fold_depth=.8, cheek_width=1., ear_width=1., mouth_depth=1.)
+
+def log(s): print(s, flush=True)
+
+bpy.ops.object.select_all(action='SELECT')
+bpy.ops.object.delete(use_global=False)
+for coll in list(bpy.data.collections):
+    if coll.name != 'Collection': bpy.data.collections.remove(coll)
+source = bpy.data.collections.new('SOURCE | editable anatomy, folds, cutters')
+bpy.context.scene.collection.children.link(source)
+stage = bpy.data.collections.new('PRESENTATION | excluded from STL')
+bpy.context.scene.collection.children.link(stage)
+parts, cuts, additions = [], [], []
+head_objects = []
+
+def move_coll(obj, coll):
+    for c in list(obj.users_collection): c.objects.unlink(obj)
+    coll.objects.link(obj)
+
+def mesh_obj(name, verts, faces, bucket=parts, head=True):
+    me=bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces); me.update()
+    ob=bpy.data.objects.new(name,me); source.objects.link(ob)
+    # Recalculate normals at construction, independent of primitive winding.
+    bm=bmesh.new(); bm.from_mesh(me)
+    bmesh.ops.recalc_face_normals(bm, faces=list(bm.faces))
+    bm.to_mesh(me); bm.free()
+    if bucket is not None: bucket.append(ob)
+    if head: head_objects.append(ob)
+    return ob
+
+def ell(name, loc, scale, bucket=parts, rot=(0,0,0), head=True, deform=None):
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=32, location=loc)
+    ob=bpy.context.object; ob.name=name; move_coll(ob,source)
+    if deform:
+        for v in ob.data.vertices: v.co=deform(v.co.copy())
+    ob.scale=scale; ob.rotation_euler=tuple(math.radians(t) for t in rot)
+    bpy.ops.object.transform_apply(location=False,rotation=False,scale=True)
+    bucket.append(ob)
+    if head: head_objects.append(ob)
+    return ob
+
+def catmull(points, steps=7):
+    ps=[Vector(p) for p in points]; out=[]
+    for i in range(len(ps)-1):
+        a=ps[max(0,i-1)]; b=ps[i]; c=ps[i+1]; d=ps[min(len(ps)-1,i+2)]
+        for j in range(steps):
+            t=j/steps
+            out.append(.5*((2*b)+(-a+c)*t+(2*a-5*b+4*c-d)*t*t+(-a+3*b-3*c+d)*t*t*t))
+    return out+[ps[-1]]
+
+def stroke(name, points, radius, bucket=parts, depth=1., head=True, taper=.55):
+    ps=catmull(points); vs=[]; fs=[]; n=12
+    # Face-plane ribbons have an elliptical section: embedded skin rolls,
+    # rather than chains of visible spheres.
+    for i,p in enumerate(ps):
+        t=i/(len(ps)-1)
+        r=radius*(taper+(1-taper)*math.sin(math.pi*t)**.5)
+        tangent=(ps[min(i+1,len(ps)-1)]-ps[max(0,i-1)]).normalized()
+        side=Vector((tangent.z,0,-tangent.x)).normalized()
+        if side.length<.1: side=Vector((1,0,0))
+        for k in range(n):
+            th=2*math.pi*k/n
+            v=p+side*(r*math.cos(th))+Vector((0,r*depth*math.sin(th),0))
+            vs.append(v)
+        if i:
+            for k in range(n):
+                a=(i-1)*n+k; b=(i-1)*n+(k+1)%n
+                fs.append((a,b,i*n+(k+1)%n,i*n+k))
+    fs += [tuple(range(n-1,-1,-1)),tuple((len(ps)-1)*n+k for k in range(n))]
+    return mesh_obj(name,vs,fs,bucket,head)
+
+PROFILE=[(37,5,-2,9),(42,17,-8,15),(49,25,-13,20),(59,29,-16,23),
+         (70,30,-17,23),(78,28,-15,22),(84,23,-10,19),(88,14,-3,14),(90,.2,6,6.2)]
+
+def interp(z, index):
+    for a,b in zip(PROFILE,PROFILE[1:]):
+        if a[0]<=z<=b[0]:
+            t=(z-a[0])/(b[0]-a[0]); return a[index]*(1-t)+b[index]*t
+    return PROFILE[0 if z<PROFILE[0][0] else -1][index]
+
+def face_y(x,z):
+    w=interp(z,1)*P['head_width']; front=interp(z,2); back=interp(z,3)
+    return (front+back)/2-(back-front)/2*max(0,1-(abs(x)/max(.1,w))**2.6)**(1/2.6)
+
+def loft(name, rows, head=False, bucket=parts, exponent=2.):
+    # Smooth anatomical z-profile, each row z,halfwidth,front,back.
+    rows=catmull(rows,5); n=96; vs=[]; fs=[]
+    for row in rows:
+        z,w,fr,ba=row
+        for j in range(n):
+            a=2*math.pi*j/n; si=math.sin(a); co=math.cos(a)
+            x=w*math.copysign(abs(si)**(2/exponent),si)
+            y=(fr+ba)/2+(ba-fr)/2*math.copysign(abs(co)**(2/exponent),co)
+            vs.append((x,y,z))
+        i=len(vs)//n-1
+        if i:
+            for j in range(n): fs.append(((i-1)*n+j,(i-1)*n+(j+1)%n,i*n+(j+1)%n,i*n+j))
+    fs.extend([tuple(range(n-1,-1,-1)),tuple((len(rows)-1)*n+j for j in range(n))])
+    return mesh_obj(name,vs,fs,bucket,head)
+
+def front_fold(name,xzs,radius=None, offset=-.25):
+    pts=[(x,face_y(x,z)+offset,z) for x,z in xzs]
+    return stroke(name,pts,radius or P['wrinkle_radius'],depth=.9)
+
+log('Constructing anatomical volumes')
+loft('Broad continuous cranium',[(z,w*P['head_width'],f,b) for z,w,f,b in PROFILE],True,exponent=2.6)
+loft('Thick neck and breast',[(1,26,-19,22),(5,27,-20,23),(12,24,-18,22),
+    (22,21,-14,21),(32,21,-11,21),(41,25,-9,22),(49,25,-7,20),(56,17,-1,15)],False)
+loft('Integrated chamfered oval plinth',[(0,31,-25,25),(.65,32,-26,26),
+    (3.3,32,-26,26),(4.6,30.5,-24.5,24.5),(5,28,-22,22)],False)
+ell('Lower mandible and chin',(0,-13,43),(23,16,12))
+ell('Throat transition',(0,0,34),(21,18,18),head=False)
+for s in [-1,1]:
+    ell('Masseter cheek '+str(s),(s*22,-9,56),(11*P['cheek_width'],13,17),rot=(0,s*-7,s*-7))
+    ell('Compressed cheek pad '+str(s),(s*22,-15,62),(8,8,9),rot=(0,s*-15,s*12))
+    ell('Short broad muzzle '+str(s),(s*9,-22,55),(13*P['muzzle_width'],11,10),rot=(0,s*8,s*-6))
+    ell('Heavy orbital brow '+str(s),(s*16,-14.8,71+(s+1)*.5),(12,5.7*P['brow_weight'],7),rot=(0,s*-10,0))
+ell('Short nasal bridge',(0,-17,66),(8.6,7,12))
+
+def nose_deform(v):
+    # Rounded trapezoidal nose, broad alae and narrower lower central lobule.
+    v.x*=.86+.14*(v.z+1)/2
+    if v.y<0: v.y=-abs(v.y)**.65
+    v.y-=.06*math.exp(-(v.x/.5)**2)*(1-v.z*v.z)
+    return v
+ell('Large rounded nasal leather',(0,-31,59),(P['nose_width'],7.1,7.4),deform=nose_deform)
+for s in [-1,1]:
+    ell('Nostril wing '+str(s),(s*7.1,-31.8,58.4),(4.2,5.7,4.7))
+    ell('Recessed nostril '+str(s),(s*6.1,-37.1,59),(2.65,3.5,2.1),cuts,rot=(s*8,0,s*-22))
+stroke('Nasal center seam',[(0,-38.5,55.2),(0,-37.7,56.5),(0,-38.3,58)],.42,cuts,depth=2.2)
+stroke('Philtrum',[(0,-32.8,52.8),(0,-32.7,50.9),(0,-31.9,49)],.44,cuts,depth=2.1)
+
+# Cheek folds rise toward the contracted mouth corners.
+for s in [-1,1]:
+    shift=P['grin_asymmetry']*(s+1)/2
+    stroke('Nasolabial fold '+str(s),[(s*8,-24,68),(s*11,-26,63),
+       (s*16,-27,58),(s*21,-23,55+shift),(s*25,-17,57+shift)],1.9,depth=.95)
+    stroke('Squeezed cheek roll '+str(s),[(s*25,-14,69),(s*28,-15,65),
+       (s*27,-18,61),(s*23,-21,60)],2.1,depth=.9)
+    stroke('Outer cheek pleat '+str(s),[(s*28,-10,66),(s*31,-11,60),
+       (s*29,-13,55),(s*27,-13,51)],1.7)
+
+# Organic forehead folds deliberately change direction and branch.
+front_fold('Crown skin roll',[(-23,79),(-19,82),(-11,84),(-3,83),(6,84),(15,82),(22,79)],1.6)
+front_fold('Broad forehead compression',[(-22,75),(-18,78),(-10,79.7),(-2,78.9),(5,79.8),(13,78),(19,76)],1.7)
+front_fold('Inner brow compression',[(-14,73),(-10,75.2),(-3,75),(4,75.6),(10,74.5)],1.4)
+front_fold('Left descending forehead fold',[(-23,78),(-24,74),(-22,70),(-24,67)],1.6)
+front_fold('Right forked forehead fold',[(19,80),(21,76),(19,73),(23,70)],1.6)
+front_fold('Glabellar pinch',[(-4,77),(-5,73),(-4,69),(-5,66)],1.35)
+front_fold('Glabellar companion',[(5,76),(6,72),(5,68)],1.15)
+
+# Closed squints are apertures cut into the continuous brow, with thick lids.
+for s in [-1,1]:
+    zoff=(s+1)*.65
+    pts=[(s*x,-20.1+abs(x-17)*.22,z+zoff) for x,z in [(10,67),(14,68),(18,68.6),(22,68.1),(24,67.1)]]
+    stroke('Squint aperture '+str(s),pts,P['eye_aperture'],cuts,depth=5.8,taper=.22)
+    stroke('Upper eyelid '+str(s),[(x,y+.9,z+1.45) for x,y,z in pts],1.35,depth=1.1,taper=.3)
+    stroke('Lower eyelid cushion '+str(s),[(x,y+.9,z-1.45) for x,y,z in pts],1.6,depth=1.,taper=.35)
+
+# Folded ears: a padded triangular envelope, not detached ellipsoids.
+def ear(s):
+    outline=[(25,81),(30,83),(36,80),(39,75),(36,69),(31,64),(27,68),(26,74)]
+    ps=catmull([(s*x,-4.5-(81-z)*.21,z) for x,z in outline+[outline[0]]],6)[:-1]
+    center=Vector((s*31,-6,74)); vs=[]; fs=[]; n=len(ps)
+    for k in range(9):
+        t=k/8
+        # front center at -10; edge joined to back.
+        for p in ps:
+            v=center+(p-center)*(.04+.96*t)
+            v.y-=4.3*(1-t*t)
+            vs.append(v)
+        if k:
+            for j in range(n): fs.append(((k-1)*n+j,(k-1)*n+(j+1)%n,k*n+(j+1)%n,k*n+j))
+    fs.append(tuple(range(n-1,-1,-1)))
+    backidx=len(vs); vs.append((s*31,1.5,74))
+    for j in range(n): fs.append((8*n+j,8*n+(j+1)%n,backidx))
+    mesh_obj('Folded triangular ear '+str(s),vs,fs)
+    stroke('Ear folded leading rim '+str(s),[(s*26,-5,81),(s*31,-6,81),
+       (s*36,-7,77),(s*35,-9,72),(s*31,-10.5,67)],1.5)
+    ell('Ear concha hollow '+str(s),(s*32,-10.2,75),(3.2,2.5,5.1),cuts,rot=(0,s*-22,0))
+for s in [-1,1]: ear(s)
+
+def mouth_z(x):
+    t=abs(x)/24
+    asym=P['grin_asymmetry']*x/24
+    return 46.5+10*t*t+asym, 36.9+16.6*t*t+asym
+def mouth_back(x): return -22.8+9.5*(abs(x)/24)**1.65
+
+# Custom swept smile cutter. Full backing wall securely carries the teeth.
+vs=[]; fs=[]; N=100
+outline=[]
+for i in range(N):
+    a=2*math.pi*i/N; x=24*math.cos(a); hi,lo=mouth_z(x)
+    z=(hi+lo)/2+(hi-lo)/2*math.sin(a)
+    outline.append((x,z))
+for rear in [False,True]:
+    for x,z in outline: vs.append((x,mouth_back(x) if rear else -47,z))
+for i in range(N): fs.append((i,(i+1)%N,(i+1)%N+N,i+N))
+fs += [tuple(range(N-1,-1,-1)),tuple(range(N,2*N))]
+mouth=mesh_obj('Swept asymmetric smile cavity',vs,fs,cuts)
+bpy.context.view_layer.objects.active=mouth; mouth.select_set(True)
+bev=mouth.modifiers.new('Rounded mouth recess','BEVEL'); bev.width=.7; bev.segments=3
+bpy.ops.object.modifier_apply(modifier=bev.name)
+
+for upper in [True,False]:
+    pts=[]
+    for i in range(17):
+        x=-23.5+i*47/16; hi,lo=mouth_z(x)
+        pts.append((x,mouth_back(x)-1.1,hi+.1 if upper else lo-.1))
+    stroke('Upper gum' if upper else 'Lower gum',pts,1.25,additions,depth=1.8,taper=.6)
+    for i in range(-8,9):
+        x=i*2.35; hi,lo=mouth_z(x)
+        z=hi-.9 if upper else lo+.9
+        height=P['tooth_height']*(1.12 if abs(i)>5 else 1)
+        ell(('Upper' if upper else 'Lower')+' rooted tooth %02d'%(i+8),
+            (x,mouth_back(x)-1.75,z), (P['tooth_width']/2,3.0,height/2),additions,
+            rot=(0,(-1 if upper else 1)*x*.9,0))
+
+# Lip edges frame the tooth rows but the high outer corner is doglike, not human.
+for upper in [True,False]:
+    pts=[]
+    for i in range(15):
+        x=-24+i*48/14; hi,lo=mouth_z(x)
+        y=-29.6+14.0*(abs(x)/24)**1.6
+        pts.append((x,y,hi+1.0 if upper else lo-1.0))
+    stroke('Upper pulled lip' if upper else 'Lower grinning lip',pts,1.6 if upper else 1.8,additions,depth=1.1,taper=.7)
+
+# Neck skin folds run into the bust rather than ending as loose ornaments.
+for s in [-1,1]:
+    stroke('Neck dewlap fold '+str(s),[(s*14,-12,40),(s*18,-14,32),(s*18,-16,22),
+       (s*15,-17,14),(s*12,-18,9)],1.8,head=False,depth=1.2)
+    stroke('Outer neck fold '+str(s),[(s*21,-5,44),(s*24,-7,36),(s*23,-10,26),
+       (s*22,-13,18)],1.7,head=False)
+
+# Apply the photographic head tilt to anatomy, including all cutters and teeth.
+pivot=Vector((0,0,59))
+rotation=Matrix.Rotation(math.radians(P['head_roll']),4,'Y') @ Matrix.Rotation(math.radians(P['head_yaw']),4,'Z')
+xf=Matrix.Translation(pivot) @ rotation @ Matrix.Translation(-pivot)
+for ob in head_objects: ob.matrix_world=xf @ ob.matrix_world
+
+def copy_join(objects,name):
+    copies=[]
+    bpy.ops.object.select_all(action='DESELECT')
+    for ob in objects:
+        c=ob.copy(); c.data=ob.data.copy(); bpy.context.scene.collection.objects.link(c)
+        copies.append(c); c.select_set(True)
+    bpy.context.view_layer.objects.active=copies[0]
+    bpy.ops.object.join(); ob=bpy.context.object; ob.name=name
+    bpy.ops.object.transform_apply(location=True,rotation=True,scale=True)
+    return ob
+def remesh(ob,size,smooth=0):
+    bpy.context.view_layer.objects.active=ob
+    mod=ob.modifiers.new('Unified watertight skin %.2f mm'%size,'REMESH')
+    mod.mode='VOXEL'; mod.voxel_size=size; mod.use_smooth_shade=True
+    bpy.ops.object.modifier_apply(modifier=mod.name)
+    if smooth:
+        mod=ob.modifiers.new('Relax blended anatomical transitions','SMOOTH');mod.factor=.62;mod.iterations=smooth
+        bpy.ops.object.modifier_apply(modifier=mod.name)
+def difference(ob,cut):
+    bpy.context.view_layer.objects.active=ob
+    mod=ob.modifiers.new('True recessed expression','BOOLEAN');mod.operation='DIFFERENCE';mod.solver='EXACT';mod.object=cut
+    bpy.ops.object.modifier_apply(modifier=mod.name)
+    bpy.data.objects.remove(cut,do_unlink=True)
+
+log('Consolidating continuous skin')
+dog=copy_join(parts,'GRINNING DOG | one printable solid')
+remesh(dog,ARGS.voxel*1.15,5)
+log('Carving mouth, nostrils, eyes and ear interiors')
+cut=copy_join(cuts,'Combined recessed feature tooling')
+difference(dog,cut)
+log('Integrating lip, gum and rooted tooth geometry')
+dog=copy_join([dog]+additions,'GRINNING DOG | one printable solid')
+# Remove obsolete intermediate solid, now replaced by its copy.
+for ob in list(bpy.context.scene.collection.objects):
+    if ob.type=='MESH' and ob!=dog and ob.name not in source.objects:
+        bpy.data.objects.remove(ob,do_unlink=True)
+remesh(dog,ARGS.voxel,2)
+
+# Trim the voxelized pedestal to a mathematically planar bed contact.
+bm=bmesh.new();bm.from_mesh(dog.data)
+geom=list(bm.verts)+list(bm.edges)+list(bm.faces)
+ret=bmesh.ops.bisect_plane(bm,geom=geom,dist=.00001,plane_co=(0,0,.35),plane_no=(0,0,1),clear_inner=True,clear_outer=False)
+boundary=[e for e in bm.edges if e.is_boundary]
+if boundary: bmesh.ops.holes_fill(bm,edges=boundary,sides=0)
+bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces))
+bm.to_mesh(dog.data);bm.free()
+bottom=min(v.co.z for v in dog.data.vertices); top=max(v.co.z for v in dog.data.vertices)
+factor=90/(top-bottom)
+for v in dog.data.vertices:
+    v.co.z-=bottom;v.co*=factor
+dog.data.update()
+for p in dog.data.polygons:p.use_smooth=True
+for ob in source.objects: ob.hide_render=True;ob.hide_set(True)
+source.hide_render=True;source.hide_viewport=True
+
+clay=bpy.data.materials.new('Untextured warm grey clay | all facial features geometry');clay.diffuse_color=(.46,.43,.38,1)
+clay.use_nodes=True
+bs=clay.node_tree.nodes.get('Principled BSDF');bs.inputs['Base Color'].default_value=(.46,.43,.38,1);bs.inputs['Roughness'].default_value=.7
+dog.data.materials.clear();dog.data.materials.append(clay)
+scene=bpy.context.scene
+scene.unit_settings.system='METRIC';scene.unit_settings.scale_length=.001;scene.unit_settings.length_unit='MILLIMETERS'
+scene.render.engine='CYCLES';scene.cycles.device='CPU';scene.cycles.samples=ARGS.samples
+scene.cycles.use_denoising=False;scene.render.threads_mode='FIXED';scene.render.threads=8
+scene.render.resolution_x=ARGS.resolution;scene.render.resolution_y=ARGS.resolution;scene.render.resolution_percentage=100
+scene.render.image_settings.file_format='PNG';scene.render.film_transparent=False
+scene.world.color=(.2,.2,.2)
+scene.world.use_nodes=True;scene.world.node_tree.nodes.get('Background').inputs[0].default_value=(.19,.205,.23,1)
+scene.world.node_tree.nodes.get('Background').inputs[1].default_value=.45
+scene.view_settings.view_transform='Filmic';scene.view_settings.look='Medium High Contrast';scene.view_settings.exposure=.45
+
+def aim(ob,at):ob.rotation_euler=(Vector(at)-ob.location).to_track_quat('-Z','Y').to_euler()
+def area(name,loc,power,size):
+    data=bpy.data.lights.new(name,'AREA');data.energy=power;data.shape='DISK';data.size=size
+    ob=bpy.data.objects.new(name,data);stage.objects.link(ob);ob.location=loc;aim(ob,(0,-5,50))
+area('Large soft key',(-65,-100,150),230000,90)
+area('Soft fill',(90,-60,95),110000,75)
+area('Rim light',(25,70,125),210000,65)
+bpy.ops.mesh.primitive_plane_add(size=2000, location=(0,0,-.12))
+ground=bpy.context.object;ground.name='Studio floor | render only';move_coll(ground,stage)
+mat=bpy.data.materials.new('Charcoal studio');mat.diffuse_color=(.075,.087,.105,1);mat.use_nodes=True
+mat.node_tree.nodes.get('Principled BSDF').inputs['Base Color'].default_value=(.075,.087,.105,1)
+mat.node_tree.nodes.get('Principled BSDF').inputs['Roughness'].default_value=.85;ground.data.materials.append(mat)
+camdata=bpy.data.cameras.new('Orthographic inspection camera');cam=bpy.data.objects.new('Orthographic inspection camera',camdata);stage.objects.link(cam)
+camdata.type='ORTHO';camdata.ortho_scale=110;camdata.lens=55;camdata.clip_start=.1;camdata.clip_end=2000;scene.camera=cam
+VIEWS={'front':((0,-200,82),(0,-2,45)),
+       'reference_angle':((-65,-190,108),(0,-3,47)),
+       'three_quarter':((140,-180,105),(0,0,45)),
+       'side':((220,0,83),(0,0,45))}
+
+bm=bmesh.new();bm.from_mesh(dog.data)
+statistics=dict(vertices=len(bm.verts),edges=len(bm.edges),faces=len(bm.faces),
+    boundary_edges=sum(e.is_boundary for e in bm.edges),nonmanifold_edges=sum(not e.is_manifold for e in bm.edges),
+    volume_mm3=bm.calc_volume(signed=True),dimensions_mm=[float(t) for t in dog.dimensions],
+    voxel_mm_before_scaling=ARGS.voxel,final_scale=factor)
+bm.free();(OUT/'build_statistics.json').write_text(json.dumps(statistics,indent=2))
+(OUT/'parameters.json').write_text(json.dumps(P,indent=2));shutil.copyfile(__file__,OUT/'build.py')
+bpy.ops.object.select_all(action='DESELECT');dog.select_set(True);bpy.context.view_layer.objects.active=dog
+bpy.ops.export_mesh.stl(filepath=str(ROOT/'grinning_dog.stl'),use_selection=True,use_scene_unit=False,ascii=False)
+bpy.ops.wm.save_as_mainfile(filepath=str(ROOT/'grinning_dog.blend'))
+for view in ARGS.views:
+    cam.location=VIEWS[view][0];aim(cam,VIEWS[view][1])
+    scene.render.filepath=str(OUT/(view+'.png'))
+    log('Rendering '+view);bpy.ops.render.render(write_still=True)
+    shutil.copyfile(OUT/(view+'.png'),ROOT/'renders'/(view+'.png'))
+cam.location=VIEWS['reference_angle'][0];aim(cam,VIEWS['reference_angle'][1])
+bpy.ops.wm.save_as_mainfile(filepath=str(ROOT/'grinning_dog.blend'))
+log('BUILD COMPLETE '+json.dumps(statistics))

@@ -1,0 +1,70 @@
+{
+  "gcode": "verification/grinning_dog.gcode",
+  "all_extrusion_heights": 838,
+  "model_layers": 562,
+  "first_extrusion_z_mm": 0.2,
+  "last_extrusion_z_mm": 89.96,
+  "extrusion_segment_counts": {
+    "skirt": 70,
+    "perimeter": 284013,
+    "infill": 92671,
+    "support": 267364
+  },
+  "extruded_volume_mm3": {
+    "skirt": 21.037244708395747,
+    "perimeter": 18373.720105230528,
+    "infill": 33059.43296004468,
+    "support": 12622.141726653637
+  },
+  "support_fraction_of_model_volume": 0.24540867075822737,
+  "nonfinite_or_out_of_envelope_extrusions": 0,
+  "raster_island_method": "Consecutive model layers only (support-only heights skipped). Actual strokes at 0.12 mm, nominal bead 0.48 mm, 8-connectivity; islands >=0.2 mm2; previous-model-layer contact within 0.36 mm. Diagnostic only.",
+  "max_separate_model_regions_per_layer": 3,
+  "new_regions_without_previous_model_contact": [
+    {
+      "z_mm": 45.0,
+      "x_bed_mm": 109.78511627906977,
+      "y_bed_mm": 90.02883720930232,
+      "area_mm2": 1.8575999999999997,
+      "support_paths_beneath_within_0_52_mm": false
+    },
+    {
+      "z_mm": 45.8,
+      "x_bed_mm": 112.03828877005347,
+      "y_bed_mm": 88.9835294117647,
+      "area_mm2": 2.6927999999999996,
+      "support_paths_beneath_within_0_52_mm": false
+    },
+    {
+      "z_mm": 46.6,
+      "x_bed_mm": 114.15733333333333,
+      "y_bed_mm": 88.336,
+      "area_mm2": 0.6479999999999999,
+      "support_paths_beneath_within_0_52_mm": false
+    },
+    {
+      "z_mm": 47.72,
+      "x_bed_mm": 116.50999999999999,
+      "y_bed_mm": 88.445,
+      "area_mm2": 1.0368,
+      "support_paths_beneath_within_0_52_mm": false
+    },
+    {
+      "z_mm": 49.0,
+      "x_bed_mm": 118.82439024390243,
+      "y_bed_mm": 88.86439024390243,
+      "area_mm2": 1.7711999999999999,
+      "support_paths_beneath_within_0_52_mm": false
+    },
+    {
+      "z_mm": 57.8,
+      "x_bed_mm": 81.98347826086956,
+      "y_bed_mm": 112.28869565217391,
+      "area_mm2": 0.6623999999999999,
+      "support_paths_beneath_within_0_52_mm": true
+    }
+  ],
+  "new_regions_without_model_or_nearby_support_contact": 5,
+  "mouth_region_new_starts": 5,
+  "note": "Separate regions in a horizontal layer can belong to a single connected 3D solid. This check excludes supports and detects potential unsupported starts, not 3D disconnected shells."
+}

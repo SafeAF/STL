@@ -1,0 +1,14 @@
+[grinning_dog.stl]
+size_x = 72.488049
+size_y = 68.733606
+size_z = 90.000000
+min_x = -40.828671
+min_y = -42.880222
+min_z = 0.000000
+max_x = 31.659378
+max_y = 25.853384
+max_z = 90.000000
+number_of_facets = 600000
+manifold = yes
+number_of_parts =  1
+volume = 179090.859375
