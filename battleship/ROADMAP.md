@@ -1,0 +1,11 @@
+# Development plan
+
+This plan and the baseline audit are committed before major geometry changes.
+
+1. **Audit and preserve.** Inspect native model, OBJ, generator, layout, checks, all existing STLs and all supplied references. Render four baseline views. Record coordinate correction, deck clearances, support shortcomings, fabrication assumptions and original-file hashes. Commit this evidence first.
+2. **Major assemblies.** Add a separate Blender Python parametric generator using the original hull/arrangement. Develop turret armor, sockets, pivot bases and solid barrels; a layered bridge; recessed funnels; improved secondary mounts. Export per-part meshes. Render and review major geometry before detailing. Commit the phase.
+3. **Deck and hybrid fabrication.** Add a bounded set of reusable fittings and physically supported boats, davit sockets and mast interfaces. Model brass/wire fabrication separately from print masters. Generate BOM, print orientations, dimensional fabrication instructions and mounting data. Commit the phase.
+4. **Qualification and templates.** Independently reimport every successor STL into a fresh Blender process; check oriented manifold topology, positive volume, degenerate/duplicate faces, connectedness, nonadjacent triangle intersections, bed contact and build envelope. Slice the inventory at 0.16 mm with an Ender 3 V2 profile and retain results separately from physical testing. Generate full-size tiled Letter/A4 deck PDFs with common overlap, centerlines, footprints, mounting holes and 100 mm calibration. Verify PDFs numerically and visually. Fix defects and record failed attempts.
+5. **Presentation and handoff.** Render seven successor views (including closeups and exploded assembly), plus side-by-side v0.1 comparison. Visually inspect actual generated geometry; refine where needed. Deliver the editable scene, scripts, STLs, documentation, validation and explicit unresolved physical checks. Finish with local phase commits; no push is requested.
+
+Acceptance is engineering delivery plus visual review of generated assets. Physical printing, hull measurement and builder acceptance remain open until actually performed. Phase completion and test outcomes will be recorded in `validation/REVIEW.md`.

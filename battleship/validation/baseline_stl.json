@@ -1,0 +1,226 @@
+[
+  {
+    "file": "parts/aft_director.stl",
+    "triangles": 92,
+    "dimensions_mm": [
+      36.0,
+      33.0,
+      28.0
+    ],
+    "volume_mm3": 24375.0,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  },
+  {
+    "file": "parts/barbette_high.stl",
+    "triangles": 140,
+    "dimensions_mm": [
+      55.0,
+      55.0,
+      26.0
+    ],
+    "volume_mm3": 60816.7852636437,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  },
+  {
+    "file": "parts/barbette_low.stl",
+    "triangles": 140,
+    "dimensions_mm": [
+      55.0,
+      55.0,
+      7.0
+    ],
+    "volume_mm3": 16189.908693499732,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  },
+  {
+    "file": "parts/bridge_cap.stl",
+    "triangles": 76,
+    "dimensions_mm": [
+      54.0,
+      52.0,
+      16.0
+    ],
+    "volume_mm3": 38589.33333333333,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  },
+  {
+    "file": "parts/bridge_tower.stl",
+    "triangles": 108,
+    "dimensions_mm": [
+      48.0,
+      44.0,
+      43.0
+    ],
+    "volume_mm3": 69490.0,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  },
+  {
+    "file": "parts/deckhouse.stl",
+    "triangles": 44,
+    "dimensions_mm": [
+      160.0,
+      72.0,
+      15.0
+    ],
+    "volume_mm3": 160912.0,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  },
+  {
+    "file": "parts/funnel.stl",
+    "triangles": 284,
+    "dimensions_mm": [
+      32.0,
+      26.0,
+      44.0
+    ],
+    "volume_mm3": 19541.483906367714,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  },
+  {
+    "file": "parts/lifeboat.stl",
+    "triangles": 44,
+    "dimensions_mm": [
+      34.0,
+      14.0,
+      6.0
+    ],
+    "volume_mm3": 1887.333333333333,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  },
+  {
+    "file": "parts/main_barrel.stl",
+    "triangles": 236,
+    "dimensions_mm": [
+      8.0,
+      8.0,
+      49.0
+    ],
+    "volume_mm3": 1368.708507015733,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  },
+  {
+    "file": "parts/main_turret.stl",
+    "triangles": 60,
+    "dimensions_mm": [
+      60.0,
+      52.0,
+      20.0
+    ],
+    "volume_mm3": 54984.00000000003,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  },
+  {
+    "file": "parts/mast_platform.stl",
+    "triangles": 140,
+    "dimensions_mm": [
+      23.0,
+      23.0,
+      5.0
+    ],
+    "volume_mm3": 1984.3658948255995,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  },
+  {
+    "file": "parts/mast_rod.stl",
+    "triangles": 140,
+    "dimensions_mm": [
+      4.0,
+      4.0,
+      56.0
+    ],
+    "volume_mm3": 678.6226246828003,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  },
+  {
+    "file": "parts/rangefinder.stl",
+    "triangles": 44,
+    "dimensions_mm": [
+      10.0,
+      33.0,
+      7.0
+    ],
+    "volume_mm3": 2170.666666666666,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  },
+  {
+    "file": "parts/secondary_barrel.stl",
+    "triangles": 188,
+    "dimensions_mm": [
+      4.5,
+      4.5,
+      23.0
+    ],
+    "volume_mm3": 201.74677760479992,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  },
+  {
+    "file": "parts/secondary_turret.stl",
+    "triangles": 60,
+    "dimensions_mm": [
+      24.0,
+      20.0,
+      12.0
+    ],
+    "volume_mm3": 4798.666666666668,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  },
+  {
+    "file": "parts/ventilator.stl",
+    "triangles": 284,
+    "dimensions_mm": [
+      12.0,
+      12.0,
+      14.0
+    ],
+    "volume_mm3": 984.805960205466,
+    "nonmanifold_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "degenerate_faces": 0,
+    "passed": true
+  }
+]
