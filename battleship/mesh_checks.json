@@ -1,0 +1,172 @@
+[
+  {
+    "name": "main_turret",
+    "triangles": 60,
+    "dimensions_mm": [
+      60,
+      52,
+      20
+    ],
+    "volume_mm3": 54984
+  },
+  {
+    "name": "main_barrel",
+    "triangles": 236,
+    "dimensions_mm": [
+      8,
+      8,
+      49
+    ],
+    "volume_mm3": 1368.71
+  },
+  {
+    "name": "barbette_low",
+    "triangles": 140,
+    "dimensions_mm": [
+      55,
+      55,
+      7
+    ],
+    "volume_mm3": 16189.91
+  },
+  {
+    "name": "barbette_high",
+    "triangles": 140,
+    "dimensions_mm": [
+      55,
+      55,
+      26
+    ],
+    "volume_mm3": 60816.78
+  },
+  {
+    "name": "deckhouse",
+    "triangles": 44,
+    "dimensions_mm": [
+      160,
+      72,
+      15
+    ],
+    "volume_mm3": 160912
+  },
+  {
+    "name": "bridge_tower",
+    "triangles": 108,
+    "dimensions_mm": [
+      48,
+      44,
+      43
+    ],
+    "volume_mm3": 69490
+  },
+  {
+    "name": "bridge_cap",
+    "triangles": 76,
+    "dimensions_mm": [
+      54,
+      52,
+      16
+    ],
+    "volume_mm3": 38589.33
+  },
+  {
+    "name": "funnel",
+    "triangles": 284,
+    "dimensions_mm": [
+      32,
+      26,
+      44
+    ],
+    "volume_mm3": 19541.48
+  },
+  {
+    "name": "aft_director",
+    "triangles": 92,
+    "dimensions_mm": [
+      36,
+      33,
+      28
+    ],
+    "volume_mm3": 24375
+  },
+  {
+    "name": "secondary_turret",
+    "triangles": 60,
+    "dimensions_mm": [
+      24,
+      20,
+      12
+    ],
+    "volume_mm3": 4798.67
+  },
+  {
+    "name": "secondary_barrel",
+    "triangles": 188,
+    "dimensions_mm": [
+      4.5,
+      4.5,
+      23
+    ],
+    "volume_mm3": 201.75
+  },
+  {
+    "name": "lifeboat",
+    "triangles": 44,
+    "dimensions_mm": [
+      34,
+      14,
+      6
+    ],
+    "volume_mm3": 1887.33
+  },
+  {
+    "name": "ventilator",
+    "triangles": 284,
+    "dimensions_mm": [
+      12,
+      12,
+      14
+    ],
+    "volume_mm3": 984.81
+  },
+  {
+    "name": "mast_platform",
+    "triangles": 140,
+    "dimensions_mm": [
+      23,
+      23,
+      5
+    ],
+    "volume_mm3": 1984.37
+  },
+  {
+    "name": "mast_rod",
+    "triangles": 140,
+    "dimensions_mm": [
+      4,
+      4,
+      56
+    ],
+    "volume_mm3": 678.62
+  },
+  {
+    "name": "rangefinder",
+    "triangles": 44,
+    "dimensions_mm": [
+      10,
+      33,
+      7
+    ],
+    "volume_mm3": 2170.67
+  },
+  {
+    "name": "wood_hull_reference",
+    "triangles": 212,
+    "dimensions_mm": [
+      711.2,
+      120.65,
+      38.1
+    ],
+    "volume_mm3": 2525954.07
+  }
+]

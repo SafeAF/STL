@@ -1,0 +1,439 @@
+{
+  "units": "mm",
+  "hull": {
+    "length": 711.2,
+    "beam": 120.65,
+    "depth": 38.1,
+    "stations": [
+      [
+        0,
+        0
+      ],
+      [
+        0.025,
+        0.23
+      ],
+      [
+        0.05,
+        0.38
+      ],
+      [
+        0.1,
+        0.6
+      ],
+      [
+        0.15,
+        0.77
+      ],
+      [
+        0.2,
+        0.89
+      ],
+      [
+        0.25,
+        0.96
+      ],
+      [
+        0.32,
+        0.99
+      ],
+      [
+        0.42,
+        1
+      ],
+      [
+        0.5,
+        1
+      ],
+      [
+        0.6,
+        0.99
+      ],
+      [
+        0.7,
+        0.97
+      ],
+      [
+        0.76,
+        0.94
+      ],
+      [
+        0.82,
+        0.85
+      ],
+      [
+        0.87,
+        0.7
+      ],
+      [
+        0.92,
+        0.5
+      ],
+      [
+        0.96,
+        0.3
+      ],
+      [
+        0.985,
+        0.13
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "instances": [
+    {
+      "id": "A_base",
+      "part": "barbette_low",
+      "x": 145,
+      "y": 0,
+      "z": 0,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "A_housing",
+      "part": "main_turret",
+      "x": 145,
+      "y": 0,
+      "z": 7,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "A_barrel_1",
+      "part": "main_barrel",
+      "x": 117,
+      "y": -13,
+      "z": 17,
+      "orientation": "forward",
+      "material": "gray"
+    },
+    {
+      "id": "A_barrel_2",
+      "part": "main_barrel",
+      "x": 117,
+      "y": 0,
+      "z": 17,
+      "orientation": "forward",
+      "material": "gray"
+    },
+    {
+      "id": "A_barrel_3",
+      "part": "main_barrel",
+      "x": 117,
+      "y": 13,
+      "z": 17,
+      "orientation": "forward",
+      "material": "gray"
+    },
+    {
+      "id": "B_base",
+      "part": "barbette_high",
+      "x": 231,
+      "y": 0,
+      "z": 0,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "B_housing",
+      "part": "main_turret",
+      "x": 231,
+      "y": 0,
+      "z": 26,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "B_barrel_1",
+      "part": "main_barrel",
+      "x": 203,
+      "y": -13,
+      "z": 36,
+      "orientation": "forward",
+      "material": "gray"
+    },
+    {
+      "id": "B_barrel_2",
+      "part": "main_barrel",
+      "x": 203,
+      "y": 0,
+      "z": 36,
+      "orientation": "forward",
+      "material": "gray"
+    },
+    {
+      "id": "B_barrel_3",
+      "part": "main_barrel",
+      "x": 203,
+      "y": 13,
+      "z": 36,
+      "orientation": "forward",
+      "material": "gray"
+    },
+    {
+      "id": "Y_base",
+      "part": "barbette_low",
+      "x": 575,
+      "y": 0,
+      "z": 0,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "Y_housing",
+      "part": "main_turret",
+      "x": 575,
+      "y": 0,
+      "z": 7,
+      "orientation": "reverse",
+      "material": "gray"
+    },
+    {
+      "id": "Y_barrel_1",
+      "part": "main_barrel",
+      "x": 603,
+      "y": -13,
+      "z": 17,
+      "orientation": "aft",
+      "material": "gray"
+    },
+    {
+      "id": "Y_barrel_2",
+      "part": "main_barrel",
+      "x": 603,
+      "y": 0,
+      "z": 17,
+      "orientation": "aft",
+      "material": "gray"
+    },
+    {
+      "id": "Y_barrel_3",
+      "part": "main_barrel",
+      "x": 603,
+      "y": 13,
+      "z": 17,
+      "orientation": "aft",
+      "material": "gray"
+    },
+    {
+      "id": "main_deckhouse",
+      "part": "deckhouse",
+      "x": 365,
+      "y": 0,
+      "z": 0,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "bridge_tower",
+      "part": "bridge_tower",
+      "x": 309,
+      "y": 0,
+      "z": 15,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "bridge_cap",
+      "part": "bridge_cap",
+      "x": 309,
+      "y": 0,
+      "z": 58,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "bridge_rangefinder",
+      "part": "rangefinder",
+      "x": 309,
+      "y": 0,
+      "z": 74,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "forward_funnel",
+      "part": "funnel",
+      "x": 365,
+      "y": 0,
+      "z": 15,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "aft_funnel",
+      "part": "funnel",
+      "x": 417,
+      "y": 0,
+      "z": 15,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "aft_director",
+      "part": "aft_director",
+      "x": 475,
+      "y": 0,
+      "z": 0,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "aft_rangefinder",
+      "part": "rangefinder",
+      "x": 475,
+      "y": 0,
+      "z": 28,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "mast",
+      "part": "mast_rod",
+      "x": 338,
+      "y": 0,
+      "z": 15,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "lookout",
+      "part": "mast_platform",
+      "x": 338,
+      "y": 0,
+      "z": 65,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "secondary_280_P",
+      "part": "secondary_turret",
+      "x": 280,
+      "y": -43,
+      "z": 0,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "secondary_280_P_barrel",
+      "part": "secondary_barrel",
+      "x": 280,
+      "y": -52,
+      "z": 6,
+      "orientation": "port",
+      "material": "gray"
+    },
+    {
+      "id": "secondary_280_S",
+      "part": "secondary_turret",
+      "x": 280,
+      "y": 43,
+      "z": 0,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "secondary_280_S_barrel",
+      "part": "secondary_barrel",
+      "x": 280,
+      "y": 52,
+      "z": 6,
+      "orientation": "starboard",
+      "material": "gray"
+    },
+    {
+      "id": "secondary_455_P",
+      "part": "secondary_turret",
+      "x": 455,
+      "y": -43,
+      "z": 0,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "secondary_455_P_barrel",
+      "part": "secondary_barrel",
+      "x": 455,
+      "y": -52,
+      "z": 6,
+      "orientation": "port",
+      "material": "gray"
+    },
+    {
+      "id": "secondary_455_S",
+      "part": "secondary_turret",
+      "x": 455,
+      "y": 43,
+      "z": 0,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "secondary_455_S_barrel",
+      "part": "secondary_barrel",
+      "x": 455,
+      "y": 52,
+      "z": 6,
+      "orientation": "starboard",
+      "material": "gray"
+    },
+    {
+      "id": "boat_-1",
+      "part": "lifeboat",
+      "x": 395,
+      "y": -26,
+      "z": 15,
+      "orientation": "up",
+      "material": "boat"
+    },
+    {
+      "id": "vent_89_-1",
+      "part": "ventilator",
+      "x": 89,
+      "y": -18,
+      "z": 0,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "vent_520_-1",
+      "part": "ventilator",
+      "x": 520,
+      "y": -18,
+      "z": 0,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "boat_1",
+      "part": "lifeboat",
+      "x": 395,
+      "y": 26,
+      "z": 15,
+      "orientation": "up",
+      "material": "boat"
+    },
+    {
+      "id": "vent_89_1",
+      "part": "ventilator",
+      "x": 89,
+      "y": 18,
+      "z": 0,
+      "orientation": "up",
+      "material": "gray"
+    },
+    {
+      "id": "vent_520_1",
+      "part": "ventilator",
+      "x": 520,
+      "y": 18,
+      "z": 0,
+      "orientation": "up",
+      "material": "gray"
+    }
+  ]
+}
