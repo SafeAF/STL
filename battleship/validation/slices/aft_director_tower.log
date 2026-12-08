@@ -1,0 +1,10 @@
+=> Infilling layers
+=> Processing triangulated mesh
+=> Preparing infill
+=> Generating support material
+=> Weight: 306485.5g, Cost: 0.0
+=> Generating skirt
+=> Generating brim
+=> Exporting G-code to /home/sam/source/STL/battleship/validation/slices/aft_director_tower.gcode
+Done. Process took 0 minutes and 0.808 seconds
+Filament required: 6249.3mm (15.0cm3)

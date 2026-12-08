@@ -1,0 +1,10 @@
+=> Infilling layers
+=> Processing triangulated mesh
+=> Preparing infill
+=> Generating support material
+=> Weight: 0.0g, Cost: 0.0
+=> Generating skirt
+=> Generating brim
+=> Exporting G-code to /home/sam/source/STL/battleship/validation/slices/bollard_pair.gcode
+Done. Process took 0 minutes and 0.557 seconds
+Filament required: 194.9mm (0.5cm3)

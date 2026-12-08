@@ -1,0 +1,58 @@
+template_id,instance,part,station_x_mm,offset_y_mm,optional_drills_x_y_diameter_depth_mm
+M01,A barbette,barbette_low,145,0,"[{""x"": 128, ""y"": 0, ""diameter"": 2, ""depth"": 3}, {""x"": 162, ""y"": 0, ""diameter"": 2, ""depth"": 3}]"
+M02,B barbette,barbette_high,231,0,"[{""x"": 214, ""y"": 0, ""diameter"": 2, ""depth"": 3}, {""x"": 248, ""y"": 0, ""diameter"": 2, ""depth"": 3}]"
+M03,Y barbette,barbette_low,575,0,"[{""x"": 558, ""y"": 0, ""diameter"": 2, ""depth"": 3}, {""x"": 592, ""y"": 0, ""diameter"": 2, ""depth"": 3}]"
+M04,Main deckhouse,deckhouse,365,0,"[{""x"": 305, ""y"": -22, ""diameter"": 2, ""depth"": 3}, {""x"": 305, ""y"": 22, ""diameter"": 2, ""depth"": 3}, {""x"": 425, ""y"": -22, ""diameter"": 2, ""depth"": 3}, {""x"": 425, ""y"": 22, ""diameter"": 2, ""depth"": 3}]"
+M05,Aft director tower,aft_director_tower,475,0,"[{""x"": 465, ""y"": 0, ""diameter"": 2, ""depth"": 3}, {""x"": 485, ""y"": 0, ""diameter"": 2, ""depth"": 3}]"
+M06,Secondary 280 port,secondary_turret,280,-44,"[{""x"": 280, ""y"": -44, ""diameter"": 2, ""depth"": 3}]"
+M07,Secondary 280 starboard,secondary_turret,280,44,"[{""x"": 280, ""y"": 44, ""diameter"": 2, ""depth"": 3}]"
+M08,Secondary 455 port,secondary_turret,455,-44,"[{""x"": 455, ""y"": -44, ""diameter"": 2, ""depth"": 3}]"
+M09,Secondary 455 starboard,secondary_turret,455,44,"[{""x"": 455, ""y"": 44, ""diameter"": 2, ""depth"": 3}]"
+M10,Anchor windlass,anchor_windlass,67,0,[]
+M11,Bollards 43 -1,bollard_pair,43,-13,[]
+M12,Bollards 43 1,bollard_pair,43,13,[]
+M13,Bollards 652 -1,bollard_pair,652,-15,[]
+M14,Bollards 652 1,bollard_pair,652,15,[]
+M15,Cleat 102 -1,mooring_cleat,102,-30,[]
+M16,Cleat 102 1,mooring_cleat,102,30,[]
+M17,Cleat 611 -1,mooring_cleat,611,-30,[]
+M18,Cleat 611 1,mooring_cleat,611,30,[]
+M19,Hatch 95 0,deck_hatch,95,0,[]
+M20,Hatch 193 32,deck_hatch,193,32,[]
+M21,Hatch 193 -32,deck_hatch,193,-32,[]
+M22,Hatch 514 0,deck_hatch,514,0,[]
+M23,Hatch 620 0,deck_hatch,620,0,[]
+M24,Ventilator 104 -1,cowl_ventilator,104,-21,[]
+M25,Ventilator 104 1,cowl_ventilator,104,21,[]
+M26,Ventilator 525 -1,cowl_ventilator,525,-21,[]
+M27,Ventilator 525 1,cowl_ventilator,525,21,[]
+M28,Aft machinery skylight,skylight,530,0,[]
+M29,Locker 348 -1,storage_locker,348,-45,[]
+M30,Locker 348 1,storage_locker,348,45,[]
+M31,Locker 434 -1,storage_locker,434,-45,[]
+M32,Locker 434 1,storage_locker,434,45,[]
+M33,Cable reel -1,cable_reel,492,-36,[]
+M34,Cable reel 1,cable_reel,492,36,[]
+M35,Light AA 265 -1,light_aa_mount,265,-22,[]
+M36,Light AA 265 1,light_aa_mount,265,22,[]
+M37,Light AA 503 -1,light_aa_mount,503,-22,[]
+M38,Light AA 503 1,light_aa_mount,503,22,[]
+M39,Rail foot 76 -1,railing_shoe,76,-33.60235714285714,[]
+M40,Rail foot 112 -1,railing_shoe,112,-43.53325,[]
+M41,Rail foot 195 -1,railing_shoe,195,-54.53725510204082,[]
+M42,Rail foot 335 -1,railing_shoe,335,-56.325,[]
+M43,Rail foot 405 -1,railing_shoe,405,-55.90598214285715,[]
+M44,Rail foot 535 -1,railing_shoe,535,-52.93926785714286,[]
+M45,Rail foot 614 -1,railing_shoe,614,-39.43467857142857,[]
+M46,Rail foot 650 -1,railing_shoe,650,-27.622785714285747,[]
+M47,Rail foot 76 1,railing_shoe,76,33.60235714285714,[]
+M48,Rail foot 112 1,railing_shoe,112,43.53325,[]
+M49,Rail foot 195 1,railing_shoe,195,54.53725510204082,[]
+M50,Rail foot 335 1,railing_shoe,335,56.325,[]
+M51,Rail foot 405 1,railing_shoe,405,55.90598214285715,[]
+M52,Rail foot 535 1,railing_shoe,535,52.93926785714286,[]
+M53,Rail foot 614 1,railing_shoe,614,39.43467857142857,[]
+M54,Rail foot 650 1,railing_shoe,650,27.622785714285747,[]
+M55,Aft rigging foot -1,railing_shoe,660,-22,[]
+M56,Aft rigging foot 1,railing_shoe,660,22,[]
+M57,Aft ladder shoe,ladder_foot,475,-19,[]

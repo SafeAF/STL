@@ -1,0 +1,156 @@
+{
+  "sources": [
+    {
+      "file": "references/hull.jpeg",
+      "sha256": "7996ae9e919cdb09ce737ce5df4333165347b4db8a733b99a856b1601600c83d",
+      "pixel_dimensions": [
+        1152,
+        1536
+      ]
+    },
+    {
+      "file": "references/hull2.jpeg",
+      "sha256": "735dfa0fe7f535b23917717889c596c047295aff0ca7a1ad4d02b6b83d84767f",
+      "pixel_dimensions": [
+        1152,
+        1536
+      ]
+    }
+  ],
+  "reference_dimensions_mm": [
+    711.2,
+    120.65,
+    38.1
+  ],
+  "method": "Visual inspection of both photos; coarse warm-pixel silhouette row samples in hull.jpeg, ROI X=420..699 px. Approximate bow/stern image rows 94/1325. Width normalized to the largest sampled width. No lens, perspective or parallax correction.",
+  "confidence": "Qualitative shape comparison only; do not use normalized image widths as caliper dimensions or drilling authority.",
+  "observations": [
+    "Overhead photo shows an uninterrupted wooden deck with a pointed upper end and a more rounded lower end, consistent with the adopted bow/stern convention.",
+    "General breadth distribution and long central parallel body agree with the original reference. Stern appears fuller in the photo than the simplified source, especially in the final few percent of length.",
+    "Oblique photo shows substantial solid wood thickness and a flat-looking deck; side/bottom finish is less faceted than the schematic underbody. It is not a full side-elevation measurement.",
+    "Photographed grain and workshop perspective are consistent with natural timber, but do not establish deck flatness, exact half-breadths, wood species, thickness at individual holes or exact overall dimensions.",
+    "No hull dimension or major assembly station was changed. Existing edge-clearance calculations remain relative to the original conservative reference, not a new physical fit proof.",
+    "Private photos remain ignored and are not committed, embedded in PDFs or copied into render deliverables."
+  ],
+  "approximate_silhouette_samples": [
+    {
+      "station_fraction": 0.025,
+      "photo_row_px": 125,
+      "width_px": 58,
+      "normalized_photo_width": 0.251,
+      "reference_width_fraction": 0.23
+    },
+    {
+      "station_fraction": 0.05,
+      "photo_row_px": 156,
+      "width_px": 85,
+      "normalized_photo_width": 0.368,
+      "reference_width_fraction": 0.38
+    },
+    {
+      "station_fraction": 0.1,
+      "photo_row_px": 217,
+      "width_px": 119,
+      "normalized_photo_width": 0.515,
+      "reference_width_fraction": 0.6
+    },
+    {
+      "station_fraction": 0.15,
+      "photo_row_px": 279,
+      "width_px": 145,
+      "normalized_photo_width": 0.628,
+      "reference_width_fraction": 0.77
+    },
+    {
+      "station_fraction": 0.2,
+      "photo_row_px": 340,
+      "width_px": 168,
+      "normalized_photo_width": 0.727,
+      "reference_width_fraction": 0.89
+    },
+    {
+      "station_fraction": 0.25,
+      "photo_row_px": 402,
+      "width_px": 184,
+      "normalized_photo_width": 0.797,
+      "reference_width_fraction": 0.96
+    },
+    {
+      "station_fraction": 0.32,
+      "photo_row_px": 488,
+      "width_px": 187,
+      "normalized_photo_width": 0.81,
+      "reference_width_fraction": 0.99
+    },
+    {
+      "station_fraction": 0.42,
+      "photo_row_px": 611,
+      "width_px": 184,
+      "normalized_photo_width": 0.797,
+      "reference_width_fraction": 1
+    },
+    {
+      "station_fraction": 0.5,
+      "photo_row_px": 710,
+      "width_px": 182,
+      "normalized_photo_width": 0.788,
+      "reference_width_fraction": 1
+    },
+    {
+      "station_fraction": 0.6,
+      "photo_row_px": 833,
+      "width_px": 180,
+      "normalized_photo_width": 0.779,
+      "reference_width_fraction": 0.99
+    },
+    {
+      "station_fraction": 0.7,
+      "photo_row_px": 956,
+      "width_px": 180,
+      "normalized_photo_width": 0.779,
+      "reference_width_fraction": 0.97
+    },
+    {
+      "station_fraction": 0.76,
+      "photo_row_px": 1030,
+      "width_px": 177,
+      "normalized_photo_width": 0.766,
+      "reference_width_fraction": 0.94
+    },
+    {
+      "station_fraction": 0.82,
+      "photo_row_px": 1103,
+      "width_px": 155,
+      "normalized_photo_width": 0.671,
+      "reference_width_fraction": 0.85
+    },
+    {
+      "station_fraction": 0.87,
+      "photo_row_px": 1165,
+      "width_px": 131,
+      "normalized_photo_width": 0.567,
+      "reference_width_fraction": 0.7
+    },
+    {
+      "station_fraction": 0.92,
+      "photo_row_px": 1227,
+      "width_px": 101,
+      "normalized_photo_width": 0.437,
+      "reference_width_fraction": 0.5
+    },
+    {
+      "station_fraction": 0.96,
+      "photo_row_px": 1276,
+      "width_px": 72,
+      "normalized_photo_width": 0.312,
+      "reference_width_fraction": 0.3
+    },
+    {
+      "station_fraction": 0.985,
+      "photo_row_px": 1307,
+      "width_px": 42,
+      "normalized_photo_width": 0.182,
+      "reference_width_fraction": 0.13
+    }
+  ]
+}

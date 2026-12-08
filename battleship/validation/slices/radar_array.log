@@ -1,0 +1,10 @@
+=> Infilling layers
+=> Processing triangulated mesh
+=> Preparing infill
+=> Generating support material
+=> Weight: 0.0g, Cost: -2.8
+=> Generating skirt
+=> Generating brim
+=> Exporting G-code to /home/sam/source/STL/battleship/validation/slices/radar_array.gcode
+Done. Process took 0 minutes and 0.464 seconds
+Filament required: 179.9mm (0.4cm3)

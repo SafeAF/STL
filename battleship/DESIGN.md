@@ -21,9 +21,15 @@ Opened the existing native Blender scene headlessly in Blender 3.4.1, inspected 
 
 ## Reference review
 
-All eight supplied images were visually examined. They show completed full-size ships and scale models; **none shows the builder's actual wooden hull**. Existing photographs were already tracked at the starting revision; this work adds no reference photographs and does not duplicate them into deliverables.
+All eight initially supplied images were visually examined. They show completed full-size ships and scale models; none showed the builder's actual wooden hull at the initial audit. Existing photographs were already tracked at the starting revision; this work adds no reference photographs and does not duplicate them into deliverables.
 
 `0_QikvYQhmtoHKbfVq.jpg` provides the clearest turret armor, independent mantlets, bridge-window recesses, portholes, doors and open platform supports. The long-name image starting `zY4wMF` shows the value of stepped bridge wings, spare deck space, boat cradles and fine metal mastwork. The image starting `d5Xr0` shows separated funnels, their rims and boat handling around a low deckhouse. Queen Elizabeth's photograph supports layered fire control and narrow mastwork; the New Jersey/Iowa views support a compact armored center, open foredeck and restrained proportions. These are visual influences for a fictional ship, not a claim of historical accuracy or exact scale.
+
+### Builder hull photographs added during development
+
+The user subsequently supplied the local files `references/hull.jpeg` and `references/hull2.jpeg` (described in chat as hull.jpg/hull1.jpg). Both were visually inspected before delivery. The overhead view confirms a broad, uninterrupted wooden deck, a pointed upper bow and rounder lower stern. Its general width distribution supports the preserved layout. The photographed stern appears fuller than the simplified reference, particularly near its tip; retaining the narrower reference is conservative for nearby deck fittings. The oblique view shows substantial solid wood stock, softened edges and a flat-looking top; the modeled underbody remains schematic.
+
+`validation/hull_photo_review.json` records source hashes and coarse normalized silhouette samples, without committing photo pixels. The trace is affected by perspective, tilt, color threshold and tape parallax; it cannot establish millimeter clearances or override the user's 711.2 x 120.65 x 38.1 mm dimensions. No hull geometry or main station moved. Measure actual half-breadths and deck flatness before transferring the template. These two builder photos remain ignored and are not embedded in generated PDFs or comparison renders.
 
 ## Design rules for the successor
 

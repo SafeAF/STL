@@ -1,0 +1,434 @@
+{
+  "method": "Exact Blender Boolean intersection on world-transformed assembled printed solids. Volume tolerance 0.05 mm3. Coplanar mating faces allowed.",
+  "exclusions": [
+    "Brass/wire/chain references",
+    "Wooden hull (all deck contacts checked against Z=0 separately)"
+  ],
+  "objects": 103,
+  "broadphase_candidate_pairs": 46,
+  "pairs": [
+    {
+      "a": "A barbette",
+      "b": "A pivot",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "A pivot",
+      "b": "A armor",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "A armor",
+      "b": "A barrel 1",
+      "intersection_volume_mm3": 28.61126,
+      "passed": false
+    },
+    {
+      "a": "A armor",
+      "b": "A barrel 2",
+      "intersection_volume_mm3": 28.61126,
+      "passed": false
+    },
+    {
+      "a": "A armor",
+      "b": "A barrel 3",
+      "intersection_volume_mm3": 28.61126,
+      "passed": false
+    },
+    {
+      "a": "A armor",
+      "b": "Ventilator 112 -1",
+      "intersection_volume_mm3": 16.34066,
+      "passed": false
+    },
+    {
+      "a": "A armor",
+      "b": "Ventilator 112 1",
+      "intersection_volume_mm3": 16.34065,
+      "passed": false
+    },
+    {
+      "a": "B barbette",
+      "b": "B pivot",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "B barbette",
+      "b": "Light AA 265 -1",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "B barbette",
+      "b": "Light AA 265 1",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "B pivot",
+      "b": "B armor",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "B armor",
+      "b": "B barrel 1",
+      "intersection_volume_mm3": 28.61127,
+      "passed": false
+    },
+    {
+      "a": "B armor",
+      "b": "B barrel 2",
+      "intersection_volume_mm3": 28.61127,
+      "passed": false
+    },
+    {
+      "a": "B armor",
+      "b": "B barrel 3",
+      "intersection_volume_mm3": 28.61127,
+      "passed": false
+    },
+    {
+      "a": "Y barbette",
+      "b": "Y pivot",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Y barbette",
+      "b": "Aft machinery skylight",
+      "intersection_volume_mm3": 449.56451,
+      "passed": false
+    },
+    {
+      "a": "Y pivot",
+      "b": "Y armor",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Y armor",
+      "b": "Y barrel 1",
+      "intersection_volume_mm3": 28.61126,
+      "passed": false
+    },
+    {
+      "a": "Y armor",
+      "b": "Y barrel 2",
+      "intersection_volume_mm3": 28.61126,
+      "passed": false
+    },
+    {
+      "a": "Y armor",
+      "b": "Y barrel 3",
+      "intersection_volume_mm3": 28.61126,
+      "passed": false
+    },
+    {
+      "a": "Main deckhouse",
+      "b": "Secondary 280 port",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Main deckhouse",
+      "b": "Secondary 280 starboard",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Main deckhouse",
+      "b": "Secondary 455 port",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Main deckhouse",
+      "b": "Secondary 455 starboard",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Bridge observation wings",
+      "b": "Upper wheelhouse",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Bridge observation wings",
+      "b": "Wing searchlight -1",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Bridge observation wings",
+      "b": "Wing searchlight 1",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Upper wheelhouse",
+      "b": "Wing searchlight -1",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Upper wheelhouse",
+      "b": "Wing searchlight 1",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Aft director tower",
+      "b": "Aft ladder shoe",
+      "intersection_volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Secondary 280 port",
+      "b": "Secondary 280 port barrel 1",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Secondary 280 port",
+      "b": "Secondary 280 port barrel 2",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Secondary 280 starboard",
+      "b": "Secondary 280 starboard barrel 1",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Secondary 280 starboard",
+      "b": "Secondary 280 starboard barrel 2",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Secondary 455 port",
+      "b": "Secondary 455 port barrel 1",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Secondary 455 port",
+      "b": "Secondary 455 port barrel 2",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Secondary 455 starboard",
+      "b": "Secondary 455 starboard barrel 1",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Secondary 455 starboard",
+      "b": "Secondary 455 starboard barrel 2",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Boat cradle -1",
+      "b": "Davit foot 379 -1",
+      "intersection_volume_mm3": 14.49755,
+      "passed": false
+    },
+    {
+      "a": "Boat cradle -1",
+      "b": "Davit foot 403 -1",
+      "intersection_volume_mm3": 14.49755,
+      "passed": false
+    },
+    {
+      "a": "Lifeboat -1",
+      "b": "Davit foot 379 -1",
+      "intersection_volume_mm3": 0.0001,
+      "passed": true
+    },
+    {
+      "a": "Lifeboat -1",
+      "b": "Davit foot 403 -1",
+      "intersection_volume_mm3": 0.0001,
+      "passed": true
+    },
+    {
+      "a": "Boat cradle 1",
+      "b": "Davit foot 379 1",
+      "intersection_volume_mm3": 14.49755,
+      "passed": false
+    },
+    {
+      "a": "Boat cradle 1",
+      "b": "Davit foot 403 1",
+      "intersection_volume_mm3": 14.49755,
+      "passed": false
+    },
+    {
+      "a": "Lifeboat 1",
+      "b": "Davit foot 379 1",
+      "intersection_volume_mm3": 0.0001,
+      "passed": true
+    },
+    {
+      "a": "Lifeboat 1",
+      "b": "Davit foot 403 1",
+      "intersection_volume_mm3": 0.0001,
+      "passed": true
+    }
+  ],
+  "unexpected_interferences": [
+    {
+      "a": "A armor",
+      "b": "A barrel 1",
+      "intersection_volume_mm3": 28.61126,
+      "passed": false
+    },
+    {
+      "a": "A armor",
+      "b": "A barrel 2",
+      "intersection_volume_mm3": 28.61126,
+      "passed": false
+    },
+    {
+      "a": "A armor",
+      "b": "A barrel 3",
+      "intersection_volume_mm3": 28.61126,
+      "passed": false
+    },
+    {
+      "a": "A armor",
+      "b": "Ventilator 112 -1",
+      "intersection_volume_mm3": 16.34066,
+      "passed": false
+    },
+    {
+      "a": "A armor",
+      "b": "Ventilator 112 1",
+      "intersection_volume_mm3": 16.34065,
+      "passed": false
+    },
+    {
+      "a": "B armor",
+      "b": "B barrel 1",
+      "intersection_volume_mm3": 28.61127,
+      "passed": false
+    },
+    {
+      "a": "B armor",
+      "b": "B barrel 2",
+      "intersection_volume_mm3": 28.61127,
+      "passed": false
+    },
+    {
+      "a": "B armor",
+      "b": "B barrel 3",
+      "intersection_volume_mm3": 28.61127,
+      "passed": false
+    },
+    {
+      "a": "Y barbette",
+      "b": "Aft machinery skylight",
+      "intersection_volume_mm3": 449.56451,
+      "passed": false
+    },
+    {
+      "a": "Y armor",
+      "b": "Y barrel 1",
+      "intersection_volume_mm3": 28.61126,
+      "passed": false
+    },
+    {
+      "a": "Y armor",
+      "b": "Y barrel 2",
+      "intersection_volume_mm3": 28.61126,
+      "passed": false
+    },
+    {
+      "a": "Y armor",
+      "b": "Y barrel 3",
+      "intersection_volume_mm3": 28.61126,
+      "passed": false
+    },
+    {
+      "a": "Secondary 280 port",
+      "b": "Secondary 280 port barrel 1",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Secondary 280 port",
+      "b": "Secondary 280 port barrel 2",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Secondary 280 starboard",
+      "b": "Secondary 280 starboard barrel 1",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Secondary 280 starboard",
+      "b": "Secondary 280 starboard barrel 2",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Secondary 455 port",
+      "b": "Secondary 455 port barrel 1",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Secondary 455 port",
+      "b": "Secondary 455 port barrel 2",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Secondary 455 starboard",
+      "b": "Secondary 455 starboard barrel 1",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Secondary 455 starboard",
+      "b": "Secondary 455 starboard barrel 2",
+      "intersection_volume_mm3": 0.596,
+      "passed": false
+    },
+    {
+      "a": "Boat cradle -1",
+      "b": "Davit foot 379 -1",
+      "intersection_volume_mm3": 14.49755,
+      "passed": false
+    },
+    {
+      "a": "Boat cradle -1",
+      "b": "Davit foot 403 -1",
+      "intersection_volume_mm3": 14.49755,
+      "passed": false
+    },
+    {
+      "a": "Boat cradle 1",
+      "b": "Davit foot 379 1",
+      "intersection_volume_mm3": 14.49755,
+      "passed": false
+    },
+    {
+      "a": "Boat cradle 1",
+      "b": "Davit foot 403 1",
+      "intersection_volume_mm3": 14.49755,
+      "passed": false
+    }
+  ],
+  "passed": false
+}

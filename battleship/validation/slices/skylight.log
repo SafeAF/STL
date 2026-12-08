@@ -1,0 +1,10 @@
+=> Infilling layers
+=> Processing triangulated mesh
+=> Preparing infill
+=> Generating support material
+=> Weight: -128.0g, Cost: 0.0
+=> Generating skirt
+=> Generating brim
+=> Exporting G-code to /home/sam/source/STL/battleship/validation/slices/skylight.gcode
+Done. Process took 0 minutes and 0.450 seconds
+Filament required: 510.1mm (1.2cm3)

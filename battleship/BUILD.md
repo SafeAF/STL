@@ -4,6 +4,8 @@
 
 The wooden hull already exists. Keep its 711.2 x 120.65 x 38.1 mm dimensions. Mark a bow-to-stern centerline on low-tack tape. X=0 is the bow; X increases aft. Port is negative Y; the flat deck is Z=0. The displayed underwater shape is the original approximate reference mesh, not a measured hull scan. Gray hull sides with a natural clear-finished wood deck are a proposed finish.
 
+The builder's added overhead and oblique photos (`hull.jpeg`, `hull2.jpeg`) were reviewed. They support the flat-deck arrangement and bow/stern convention; the photographed stern is somewhat fuller than the conservative reference. The tape lies beside the hull in an oblique image, so it does not replace direct measurements. Keep the stated dimensions until the builder measures otherwise.
+
 Measure real half-breadths at X=43, 67, 104, 145, 195, 231, 280, 305, 365, 425, 455, 475, 530, 575, 614, 652 and 660 mm. Check both sides and deck flatness. Do not average away an actual asymmetric edge. Match the full-size template against these measurements before transferring marks. Move only a small fitting that fails the measured clearance; update its source placement and regenerate the schedule/template. Large deviations require revising the plan before drilling.
 
 Print either the Letter or A4 three-sheet PDF in `templates/` at **Actual size / 100%**, with Fit/Shrink disabled. Measure the 100 mm calibration on every sheet. Overlap neighboring drawing regions by 10 mm and align the registration crosses and centerline. Do not butt the sheet edges together. Gray lines are actual convex base-contact perimeters, not full rotating/overhanging geometry. `mounting_schedule.csv` maps M IDs to parts and station offsets. Crosshairs are optional locating holes, not mandatory fasteners.
