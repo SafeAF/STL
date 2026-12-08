@@ -33,6 +33,8 @@ Environment notes: Blender 3.4.1 has no OpenImageDenoiser; rendering uses ordina
 
 Visually reviewed all final views: bow/stern quarters, port elevation, overhead, bridge/turret closeups, exploded assembly, and the labeled baseline comparison. These depict actual mesh geometry. Deck spaces remain visible; modest gray hull sides and brass details frame the natural timber. The original large cross-shaped turret seams were removed. Final images use 96-sample Cycles studio renders; no AI imagery is used. A fresh-process render of the saved native file establishes that previews can be obtained from the delivered model, without rerunning its generator.
 
+The first saved-native rendering process ended with SIGTERM after completing five views. Its completed PNGs were retained; the turret closeup and exploded view were resumed in a separate bounded process against the same native file. The generation-time seven-view render had already completed; the saved-native pass is additional provenance verification.
+
 The exploded scene offsets the actual printed components to show assembly stages. It is an assembly illustration, not a physically supported configuration. Metalwork is lifted as a group in that diagram; for its actual attachment dimensions use the assembled scene and CSV, not the exploded offsets.
 
 **Unperformed/open:** physical printing and socket coupon measurement; actual wood half-breadths/flatness; metal socket reaming; paint/adhesive effects; full turret sweep qualification; strength/handling; builder visual acceptance. No full-size ship historical accuracy, operational armament, flotation, stability or RC capability is claimed. Start with the coupon and one turret set, then a bridge/radar test before batch printing.

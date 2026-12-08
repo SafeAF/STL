@@ -22,7 +22,7 @@
     120.65,
     38.1
   ],
-  "method": "Visual inspection of both photos; coarse warm-pixel silhouette row samples in hull.jpeg, ROI X=420..699 px. Approximate bow/stern image rows 94/1325. Width normalized to the largest sampled width. No lens, perspective or parallax correction.",
+  "method": "Visual inspection of both photos; coarse warm-pixel silhouette row samples in hull.jpeg, ROI X=420..699 px. Approximate bow/stern image rows 94/1325. Width normalized to the 95th percentile row span (187 px); isolated warm floor pixels inflate the absolute maximum, while contiguous-run detection splits dark wood grain. No lens, perspective or parallax correction.",
   "confidence": "Qualitative shape comparison only; do not use normalized image widths as caliper dimensions or drilling authority.",
   "observations": [
     "Overhead photo shows an uninterrupted wooden deck with a pointed upper end and a more rounded lower end, consistent with the adopted bow/stern convention.",
@@ -37,119 +37,119 @@
       "station_fraction": 0.025,
       "photo_row_px": 125,
       "width_px": 58,
-      "normalized_photo_width": 0.251,
+      "normalized_photo_width": 0.31,
       "reference_width_fraction": 0.23
     },
     {
       "station_fraction": 0.05,
       "photo_row_px": 156,
       "width_px": 85,
-      "normalized_photo_width": 0.368,
+      "normalized_photo_width": 0.455,
       "reference_width_fraction": 0.38
     },
     {
       "station_fraction": 0.1,
       "photo_row_px": 217,
       "width_px": 119,
-      "normalized_photo_width": 0.515,
+      "normalized_photo_width": 0.636,
       "reference_width_fraction": 0.6
     },
     {
       "station_fraction": 0.15,
       "photo_row_px": 279,
       "width_px": 145,
-      "normalized_photo_width": 0.628,
+      "normalized_photo_width": 0.775,
       "reference_width_fraction": 0.77
     },
     {
       "station_fraction": 0.2,
       "photo_row_px": 340,
       "width_px": 168,
-      "normalized_photo_width": 0.727,
+      "normalized_photo_width": 0.898,
       "reference_width_fraction": 0.89
     },
     {
       "station_fraction": 0.25,
       "photo_row_px": 402,
       "width_px": 184,
-      "normalized_photo_width": 0.797,
+      "normalized_photo_width": 0.984,
       "reference_width_fraction": 0.96
     },
     {
       "station_fraction": 0.32,
       "photo_row_px": 488,
       "width_px": 187,
-      "normalized_photo_width": 0.81,
+      "normalized_photo_width": 1.0,
       "reference_width_fraction": 0.99
     },
     {
       "station_fraction": 0.42,
       "photo_row_px": 611,
       "width_px": 184,
-      "normalized_photo_width": 0.797,
+      "normalized_photo_width": 0.984,
       "reference_width_fraction": 1
     },
     {
       "station_fraction": 0.5,
       "photo_row_px": 710,
       "width_px": 182,
-      "normalized_photo_width": 0.788,
+      "normalized_photo_width": 0.973,
       "reference_width_fraction": 1
     },
     {
       "station_fraction": 0.6,
       "photo_row_px": 833,
       "width_px": 180,
-      "normalized_photo_width": 0.779,
+      "normalized_photo_width": 0.963,
       "reference_width_fraction": 0.99
     },
     {
       "station_fraction": 0.7,
       "photo_row_px": 956,
       "width_px": 180,
-      "normalized_photo_width": 0.779,
+      "normalized_photo_width": 0.963,
       "reference_width_fraction": 0.97
     },
     {
       "station_fraction": 0.76,
       "photo_row_px": 1030,
       "width_px": 177,
-      "normalized_photo_width": 0.766,
+      "normalized_photo_width": 0.947,
       "reference_width_fraction": 0.94
     },
     {
       "station_fraction": 0.82,
       "photo_row_px": 1103,
       "width_px": 155,
-      "normalized_photo_width": 0.671,
+      "normalized_photo_width": 0.829,
       "reference_width_fraction": 0.85
     },
     {
       "station_fraction": 0.87,
       "photo_row_px": 1165,
       "width_px": 131,
-      "normalized_photo_width": 0.567,
+      "normalized_photo_width": 0.701,
       "reference_width_fraction": 0.7
     },
     {
       "station_fraction": 0.92,
       "photo_row_px": 1227,
       "width_px": 101,
-      "normalized_photo_width": 0.437,
+      "normalized_photo_width": 0.54,
       "reference_width_fraction": 0.5
     },
     {
       "station_fraction": 0.96,
       "photo_row_px": 1276,
       "width_px": 72,
-      "normalized_photo_width": 0.312,
+      "normalized_photo_width": 0.385,
       "reference_width_fraction": 0.3
     },
     {
       "station_fraction": 0.985,
       "photo_row_px": 1307,
       "width_px": 42,
-      "normalized_photo_width": 0.182,
+      "normalized_photo_width": 0.225,
       "reference_width_fraction": 0.13
     }
   ]

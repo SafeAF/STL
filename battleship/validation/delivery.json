@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "part_types": 36,
+  "assembly_instances": 105,
+  "additional_test_coupons": 1,
+  "wooden_hull_in_print_inventory": false,
+  "preserved_original_hashes_match": true,
+  "stl_hashes_match_receipts": true,
+  "slicer_hashes_match_receipts": true,
+  "physical_print_success": "unperformed",
+  "physical_hull_fit": "unmeasured",
+  "full_turret_rotation": "unqualified"
+}

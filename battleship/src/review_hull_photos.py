@@ -20,7 +20,9 @@ def width_at(y):
         if r>150 and g>130 and b>100 and r-g>9 and g-b>8:xs.append(x)
     return max(xs)-min(xs) if xs else 0
 rows=[(y,width_at(y)) for y in range(100,1301)]
-maximum=max(w for y,w in rows)
+# An isolated warm floor patch inflates the absolute maximum. A robust 95th
+# percentile gives the broad central wood width without splitting dark grain.
+maximum=sorted(w for y,w in rows)[int(.95*len(rows))]
 stations=json.loads((ROOT/'layout.json').read_text())['hull']['stations']
 samples=[]
 for t,w in stations[1:-1]:
@@ -28,7 +30,7 @@ for t,w in stations[1:-1]:
     samples.append(dict(station_fraction=t,photo_row_px=y,width_px=measured,
                         normalized_photo_width=round(measured/maximum,3),reference_width_fraction=w))
 report=dict(sources=sources,reference_dimensions_mm=[711.2,120.65,38.1],
-    method='Visual inspection of both photos; coarse warm-pixel silhouette row samples in hull.jpeg, ROI X=420..699 px. Approximate bow/stern image rows 94/1325. Width normalized to the largest sampled width. No lens, perspective or parallax correction.',
+    method='Visual inspection of both photos; coarse warm-pixel silhouette row samples in hull.jpeg, ROI X=420..699 px. Approximate bow/stern image rows 94/1325. Width normalized to the 95th percentile row span (187 px); isolated warm floor pixels inflate the absolute maximum, while contiguous-run detection splits dark wood grain. No lens, perspective or parallax correction.',
     confidence='Qualitative shape comparison only; do not use normalized image widths as caliper dimensions or drilling authority.',
     observations=[
         'Overhead photo shows an uninterrupted wooden deck with a pointed upper end and a more rounded lower end, consistent with the adopted bow/stern convention.',
