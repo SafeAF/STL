@@ -1,0 +1,563 @@
+{
+  "units": "mm",
+  "hull": {
+    "length": 711.2,
+    "beam": 120.65,
+    "depth": 38.1,
+    "stations": [
+      [
+        0,
+        0
+      ],
+      [
+        0.025,
+        0.23
+      ],
+      [
+        0.05,
+        0.38
+      ],
+      [
+        0.1,
+        0.6
+      ],
+      [
+        0.15,
+        0.77
+      ],
+      [
+        0.2,
+        0.89
+      ],
+      [
+        0.25,
+        0.96
+      ],
+      [
+        0.32,
+        0.99
+      ],
+      [
+        0.42,
+        1
+      ],
+      [
+        0.5,
+        1
+      ],
+      [
+        0.6,
+        0.99
+      ],
+      [
+        0.7,
+        0.97
+      ],
+      [
+        0.76,
+        0.94
+      ],
+      [
+        0.82,
+        0.85
+      ],
+      [
+        0.87,
+        0.7
+      ],
+      [
+        0.92,
+        0.5
+      ],
+      [
+        0.96,
+        0.3
+      ],
+      [
+        0.985,
+        0.13
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "parts": {
+    "launch_track": {
+      "file": "parts/launch_track.stl",
+      "dimensions_mm": [
+        70.0,
+        16.0,
+        9.4
+      ],
+      "group": "Scout",
+      "quantity": 1
+    },
+    "pontoon": {
+      "file": "parts/pontoon.stl",
+      "dimensions_mm": [
+        41.664,
+        5.0,
+        7.8
+      ],
+      "group": "Scout",
+      "quantity": 2
+    },
+    "scout": {
+      "file": "parts/scout.stl",
+      "dimensions_mm": [
+        48.2,
+        72.0,
+        11.6
+      ],
+      "group": "Scout",
+      "quantity": 1
+    },
+    "propeller": {
+      "file": "parts/propeller.stl",
+      "dimensions_mm": [
+        15.2539,
+        8.5711,
+        3.2
+      ],
+      "group": "Scout",
+      "quantity": 1
+    },
+    "crane_base": {
+      "file": "parts/crane_base.stl",
+      "dimensions_mm": [
+        17.0,
+        17.0,
+        15.5
+      ],
+      "group": "Salvage crane",
+      "quantity": 1
+    },
+    "recovery_jib": {
+      "file": "parts/recovery_jib.stl",
+      "dimensions_mm": [
+        56.7,
+        37.7,
+        7.4
+      ],
+      "group": "Salvage crane",
+      "quantity": 1
+    },
+    "launch_hull": {
+      "file": "parts/launch_hull.stl",
+      "dimensions_mm": [
+        46.0,
+        14.0,
+        7.55
+      ],
+      "group": "Motor launch",
+      "quantity": 1
+    },
+    "launch_cabin": {
+      "file": "parts/launch_cabin.stl",
+      "dimensions_mm": [
+        17.0,
+        11.0,
+        9.9
+      ],
+      "group": "Motor launch",
+      "quantity": 1
+    },
+    "rescue_float": {
+      "file": "parts/rescue_float.stl",
+      "dimensions_mm": [
+        25.0,
+        14.0,
+        4.8
+      ],
+      "group": "Ship fittings",
+      "quantity": 4
+    },
+    "spark_screen": {
+      "file": "parts/spark_screen.stl",
+      "dimensions_mm": [
+        31.0,
+        26.0,
+        2.7
+      ],
+      "group": "Ship fittings",
+      "quantity": 2
+    },
+    "breakwater": {
+      "file": "parts/breakwater.stl",
+      "dimensions_mm": [
+        10.7517,
+        58.0,
+        6.5
+      ],
+      "group": "Ship fittings",
+      "quantity": 1
+    },
+    "hawse_lip": {
+      "file": "parts/hawse_lip.stl",
+      "dimensions_mm": [
+        10.0,
+        6.8,
+        2.2
+      ],
+      "group": "Ship fittings",
+      "quantity": 2
+    }
+  },
+  "instances": [
+    {
+      "id": "Refit launch_track 1",
+      "part": "launch_track",
+      "position_mm": [
+        575,
+        0,
+        38.7
+      ],
+      "rotation_deg": [
+        180,
+        0,
+        0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Refit pontoon 1",
+      "part": "pontoon",
+      "position_mm": [
+        575,
+        -6,
+        38.7
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Refit pontoon 2",
+      "part": "pontoon",
+      "position_mm": [
+        575,
+        6,
+        38.7
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Refit scout 1",
+      "part": "scout",
+      "position_mm": [
+        575,
+        0,
+        46.5
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Refit propeller 1",
+      "part": "propeller",
+      "position_mm": [
+        596.2,
+        0,
+        50.7
+      ],
+      "rotation_deg": [
+        0,
+        90,
+        0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Refit crane_base 1",
+      "part": "crane_base",
+      "position_mm": [
+        519,
+        -39,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Refit recovery_jib 1",
+      "part": "recovery_jib",
+      "position_mm": [
+        519,
+        -36.8,
+        15.5
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Refit launch_hull 1",
+      "part": "launch_hull",
+      "position_mm": [
+        526,
+        39,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Refit launch_cabin 1",
+      "part": "launch_cabin",
+      "position_mm": [
+        523,
+        39,
+        6.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Refit rescue_float 1",
+      "part": "rescue_float",
+      "position_mm": [
+        317,
+        -45,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Refit rescue_float 2",
+      "part": "rescue_float",
+      "position_mm": [
+        385,
+        -45,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Refit rescue_float 3",
+      "part": "rescue_float",
+      "position_mm": [
+        317,
+        45,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Refit rescue_float 4",
+      "part": "rescue_float",
+      "position_mm": [
+        385,
+        45,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Refit spark_screen 1",
+      "part": "spark_screen",
+      "position_mm": [
+        365,
+        0,
+        59
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Refit spark_screen 2",
+      "part": "spark_screen",
+      "position_mm": [
+        417,
+        0,
+        59
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "deck_mounted": false
+    },
+    {
+      "id": "Refit breakwater 1",
+      "part": "breakwater",
+      "position_mm": [
+        81,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Refit hawse_lip 1",
+      "part": "hawse_lip",
+      "position_mm": [
+        33.3,
+        -4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "deck_mounted": true
+    },
+    {
+      "id": "Refit hawse_lip 2",
+      "part": "hawse_lip",
+      "position_mm": [
+        33.3,
+        4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "deck_mounted": true
+    }
+  ],
+  "deck_mounts": [
+    {
+      "id": "Refit crane_base 1",
+      "footprint_mm": [
+        510.5,
+        -47.5,
+        527.5,
+        -30.5
+      ]
+    },
+    {
+      "id": "Refit launch_hull 1",
+      "footprint_mm": [
+        503.5,
+        32.5,
+        548.5,
+        45.5
+      ]
+    },
+    {
+      "id": "Refit rescue_float 1",
+      "footprint_mm": [
+        305.0,
+        -51.70000076293945,
+        329.0,
+        -38.29999923706055
+      ]
+    },
+    {
+      "id": "Refit rescue_float 2",
+      "footprint_mm": [
+        373.0,
+        -51.70000076293945,
+        397.0,
+        -38.29999923706055
+      ]
+    },
+    {
+      "id": "Refit rescue_float 3",
+      "footprint_mm": [
+        305.0,
+        38.29999923706055,
+        329.0,
+        51.70000076293945
+      ]
+    },
+    {
+      "id": "Refit rescue_float 4",
+      "footprint_mm": [
+        373.0,
+        38.29999923706055,
+        397.0,
+        51.70000076293945
+      ]
+    },
+    {
+      "id": "Refit breakwater 1",
+      "footprint_mm": [
+        79.0,
+        -29.0,
+        89.75172424316406,
+        29.0
+      ]
+    },
+    {
+      "id": "Refit hawse_lip 1",
+      "footprint_mm": [
+        28.299999237060547,
+        -7.400000095367432,
+        38.29999923706055,
+        -0.5999999046325684
+      ]
+    },
+    {
+      "id": "Refit hawse_lip 2",
+      "footprint_mm": [
+        28.299999237060547,
+        0.5999999046325684,
+        38.29999923706055,
+        7.400000095367432
+      ]
+    }
+  ]
+}

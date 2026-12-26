@@ -1,0 +1,130 @@
+{
+  "refit_sha256": "e0f47a7ca2fcbe2679ea5e625ec6a64ef0704f626f0d88b373bcd15d79aced79",
+  "new_instances": 18,
+  "existing_parts_and_fabrication": 211,
+  "poses_and_new_stl_match": true,
+  "method": "New against new and existing prints and fabricated items, shown pose only. World bounds overlap above 0.001 mm on all axes, exact Boolean volume below 0.001 cubic mm allowed.",
+  "pairs": [
+    {
+      "a": "Refit launch_track 1",
+      "b": "Y armor",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit launch_track 1",
+      "b": "Aft mast rigging -1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit launch_track 1",
+      "b": "Aft mast rigging 1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit pontoon 1",
+      "b": "Refit propeller 1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit pontoon 1",
+      "b": "Aft mast rigging -1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit pontoon 2",
+      "b": "Refit propeller 1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit pontoon 2",
+      "b": "Aft mast rigging 1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit scout 1",
+      "b": "Aft mast rigging -1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit scout 1",
+      "b": "Aft mast rigging 1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit propeller 1",
+      "b": "Aft mast rigging -1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit propeller 1",
+      "b": "Aft mast rigging 1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit launch_hull 1",
+      "b": "Refit launch_cabin 1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit launch_hull 1",
+      "b": "Rail run 535-614 1 z5.3",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit spark_screen 1",
+      "b": "Tripod stay -1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit spark_screen 1",
+      "b": "Tripod stay 1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit spark_screen 1",
+      "b": "Aft mast rigging -1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit spark_screen 1",
+      "b": "Aft mast rigging 1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit spark_screen 2",
+      "b": "Aft mast rigging -1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit spark_screen 2",
+      "b": "Aft mast rigging 1",
+      "volume_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "a": "Refit breakwater 1",
+      "b": "Hatch 95 0",
+      "volume_mm3": 0.0,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

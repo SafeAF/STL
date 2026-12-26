@@ -1,0 +1,400 @@
+{
+  "method": "Fresh process: independently parsed binary STL; welded at 0.00001 mm, bmesh topology + BVH. No physical print/fit proof.",
+  "blender": "3.4.1",
+  "parts": [
+    {
+      "part": "launch_track",
+      "file": "parts/launch_track.stl",
+      "sha256": "eeb5aeea86365e8df334b9b9acd12d9ae218aaf86b8fbb506d62a07895d1b1ee",
+      "triangles": 364,
+      "dimensions_mm": [
+        70.0,
+        16.0,
+        9.4
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 0,
+      "signed_volume_mm3": 2301.20479,
+      "bed_contact_mm2": 639.5,
+      "downward_area_above_45deg_mm2": 190.4048,
+      "nonadjacent_bvh_pairs": 0,
+      "bvh_pair_examples": [],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": true
+    },
+    {
+      "part": "pontoon",
+      "file": "parts/pontoon.stl",
+      "sha256": "9dbd55fe5613728518edaf1fc08b02cc8ac21b387cdac650d32c1dbc7876fe50",
+      "triangles": 126,
+      "dimensions_mm": [
+        41.664,
+        5.0,
+        7.8
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 0,
+      "signed_volume_mm3": 853.17524,
+      "bed_contact_mm2": 119.02,
+      "downward_area_above_45deg_mm2": 11.7951,
+      "nonadjacent_bvh_pairs": 0,
+      "bvh_pair_examples": [],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": true
+    },
+    {
+      "part": "scout",
+      "file": "parts/scout.stl",
+      "sha256": "1e9d802447654e1d73f05122174be60a932a16efdcefc8f38b304a530289ceb8",
+      "triangles": 1548,
+      "dimensions_mm": [
+        48.2,
+        72.0,
+        11.6
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 2,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 2,
+      "signed_volume_mm3": 4897.06997,
+      "bed_contact_mm2": 1310.7973,
+      "downward_area_above_45deg_mm2": 2.3231,
+      "nonadjacent_bvh_pairs": 2,
+      "bvh_pair_examples": [
+        [
+          65,
+          752
+        ],
+        [
+          65,
+          758
+        ]
+      ],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": false
+    },
+    {
+      "part": "propeller",
+      "file": "parts/propeller.stl",
+      "sha256": "45953cc82bb56ce597e136182c33c03e0c2e4ef4f0cb76439865c3b0a77bbc65",
+      "triangles": 436,
+      "dimensions_mm": [
+        3.8,
+        16.0,
+        3.2
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 0,
+      "signed_volume_mm3": 77.92791,
+      "bed_contact_mm2": 39.2,
+      "downward_area_above_45deg_mm2": 3.7059,
+      "nonadjacent_bvh_pairs": 0,
+      "bvh_pair_examples": [],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": true
+    },
+    {
+      "part": "crane_base",
+      "file": "parts/crane_base.stl",
+      "sha256": "2aed803b9effe492c4a9ddf4157b20744818c1f69df9d993c29dcdb9c0968120",
+      "triangles": 1244,
+      "dimensions_mm": [
+        17.0,
+        17.0,
+        15.5
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 0,
+      "signed_volume_mm3": 2307.34718,
+      "bed_contact_mm2": 226.6156,
+      "downward_area_above_45deg_mm2": 25.6369,
+      "nonadjacent_bvh_pairs": 0,
+      "bvh_pair_examples": [],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": true
+    },
+    {
+      "part": "recovery_jib",
+      "file": "parts/recovery_jib.stl",
+      "sha256": "52f3fcddb3e12ab4f13ff8d50bda34a1312a8525d67f86045d7f8eeaaed02352",
+      "triangles": 1736,
+      "dimensions_mm": [
+        56.7,
+        37.7,
+        7.4
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 0,
+      "signed_volume_mm3": 2594.75239,
+      "bed_contact_mm2": 567.7282,
+      "downward_area_above_45deg_mm2": 0,
+      "nonadjacent_bvh_pairs": 0,
+      "bvh_pair_examples": [],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": true
+    },
+    {
+      "part": "launch_hull",
+      "file": "parts/launch_hull.stl",
+      "sha256": "29eb40f185a86bdee854146377f8f7c9221b5113404d18e41f4937d738e90fd7",
+      "triangles": 440,
+      "dimensions_mm": [
+        46.0,
+        14.0,
+        7.55
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 0,
+      "signed_volume_mm3": 3147.50825,
+      "bed_contact_mm2": 513.617,
+      "downward_area_above_45deg_mm2": 52.949,
+      "nonadjacent_bvh_pairs": 0,
+      "bvh_pair_examples": [],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": true
+    },
+    {
+      "part": "launch_cabin",
+      "file": "parts/launch_cabin.stl",
+      "sha256": "73220924108b834160e53b6b641e3481feb3ec5c4ed631b5c3f176287e3cdad9",
+      "triangles": 894,
+      "dimensions_mm": [
+        17.0,
+        11.0,
+        9.9
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 0,
+      "signed_volume_mm3": 1080.73392,
+      "bed_contact_mm2": 129.88,
+      "downward_area_above_45deg_mm2": 34.871,
+      "nonadjacent_bvh_pairs": 0,
+      "bvh_pair_examples": [],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": true
+    },
+    {
+      "part": "rescue_float",
+      "file": "parts/rescue_float.stl",
+      "sha256": "d6557ac0ee22e66ac65128f50d8a2477cdf56fa023a2b77fbe5f2e1bb520769f",
+      "triangles": 666,
+      "dimensions_mm": [
+        25.0,
+        14.0,
+        4.8
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 0,
+      "signed_volume_mm3": 909.89811,
+      "bed_contact_mm2": 217.08,
+      "downward_area_above_45deg_mm2": 0,
+      "nonadjacent_bvh_pairs": 0,
+      "bvh_pair_examples": [],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": true
+    },
+    {
+      "part": "spark_screen",
+      "file": "parts/spark_screen.stl",
+      "sha256": "2d671e422205c8e03ad77d177afb65f41fcc6f415c89d456fc482c7933d3ab7b",
+      "triangles": 790,
+      "dimensions_mm": [
+        31.0,
+        26.0,
+        2.7
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 0,
+      "signed_volume_mm3": 625.21278,
+      "bed_contact_mm2": 327.2741,
+      "downward_area_above_45deg_mm2": 0,
+      "nonadjacent_bvh_pairs": 0,
+      "bvh_pair_examples": [],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": true
+    },
+    {
+      "part": "breakwater",
+      "file": "parts/breakwater.stl",
+      "sha256": "97bfb3b090d2c52ec09e18ec53050a4ca3b8dac1d3bc514835dccb94f88959e9",
+      "triangles": 148,
+      "dimensions_mm": [
+        10.75172,
+        58.0,
+        6.5
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 0,
+      "signed_volume_mm3": 905.8398,
+      "bed_contact_mm2": 154.3999,
+      "downward_area_above_45deg_mm2": 0,
+      "nonadjacent_bvh_pairs": 0,
+      "bvh_pair_examples": [],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": true
+    },
+    {
+      "part": "hawse_lip",
+      "file": "parts/hawse_lip.stl",
+      "sha256": "135493038d10a184066c55e917ca166ac7f00a594f60ac8d30024de45963eafa",
+      "triangles": 640,
+      "dimensions_mm": [
+        10.0,
+        6.8,
+        2.2
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 0,
+      "signed_volume_mm3": 84.43457,
+      "bed_contact_mm2": 41.5593,
+      "downward_area_above_45deg_mm2": 0,
+      "nonadjacent_bvh_pairs": 0,
+      "bvh_pair_examples": [],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": true
+    }
+  ],
+  "deck_bbox_clearances": [
+    {
+      "id": "Refit crane_base 1",
+      "conservative_bbox_edge_clearance_mm": 9.757,
+      "passed": true
+    },
+    {
+      "id": "Refit launch_hull 1",
+      "conservative_bbox_edge_clearance_mm": 10.189,
+      "passed": true
+    },
+    {
+      "id": "Refit rescue_float 1",
+      "conservative_bbox_edge_clearance_mm": 8.625,
+      "passed": true
+    },
+    {
+      "id": "Refit rescue_float 2",
+      "conservative_bbox_edge_clearance_mm": 8.274,
+      "passed": true
+    },
+    {
+      "id": "Refit rescue_float 3",
+      "conservative_bbox_edge_clearance_mm": 8.625,
+      "passed": true
+    },
+    {
+      "id": "Refit rescue_float 4",
+      "conservative_bbox_edge_clearance_mm": 8.274,
+      "passed": true
+    },
+    {
+      "id": "Refit breakwater 1",
+      "conservative_bbox_edge_clearance_mm": 9.468,
+      "passed": true
+    },
+    {
+      "id": "Refit hawse_lip 1",
+      "conservative_bbox_edge_clearance_mm": 12.694,
+      "passed": true
+    },
+    {
+      "id": "Refit hawse_lip 2",
+      "conservative_bbox_edge_clearance_mm": 12.694,
+      "passed": true
+    }
+  ],
+  "all_stls_passed": false,
+  "all_deck_footprints_inside_reference": true
+}

@@ -1,0 +1,22 @@
+{
+  "plate_sha256": "88a27f8b7e39adad5f40e6e86015045a3b6d78a0159a06605736104740bf64b3",
+  "triangles": 12586,
+  "connected_pieces": 18,
+  "contents": {
+    "scout": 1,
+    "breakwater": 1,
+    "recovery_jib": 1,
+    "crane_base": 1,
+    "launch_cabin": 1,
+    "launch_track": 1,
+    "propeller": 1,
+    "pontoon": 2,
+    "launch_hull": 1,
+    "rescue_float": 4,
+    "spark_screen": 2,
+    "hawse_lip": 2
+  },
+  "closed_consistent_edges": true,
+  "matches_individual_stls_within_mm": 3e-05,
+  "receipts_match": true
+}

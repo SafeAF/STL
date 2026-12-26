@@ -1,0 +1,690 @@
+{
+  "slicer": "1.3.0",
+  "profile": "../validation/ender3v2.ini",
+  "profile_sha256": "360894bde47d89f7d10db63a53483d9b4bd44186b14ad2d994a1ab0c541d92be",
+  "method": "All successor STL types sliced individually at 0.16 mm; positive XY extrusion paths checked against 220 x 220 x 250 mm envelope. This is not a support-success, feature-retention or physical-print certification.",
+  "parts": [
+    {
+      "part": "launch_track",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "./validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/launch_track.gcode",
+        "./parts/launch_track.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "eeb5aeea86365e8df334b9b9acd12d9ae218aaf86b8fbb506d62a07895d1b1ee",
+      "extrusion_layers": 82,
+      "extrusion_bounds_mm": [
+        [
+          68.593,
+          151.407
+        ],
+        [
+          95.593,
+          124.407
+        ],
+        [
+          0.2,
+          9.48
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 8279,
+      "support_extrusion_segments": 2926,
+      "gcode_sha256": "3b8f255d5a902a135648ad32c06fea334beb38dfeea96b8f7272dae11cb5bbbb",
+      "gcode_bytes": 721413,
+      "passed": true,
+      "filament_mm": 1352.5
+    },
+    {
+      "part": "pontoon",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "./validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/pontoon.gcode",
+        "./parts/pontoon.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "9dbd55fe5613728518edaf1fc08b02cc8ac21b387cdac650d32c1dbc7876fe50",
+      "extrusion_layers": 68,
+      "extrusion_bounds_mm": [
+        [
+          85.167,
+          134.646
+        ],
+        [
+          100.485,
+          119.515
+        ],
+        [
+          0.2,
+          7.88
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 3529,
+      "support_extrusion_segments": 1302,
+      "gcode_sha256": "3b7226e3244662a9a0970bdeb1d77ae31823fe4f681c81122361591e920049fd",
+      "gcode_bytes": 285425,
+      "passed": true,
+      "filament_mm": 345.5
+    },
+    {
+      "part": "scout",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "./validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/scout.gcode",
+        "./parts/scout.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "331c76e5283dcb242c7548d426d8f3539cc2e3bd28bfd4dfe61374cd95876515",
+      "extrusion_layers": 78,
+      "extrusion_bounds_mm": [
+        [
+          79.519,
+          141.819
+        ],
+        [
+          67.593,
+          152.407
+        ],
+        [
+          0.2,
+          11.56
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 16515,
+      "support_extrusion_segments": 664,
+      "gcode_sha256": "9f431475b132c5cbb1c75c4ebc2ebd624ec41a72627ea483365f94620c11b3be",
+      "gcode_bytes": 848622,
+      "passed": true,
+      "filament_mm": 1816.1
+    },
+    {
+      "part": "propeller",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "./validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/propeller.gcode",
+        "./parts/propeller.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "c1c03f2d44982e583de84930f8dda7c4f4946805e86c17fbdb7d04eb318ed9de",
+      "extrusion_layers": 22,
+      "extrusion_bounds_mm": [
+        [
+          96.024,
+          123.976
+        ],
+        [
+          99.361,
+          120.639
+        ],
+        [
+          0.2,
+          3.24
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 1547,
+      "support_extrusion_segments": 107,
+      "gcode_sha256": "a497efbca4d1e696067d256450334b7fc13d9770115abe158f5081a0d01c3861",
+      "gcode_bytes": 97501,
+      "passed": true,
+      "filament_mm": 46.8
+    },
+    {
+      "part": "crane_base",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "./validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/crane_base.gcode",
+        "./parts/crane_base.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "2aed803b9effe492c4a9ddf4157b20744818c1f69df9d993c29dcdb9c0968120",
+      "extrusion_layers": 145,
+      "extrusion_bounds_mm": [
+        [
+          95.101,
+          124.899
+        ],
+        [
+          95.101,
+          124.899
+        ],
+        [
+          0.2,
+          15.56
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 20851,
+      "support_extrusion_segments": 9652,
+      "gcode_sha256": "f98e83db904622281071330d5241fb25c1a6a7ab2ffe00c7f6a2f6a36109162d",
+      "gcode_bytes": 1526578,
+      "passed": true,
+      "filament_mm": 963.7
+    },
+    {
+      "part": "recovery_jib",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "./validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/recovery_jib.gcode",
+        "./parts/recovery_jib.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "52f3fcddb3e12ab4f13ff8d50bda34a1312a8525d67f86045d7f8eeaaed02352",
+      "extrusion_layers": 46,
+      "extrusion_bounds_mm": [
+        [
+          75.243,
+          144.757
+        ],
+        [
+          84.743,
+          135.244
+        ],
+        [
+          0.2,
+          7.4
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 18034,
+      "support_extrusion_segments": 0,
+      "gcode_sha256": "a21baed0bd8b064a2af82603512a4000b0d7b5f734799b68f8b4051dbef2a3a5",
+      "gcode_bytes": 925598,
+      "passed": true,
+      "filament_mm": 1018.9
+    },
+    {
+      "part": "launch_hull",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "./validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/launch_hull.gcode",
+        "./parts/launch_hull.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "29eb40f185a86bdee854146377f8f7c9221b5113404d18e41f4937d738e90fd7",
+      "extrusion_layers": 58,
+      "extrusion_bounds_mm": [
+        [
+          81.102,
+          138.907
+        ],
+        [
+          97.094,
+          122.906
+        ],
+        [
+          0.2,
+          7.56
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 5541,
+      "support_extrusion_segments": 1396,
+      "gcode_sha256": "c04ffaaf952ec85b3acdd4e419b73f8beb18753ba049c781f3da70e9a3fb084b",
+      "gcode_bytes": 366917,
+      "passed": true,
+      "filament_mm": 1030.8
+    },
+    {
+      "part": "launch_cabin",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "./validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/launch_cabin.gcode",
+        "./parts/launch_cabin.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "73220924108b834160e53b6b641e3481feb3ec5c4ed631b5c3f176287e3cdad9",
+      "extrusion_layers": 85,
+      "extrusion_bounds_mm": [
+        [
+          96.093,
+          123.907
+        ],
+        [
+          99.093,
+          120.907
+        ],
+        [
+          0.2,
+          9.96
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 6503,
+      "support_extrusion_segments": 1823,
+      "gcode_sha256": "cf4cdc2706ca2407e59bec13abaf9792bd15dcaf2dcffa7c46fd0ccca1f032ab",
+      "gcode_bytes": 458374,
+      "passed": true,
+      "filament_mm": 520.3
+    },
+    {
+      "part": "rescue_float",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "./validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/rescue_float.gcode",
+        "./parts/rescue_float.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "d6557ac0ee22e66ac65128f50d8a2477cdf56fa023a2b77fbe5f2e1bb520769f",
+      "extrusion_layers": 30,
+      "extrusion_bounds_mm": [
+        [
+          91.543,
+          128.457
+        ],
+        [
+          96.676,
+          123.324
+        ],
+        [
+          0.2,
+          4.84
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 5053,
+      "support_extrusion_segments": 0,
+      "gcode_sha256": "0fce1b4db73248a9936c17c4f42cb2ce37085e0af21fb214f66fd50ac729d07c",
+      "gcode_bytes": 275479,
+      "passed": true,
+      "filament_mm": 361.5
+    },
+    {
+      "part": "spark_screen",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "./validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/spark_screen.gcode",
+        "./parts/spark_screen.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "2d671e422205c8e03ad77d177afb65f41fcc6f415c89d456fc482c7933d3ab7b",
+      "extrusion_layers": 17,
+      "extrusion_bounds_mm": [
+        [
+          88.104,
+          131.896
+        ],
+        [
+          90.598,
+          129.402
+        ],
+        [
+          0.2,
+          2.76
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 4386,
+      "support_extrusion_segments": 0,
+      "gcode_sha256": "0cb7f74d3e4dfef8f3f2457cf8c966b48d9299591d8deecf7ed841f9df57bb2b",
+      "gcode_bytes": 248623,
+      "passed": true,
+      "filament_mm": 274.7
+    },
+    {
+      "part": "breakwater",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "./validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/breakwater.gcode",
+        "./parts/breakwater.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "97bfb3b090d2c52ec09e18ec53050a4ca3b8dac1d3bc514835dccb94f88959e9",
+      "extrusion_layers": 40,
+      "extrusion_bounds_mm": [
+        [
+          98.35,
+          121.747
+        ],
+        [
+          74.593,
+          145.407
+        ],
+        [
+          0.2,
+          6.44
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 3138,
+      "support_extrusion_segments": 0,
+      "gcode_sha256": "bd6ef3ade2e9b77091a60851038064df9d7b1887010f1297aa9cac438c8986ff",
+      "gcode_bytes": 175487,
+      "passed": true,
+      "filament_mm": 403.6
+    },
+    {
+      "part": "hawse_lip",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "./validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/hawse_lip.gcode",
+        "./parts/hawse_lip.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "135493038d10a184066c55e917ca166ac7f00a594f60ac8d30024de45963eafa",
+      "extrusion_layers": 14,
+      "extrusion_bounds_mm": [
+        [
+          98.607,
+          121.39
+        ],
+        [
+          100.196,
+          119.804
+        ],
+        [
+          0.2,
+          2.28
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 3558,
+      "support_extrusion_segments": 0,
+      "gcode_sha256": "5d4c859f41a1ecf3e3700039d792a18b51f62a1f39c734474ad33581cd9f7b57",
+      "gcode_bytes": 189034,
+      "passed": true,
+      "filament_mm": 44.8
+    },
+    {
+      "part": "complete_set",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "./validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/complete_set.gcode",
+        "./complete_set.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "88a27f8b7e39adad5f40e6e86015045a3b6d78a0159a06605736104740bf64b3",
+      "extrusion_layers": 164,
+      "extrusion_bounds_mm": [
+        [
+          14.966,
+          204.938
+        ],
+        [
+          30.093,
+          189.902
+        ],
+        [
+          0.2,
+          15.56
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 123963,
+      "support_extrusion_segments": 27962,
+      "gcode_sha256": "7f7c450ac4f06279faae64585ea74f6dd364c29086a86028594ae47cc1380939",
+      "gcode_bytes": 8019231,
+      "passed": true,
+      "filament_mm": 9966.9
+    }
+  ],
+  "all_passed": true,
+  "plate_mm": [
+    177.25389957427979,
+    147.0,
+    15.5
+  ],
+  "plate_footprints": [
+    {
+      "name": "scout",
+      "x": 0,
+      "y": 0,
+      "right": 48.20000076293945,
+      "top": 72.0,
+      "z": 11.600000381469727,
+      "model_layers": 72,
+      "last_model_z": 11.56
+    },
+    {
+      "name": "breakwater",
+      "x": 60,
+      "y": 6,
+      "right": 70.75172424316406,
+      "top": 64.0,
+      "z": 6.5,
+      "model_layers": 40,
+      "last_model_z": 6.44
+    },
+    {
+      "name": "recovery_jib",
+      "x": 82,
+      "y": 0,
+      "right": 138.70000076293945,
+      "top": 37.70000076293945,
+      "z": 7.399999618530273,
+      "model_layers": 46,
+      "last_model_z": 7.4
+    },
+    {
+      "name": "crane_base",
+      "x": 151,
+      "y": 0,
+      "right": 168.0,
+      "top": 17.0,
+      "z": 15.5,
+      "model_layers": 97,
+      "last_model_z": 15.56
+    },
+    {
+      "name": "launch_cabin",
+      "x": 151,
+      "y": 29,
+      "right": 168.0,
+      "top": 40.0,
+      "z": 9.90000057220459,
+      "model_layers": 62,
+      "last_model_z": 9.96
+    },
+    {
+      "name": "launch_track",
+      "x": 82,
+      "y": 56,
+      "right": 152.0,
+      "top": 72.0,
+      "z": 9.40000057220459,
+      "model_layers": 59,
+      "last_model_z": 9.48
+    },
+    {
+      "name": "propeller",
+      "x": 162,
+      "y": 59,
+      "right": 177.25389957427979,
+      "top": 67.5710802078247,
+      "z": 3.200000047683716,
+      "model_layers": 20,
+      "last_model_z": 3.24
+    },
+    {
+      "name": "pontoon",
+      "x": 0,
+      "y": 84,
+      "right": 41.66399955749512,
+      "top": 89.0,
+      "z": 7.800000190734863,
+      "model_layers": 49,
+      "last_model_z": 7.88
+    },
+    {
+      "name": "pontoon",
+      "x": 0,
+      "y": 100,
+      "right": 41.66399955749512,
+      "top": 105.0,
+      "z": 7.800000190734863,
+      "model_layers": 49,
+      "last_model_z": 7.88
+    },
+    {
+      "name": "launch_hull",
+      "x": 0,
+      "y": 116,
+      "right": 46.0,
+      "top": 130.0,
+      "z": 7.550000190734863,
+      "model_layers": 47,
+      "last_model_z": 7.56
+    },
+    {
+      "name": "rescue_float",
+      "x": 58,
+      "y": 84,
+      "right": 83.0,
+      "top": 98.0,
+      "z": 4.800000190734863,
+      "model_layers": 30,
+      "last_model_z": 4.84
+    },
+    {
+      "name": "rescue_float",
+      "x": 94,
+      "y": 84,
+      "right": 119.0,
+      "top": 98.0,
+      "z": 4.800000190734863,
+      "model_layers": 30,
+      "last_model_z": 4.84
+    },
+    {
+      "name": "rescue_float",
+      "x": 58,
+      "y": 109,
+      "right": 83.0,
+      "top": 123.0,
+      "z": 4.800000190734863,
+      "model_layers": 30,
+      "last_model_z": 4.84
+    },
+    {
+      "name": "rescue_float",
+      "x": 94,
+      "y": 109,
+      "right": 119.0,
+      "top": 123.0,
+      "z": 4.800000190734863,
+      "model_layers": 30,
+      "last_model_z": 4.84
+    },
+    {
+      "name": "spark_screen",
+      "x": 130,
+      "y": 84,
+      "right": 161.0,
+      "top": 110.0,
+      "z": 2.6999998092651367,
+      "model_layers": 17,
+      "last_model_z": 2.76
+    },
+    {
+      "name": "spark_screen",
+      "x": 130,
+      "y": 121,
+      "right": 161.0,
+      "top": 147.0,
+      "z": 2.6999998092651367,
+      "model_layers": 17,
+      "last_model_z": 2.76
+    },
+    {
+      "name": "hawse_lip",
+      "x": 58,
+      "y": 134,
+      "right": 68.0,
+      "top": 140.80000019073486,
+      "z": 2.200000047683716,
+      "model_layers": 14,
+      "last_model_z": 2.28
+    },
+    {
+      "name": "hawse_lip",
+      "x": 80,
+      "y": 134,
+      "right": 90.0,
+      "top": 140.80000019073486,
+      "z": 2.200000047683716,
+      "model_layers": 14,
+      "last_model_z": 2.28
+    }
+  ]
+}
