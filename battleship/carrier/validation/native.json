@@ -1,0 +1,11 @@
+{
+  "sha256": "f6539ebb553aa9f0f06481d14aeb642e4c38719dca09230e3713f4b47bbd9cd9",
+  "poses": 73,
+  "meshes": 24,
+  "wood": [
+    "hull",
+    "hangar",
+    "deck"
+  ],
+  "passed": true
+}

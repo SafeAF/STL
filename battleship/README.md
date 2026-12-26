@@ -4,6 +4,28 @@ A fictional WWII-inspired **physical display model** for the existing 28 x 4.75 
 
 ![Actual generated v0.2 geometry](renders/final/bow_three_quarter.png)
 
+## Fleet scale and wooden carrier dimensions
+
+**Use 1:260.57 for new ships and aircraft.** The 28-inch Chooch represents the 608-foot overall length listed for [USS Arizona by the U.S. Navy](https://www.history.navy.mil/research/histories/ship-histories/danfs/a/arizona-battleship-no-39-ii.html). The exact divisor is 608 × 12 ÷ 28 = 260 4/7. Multiply full-size feet by **1.16974** for model millimeters, or by **28/608** for model inches. Slice the supplied STL files at **100% in millimeters**.
+
+This scale is based on length. Chooch keeps its original 4¾-inch beam, stylized fittings and three turrets. Arizona's listed 97 ft 1 in beam would scale to 4.47 inches. The [original 72 mm floatplane](flight_deck/README.md) stays available. The new [42 mm spotter](carrier/parts/spotter.stl) is the fleet-scale alternative for that track. Use its floats and saddle from [plate 02](carrier/plates/02_aviation_extras.stl).
+
+### Build a companion light carrier
+
+The [carrier and air group](carrier/README.md) use a **separate wooden hull**. The model is inspired by [USS Independence, CVL-22](https://www.history.navy.mil/research/histories/ship-histories/danfs/i/independence-iv.html). Her listed length of 622 ft 6 in and beam of 71 ft 6 in set the hull size. The [briefing on the ship's conversion](https://gpsana.org/?p=2881) gives a 552 ft flight deck averaging about 73 ft wide. The model uses that width for the straight middle section. The profile, hangar block, thicknesses and deck number 28 are choices for this fictional wooden build.
+
+Cut **one of each**, using the [full-size Letter patterns and paint plan](carrier/output/pdf/carrier_patterns.pdf). Dimensions are finished length × maximum width × thickness. Start with stock wide enough for the finished shapes. A true 3½-inch-wide board covers both widths.
+
+| Wood piece | Millimeters | Inches | Position measured from hull bow |
+|---|---|---|---|
+| Lower hull | 728.2 × 83.6 × 19.05 | 28.669 × 3.291 × ¾ | X = 0, pointed bow, broad stern |
+| Hangar block | 560 × 61 × 28.575 | 22.047 × 2.402 × 1⅛ | X = 84.10 mm (3.311 in) |
+| Flight deck | 645.7 × 85.4 × 3.175 | 25.421 × 3.362 × ⅛ | X = 41.25 mm (1.624 in) |
+
+Center all three pieces on both axes. The finished wooden stack is 2 inches high. The deck overhangs the hangar **12.2 mm on each side** for the printed shelves. Leave those edges square. The front corners of the hangar project slightly beyond the narrowing hull. Dry-fit the shelves before gluing. Print pages 2–4 at actual size and check each 100 mm bar before cutting.
+
+[Start with the eight aircraft and four vehicles](carrier/plates/01_air_wing.stl) · [View the assembled carrier](carrier/renders/carrier.png) · [See the print order and assembly details](carrier/README.md)
+
 ## Start here
 
 - Open [models/battleship.blend](models/battleship.blend). The assembled scene includes individually named components, linked editable print masters, actual metal fabrication references, studio lighting and seven cameras. A separate `EXPLODED - assembly order` scene uses the same component meshes.

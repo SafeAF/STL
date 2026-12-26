@@ -1,0 +1,54 @@
+{
+  "01_air_wing": {
+    "sha256": "d57ac33ec3af38a19ccc843f20a8e80a0adfa28e32f25efa150573afcfc8aebe",
+    "triangles": 18262,
+    "contents": {
+      "fighter": 2,
+      "avenger": 2,
+      "folded": 4,
+      "tractor": 2,
+      "fuel_cart": 1,
+      "rescue_truck": 1
+    },
+    "pieces": 12
+  },
+  "02_aviation_extras": {
+    "sha256": "deac2aa9e2227bbd040d9d726d480eae024da76ddaee9cf5dc99237aa5562770",
+    "triangles": 16442,
+    "contents": {
+      "twin": 1,
+      "spotter": 1,
+      "main_float": 1,
+      "tip_float": 2,
+      "saddle": 1,
+      "gear": 9,
+      "propeller": 11
+    },
+    "pieces": 26
+  },
+  "03_island": {
+    "sha256": "6d9b7491160029ee01063ecdc9e1b0c338527c75551e72b85486dbfcde6f753c",
+    "triangles": 13212,
+    "contents": {
+      "island_shelf": 1,
+      "island": 1,
+      "stack_shelf": 1,
+      "bridge": 1,
+      "flight_control": 1,
+      "mast": 1,
+      "radar": 1,
+      "uptake": 4,
+      "gallery": 4,
+      "lamp_tub": 8
+    },
+    "pieces": 23
+  },
+  "04_hangar": {
+    "sha256": "d6f1c0849bcc2b92d52b9b5cb6e07e700cb0c6a92266214c9b54aeb7738fbe86",
+    "triangles": 3024,
+    "contents": {
+      "shutters": 12
+    },
+    "pieces": 12
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "slicer": "1.3.0",
+  "profile": "../validation/ender3v2.ini",
+  "profile_sha256": "360894bde47d89f7d10db63a53483d9b4bd44186b14ad2d994a1ab0c541d92be",
+  "method": "All successor STL types sliced individually at 0.16 mm; positive XY extrusion paths checked against 220 x 220 x 250 mm envelope. This is not a support-success, feature-retention or physical-print certification.",
+  "parts": [
+    {
+      "part": "01_air_wing",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/01_air_wing.gcode",
+        "./plates/01_air_wing.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "d57ac33ec3af38a19ccc843f20a8e80a0adfa28e32f25efa150573afcfc8aebe",
+      "extrusion_layers": 153,
+      "extrusion_bounds_mm": [
+        [
+          29.516,
+          190.338
+        ],
+        [
+          21.393,
+          199.469
+        ],
+        [
+          0.2,
+          15.24
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 151019,
+      "support_extrusion_segments": 30257,
+      "gcode_sha256": "0a9f77f6edb78ec2447dde1c810349c7f3438056ee11862dfde30ae46aef68bd",
+      "gcode_bytes": 10313426,
+      "passed": true,
+      "filament_mm": 12879.4
+    },
+    {
+      "part": "avenger",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/avenger.gcode",
+        "./parts/avenger.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "f973ee11c4873ab3ba775a8cfee462dc09550044cc8d9dfea854cd4d0e91d66f",
+      "extrusion_layers": 118,
+      "extrusion_bounds_mm": [
+        [
+          81.471,
+          140.338
+        ],
+        [
+          72.119,
+          147.881
+        ],
+        [
+          0.2,
+          13.64
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 18048,
+      "support_extrusion_segments": 1447,
+      "gcode_sha256": "040b2a3a1cbbbcebf18fdf397d6276b2c2201861fc56e9e333c1809c62ebfdfc",
+      "gcode_bytes": 1032712,
+      "passed": true,
+      "filament_mm": 1682.8
+    },
+    {
+      "part": "fighter",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/fighter.gcode",
+        "./parts/fighter.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "3156c39a18b1aeac1f2b8ac44e72d610f9114e2019b30b2ee3bc767541cee0ec",
+      "extrusion_layers": 83,
+      "extrusion_bounds_mm": [
+        [
+          83.805,
+          136.049
+        ],
+        [
+          78.541,
+          141.459
+        ],
+        [
+          0.2,
+          9.64
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 11993,
+      "support_extrusion_segments": 690,
+      "gcode_sha256": "fa66edefc7bc9f557b0eb202df9d8b98eb104fecae3ee21ccd6a5aa005b7131c",
+      "gcode_bytes": 670030,
+      "passed": true,
+      "filament_mm": 1002.9
+    },
+    {
+      "part": "folded",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/folded.gcode",
+        "./parts/folded.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "4d470905e86908e7fdb11db255f48f532b6e06f77b4969fdcc185a6e5d5c0b4e",
+      "extrusion_layers": 130,
+      "extrusion_bounds_mm": [
+        [
+          83.805,
+          136.049
+        ],
+        [
+          91.067,
+          128.933
+        ],
+        [
+          0.2,
+          15.24
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 12294,
+      "support_extrusion_segments": 2285,
+      "gcode_sha256": "65e1d3b1580fd7beaf64d03408caebec5ea6b43b60bb43e9ab2c37bbf81d320b",
+      "gcode_bytes": 881903,
+      "passed": true,
+      "filament_mm": 1069.6
+    },
+    {
+      "part": "fuel_cart",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/fuel_cart.gcode",
+        "./parts/fuel_cart.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "9516b312d8152c3f5127241e779f26aadc96563c874d6112b557e4024fb08013",
+      "extrusion_layers": 85,
+      "extrusion_bounds_mm": [
+        [
+          89.093,
+          130.907
+        ],
+        [
+          96.031,
+          123.969
+        ],
+        [
+          0.2,
+          12.52
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 9546,
+      "support_extrusion_segments": 781,
+      "gcode_sha256": "2001ff79ea7cbcff431bdce686cdc08af8181936aa2a7e81f1d6b409ba4df38e",
+      "gcode_bytes": 555454,
+      "passed": true,
+      "filament_mm": 702.5
+    },
+    {
+      "part": "rescue_truck",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/rescue_truck.gcode",
+        "./parts/rescue_truck.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "3f97aca7df0695ed6dcc5df83dbf87f3716de6adacd1541620c26d522ab5db1d",
+      "extrusion_layers": 118,
+      "extrusion_bounds_mm": [
+        [
+          89.443,
+          131.257
+        ],
+        [
+          96.031,
+          123.969
+        ],
+        [
+          0.2,
+          12.36
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 12238,
+      "support_extrusion_segments": 3405,
+      "gcode_sha256": "912acf4b19f1fe307d5288eb26c9d0e79192003ff8fb0bba5fb4e3ad1eb917b0",
+      "gcode_bytes": 875146,
+      "passed": true,
+      "filament_mm": 1053.7
+    },
+    {
+      "part": "tractor",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/tractor.gcode",
+        "./parts/tractor.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "47bea3940e2cced26fb6e22432695f251297c1d56b20bead08f34e9a99509b00",
+      "extrusion_layers": 108,
+      "extrusion_bounds_mm": [
+        [
+          94.443,
+          126.257
+        ],
+        [
+          96.031,
+          123.969
+        ],
+        [
+          0.2,
+          10.92
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 10209,
+      "support_extrusion_segments": 3251,
+      "gcode_sha256": "8b62c2001e9edc9b05377c261ec6b2745b5e2b727d2468e0a70c8cb8c00285ee",
+      "gcode_bytes": 777715,
+      "passed": true,
+      "filament_mm": 769.3
+    }
+  ],
+  "all_passed": true,
+  "piece_checks": [
+    {
+      "name": "fighter",
+      "model_layers": 60,
+      "last_model_z": 9.64
+    },
+    {
+      "name": "fighter",
+      "model_layers": 60,
+      "last_model_z": 9.64
+    },
+    {
+      "name": "avenger",
+      "model_layers": 85,
+      "last_model_z": 13.64
+    },
+    {
+      "name": "avenger",
+      "model_layers": 85,
+      "last_model_z": 13.64
+    },
+    {
+      "name": "folded",
+      "model_layers": 95,
+      "last_model_z": 15.24
+    },
+    {
+      "name": "folded",
+      "model_layers": 95,
+      "last_model_z": 15.24
+    },
+    {
+      "name": "folded",
+      "model_layers": 95,
+      "last_model_z": 15.24
+    },
+    {
+      "name": "folded",
+      "model_layers": 95,
+      "last_model_z": 15.24
+    },
+    {
+      "name": "tractor",
+      "model_layers": 68,
+      "last_model_z": 10.92
+    },
+    {
+      "name": "fuel_cart",
+      "model_layers": 78,
+      "last_model_z": 12.52
+    },
+    {
+      "name": "rescue_truck",
+      "model_layers": 77,
+      "last_model_z": 12.36
+    },
+    {
+      "name": "tractor",
+      "model_layers": 68,
+      "last_model_z": 10.92
+    }
+  ]
+}

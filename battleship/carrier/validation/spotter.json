@@ -1,0 +1,42 @@
+{
+ "method": "Reimported STLs. Gaps below 0.002 mm count as contact, intersections above 0.003 mm3 fail.",
+ "contacts": [
+  [
+   "track",
+   "saddle 01"
+  ],
+  [
+   "saddle 01",
+   "main_float 01"
+  ],
+  [
+   "main_float 01",
+   "spotter 01"
+  ],
+  [
+   "spotter 01",
+   "tip_float 01"
+  ],
+  [
+   "spotter 01",
+   "tip_float 02"
+  ],
+  [
+   "spotter 01",
+   "propeller 11"
+  ]
+ ],
+ "components": [
+  [
+   "main_float 01",
+   "propeller 11",
+   "saddle 01",
+   "spotter 01",
+   "tip_float 01",
+   "tip_float 02",
+   "track"
+  ]
+ ],
+ "interference": [],
+ "floating": []
+}

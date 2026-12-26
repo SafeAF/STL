@@ -1,0 +1,414 @@
+{
+ "method": "Reimported STLs. Gaps below 0.002 mm count as contact, intersections above 0.003 mm3 fail.",
+ "contacts": [
+  [
+   "hull",
+   "hangar"
+  ],
+  [
+   "hangar",
+   "deck"
+  ],
+  [
+   "hangar",
+   "island_shelf 01"
+  ],
+  [
+   "hangar",
+   "stack_shelf 01"
+  ],
+  [
+   "hangar",
+   "gallery 01"
+  ],
+  [
+   "hangar",
+   "gallery 02"
+  ],
+  [
+   "hangar",
+   "gallery 03"
+  ],
+  [
+   "hangar",
+   "gallery 04"
+  ],
+  [
+   "hangar",
+   "shutters 01"
+  ],
+  [
+   "hangar",
+   "shutters 02"
+  ],
+  [
+   "hangar",
+   "shutters 03"
+  ],
+  [
+   "hangar",
+   "shutters 04"
+  ],
+  [
+   "hangar",
+   "shutters 05"
+  ],
+  [
+   "hangar",
+   "shutters 06"
+  ],
+  [
+   "hangar",
+   "shutters 07"
+  ],
+  [
+   "hangar",
+   "shutters 08"
+  ],
+  [
+   "hangar",
+   "shutters 09"
+  ],
+  [
+   "hangar",
+   "shutters 10"
+  ],
+  [
+   "hangar",
+   "shutters 11"
+  ],
+  [
+   "hangar",
+   "shutters 12"
+  ],
+  [
+   "deck",
+   "gear 01"
+  ],
+  [
+   "deck",
+   "gear 02"
+  ],
+  [
+   "deck",
+   "gear 03"
+  ],
+  [
+   "deck",
+   "gear 04"
+  ],
+  [
+   "deck",
+   "gear 05"
+  ],
+  [
+   "deck",
+   "gear 06"
+  ],
+  [
+   "deck",
+   "gear 07"
+  ],
+  [
+   "deck",
+   "gear 08"
+  ],
+  [
+   "deck",
+   "tractor 01"
+  ],
+  [
+   "deck",
+   "fuel_cart 01"
+  ],
+  [
+   "deck",
+   "rescue_truck 01"
+  ],
+  [
+   "deck",
+   "tractor 02"
+  ],
+  [
+   "deck",
+   "island_shelf 01"
+  ],
+  [
+   "deck",
+   "stack_shelf 01"
+  ],
+  [
+   "deck",
+   "gallery 01"
+  ],
+  [
+   "deck",
+   "gallery 02"
+  ],
+  [
+   "deck",
+   "gallery 03"
+  ],
+  [
+   "deck",
+   "gallery 04"
+  ],
+  [
+   "fighter 01",
+   "gear 01"
+  ],
+  [
+   "fighter 01",
+   "propeller 01"
+  ],
+  [
+   "fighter 02",
+   "gear 02"
+  ],
+  [
+   "fighter 02",
+   "propeller 02"
+  ],
+  [
+   "folded 01",
+   "gear 03"
+  ],
+  [
+   "folded 01",
+   "propeller 03"
+  ],
+  [
+   "folded 02",
+   "gear 04"
+  ],
+  [
+   "folded 02",
+   "propeller 04"
+  ],
+  [
+   "folded 03",
+   "gear 05"
+  ],
+  [
+   "folded 03",
+   "propeller 05"
+  ],
+  [
+   "folded 04",
+   "gear 06"
+  ],
+  [
+   "folded 04",
+   "propeller 06"
+  ],
+  [
+   "avenger 01",
+   "gear 07"
+  ],
+  [
+   "avenger 01",
+   "propeller 07"
+  ],
+  [
+   "avenger 02",
+   "gear 08"
+  ],
+  [
+   "avenger 02",
+   "propeller 08"
+  ],
+  [
+   "twin 01",
+   "gear 09"
+  ],
+  [
+   "twin 01",
+   "propeller 09"
+  ],
+  [
+   "twin 01",
+   "propeller 10"
+  ],
+  [
+   "gear 09",
+   "table"
+  ],
+  [
+   "saddle 01",
+   "main_float 01"
+  ],
+  [
+   "saddle 01",
+   "table"
+  ],
+  [
+   "main_float 01",
+   "spotter 01"
+  ],
+  [
+   "spotter 01",
+   "tip_float 01"
+  ],
+  [
+   "spotter 01",
+   "tip_float 02"
+  ],
+  [
+   "spotter 01",
+   "propeller 11"
+  ],
+  [
+   "island_shelf 01",
+   "island 01"
+  ],
+  [
+   "island 01",
+   "bridge 01"
+  ],
+  [
+   "bridge 01",
+   "flight_control 01"
+  ],
+  [
+   "flight_control 01",
+   "mast 01"
+  ],
+  [
+   "mast 01",
+   "radar 01"
+  ],
+  [
+   "stack_shelf 01",
+   "uptake 01"
+  ],
+  [
+   "stack_shelf 01",
+   "uptake 02"
+  ],
+  [
+   "stack_shelf 01",
+   "uptake 03"
+  ],
+  [
+   "stack_shelf 01",
+   "uptake 04"
+  ],
+  [
+   "gallery 01",
+   "lamp_tub 01"
+  ],
+  [
+   "gallery 01",
+   "lamp_tub 02"
+  ],
+  [
+   "gallery 02",
+   "lamp_tub 03"
+  ],
+  [
+   "gallery 02",
+   "lamp_tub 04"
+  ],
+  [
+   "gallery 03",
+   "lamp_tub 05"
+  ],
+  [
+   "gallery 03",
+   "lamp_tub 06"
+  ],
+  [
+   "gallery 04",
+   "lamp_tub 07"
+  ],
+  [
+   "gallery 04",
+   "lamp_tub 08"
+  ]
+ ],
+ "components": [
+  [
+   "avenger 01",
+   "avenger 02",
+   "bridge 01",
+   "deck",
+   "fighter 01",
+   "fighter 02",
+   "flight_control 01",
+   "folded 01",
+   "folded 02",
+   "folded 03",
+   "folded 04",
+   "fuel_cart 01",
+   "gallery 01",
+   "gallery 02",
+   "gallery 03",
+   "gallery 04",
+   "gear 01",
+   "gear 02",
+   "gear 03",
+   "gear 04",
+   "gear 05",
+   "gear 06",
+   "gear 07",
+   "gear 08",
+   "hangar",
+   "hull",
+   "island 01",
+   "island_shelf 01",
+   "lamp_tub 01",
+   "lamp_tub 02",
+   "lamp_tub 03",
+   "lamp_tub 04",
+   "lamp_tub 05",
+   "lamp_tub 06",
+   "lamp_tub 07",
+   "lamp_tub 08",
+   "mast 01",
+   "propeller 01",
+   "propeller 02",
+   "propeller 03",
+   "propeller 04",
+   "propeller 05",
+   "propeller 06",
+   "propeller 07",
+   "propeller 08",
+   "radar 01",
+   "rescue_truck 01",
+   "shutters 01",
+   "shutters 02",
+   "shutters 03",
+   "shutters 04",
+   "shutters 05",
+   "shutters 06",
+   "shutters 07",
+   "shutters 08",
+   "shutters 09",
+   "shutters 10",
+   "shutters 11",
+   "shutters 12",
+   "stack_shelf 01",
+   "tractor 01",
+   "tractor 02",
+   "uptake 01",
+   "uptake 02",
+   "uptake 03",
+   "uptake 04"
+  ],
+  [
+   "gear 09",
+   "main_float 01",
+   "propeller 09",
+   "propeller 10",
+   "propeller 11",
+   "saddle 01",
+   "spotter 01",
+   "table",
+   "tip_float 01",
+   "tip_float 02",
+   "twin 01"
+  ]
+ ],
+ "interference": [],
+ "floating": []
+}
