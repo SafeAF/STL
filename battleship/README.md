@@ -2,7 +2,91 @@
 
 A fictional WWII-inspired **physical display model** for the existing 28 x 4.75 x 1.5 inch wooden hull. The hull reference remains 711.2 x 120.65 x 38.1 mm. Three triple main turrets, a layered armored bridge, two recessed funnels and twin secondary turrets combine with selected printed fittings and fabricated brass/wire detail. All armament is solid, decorative and nonfunctional.
 
+[Printable STLs](#printable-stls) · [Individual parts](#individual-parts) · [Fleet scale and wood dimensions](#fleet-scale-and-wooden-carrier-dimensions)
+
 ![Actual generated v0.2 geometry](renders/final/bow_three_quarter.png)
+
+## Printable STLs
+
+Slice at **100% in millimeters**. For the battleship, print the clearance coupon first, then use the parts list below. For a complete plate, print the linked file **once** and keep the supplied orientation. The individual files let you print spares or split a plate across several jobs.
+
+| Build | STL | Pieces | Contents |
+|---|---|---:|---|
+| Battleship | [Clearance coupon](parts/test_pieces/clearance_coupon.stl) | 1 | Test the fit before printing the turret sets |
+| Battleship | [Aviation refit](flight_deck/complete_set.stl) | 18 | Floatplane, track, crane, motor launch and deck fittings |
+| Destroyer and submarine | [Joint test](escorts/plates/00_joint_test.stl) | 2 | One tab and socket to test both ships |
+| Destroyer | [Complete destroyer](escorts/plates/01_destroyer.stl) | 9 | Three hull sections, five gun mounts and radar mast |
+| Submarine | [Complete submarine](escorts/plates/02_submarine.stl) | 3 | Bow, stern and conning tower |
+| Carrier | [01 Air wing](carrier/plates/01_air_wing.stl) | 12 | Eight aircraft and four vehicles |
+| Carrier and battleship | [02 Aviation extras](carrier/plates/02_aviation_extras.stl) | 26 | Twin-engine plane, smaller spotter, floats, saddle, landing gear and propellers |
+| Carrier | [03 Island](carrier/plates/03_island.stl) | 23 | Bridge, mast, radar, stacks, shelves, galleries and lights |
+| Carrier | [04 Hangar](carrier/plates/04_hangar.stl) | 12 | Shutter panels for both sides |
+
+### Individual parts
+
+<details>
+<summary>Battleship v0.2 · 105 installed pieces on the wooden hull</summary>
+
+Print each quantity below. Skip the three pivot pins if using metal pins. See the [bill of materials](BOM.md) for print orientations and the [build guide](BUILD.md) for assembly.
+
+| Group | Quantity × STL |
+|---|---|
+| Main battery | 3 × [main_turret](parts/turrets/main_turret.stl) · 9 × [main_barrel_solid](parts/turrets/main_barrel_solid.stl) · 2 × [barbette_low](parts/turrets/barbette_low.stl) · 1 × [barbette_high](parts/turrets/barbette_high.stl) · 3 × [pivot_pin](parts/turrets/pivot_pin.stl) |
+| Secondary battery | 4 × [secondary_turret](parts/turrets/secondary_turret.stl) · 8 × [secondary_barrel_solid](parts/turrets/secondary_barrel_solid.stl) |
+| Bridge | 1 × [deckhouse](parts/superstructure/deckhouse.stl) · 1 × [conning_level](parts/superstructure/conning_level.stl) · 1 × [bridge_level](parts/superstructure/bridge_level.stl) · 1 × [observation_deck](parts/superstructure/observation_deck.stl) · 1 × [wheelhouse](parts/superstructure/wheelhouse.stl) |
+| Directors and funnels | 1 × [director_pedestal](parts/superstructure/director_pedestal.stl) · 2 × [rangefinder](parts/superstructure/rangefinder.stl) · 1 × [aft_director_tower](parts/superstructure/aft_director_tower.stl) · 2 × [funnel_open](parts/funnels/funnel_open.stl) |
+| Mast and radar | 1 × [mast_foot](parts/superstructure/mast_foot.stl) · 1 × [mast_platform](parts/superstructure/mast_platform.stl) · 2 × [tripod_socket](parts/superstructure/tripod_socket.stl) · 1 × [radar_array](parts/superstructure/radar_array.stl) |
+| Anchoring and mooring | 1 × [anchor_windlass](parts/deck_fittings/anchor_windlass.stl) · 4 × [bollard_pair](parts/deck_fittings/bollard_pair.stl) · 4 × [mooring_cleat](parts/deck_fittings/mooring_cleat.stl) · 2 × [cable_reel](parts/deck_fittings/cable_reel.stl) |
+| Deck fittings | 5 × [deck_hatch](parts/deck_fittings/deck_hatch.stl) · 4 × [cowl_ventilator](parts/deck_fittings/cowl_ventilator.stl) · 1 × [skylight](parts/deck_fittings/skylight.stl) · 4 × [storage_locker](parts/deck_fittings/storage_locker.stl) |
+| Boats | 2 × [lifeboat](parts/deck_fittings/lifeboat.stl) · 2 × [boat_cradle](parts/deck_fittings/boat_cradle.stl) · 4 × [davit_socket](parts/deck_fittings/davit_socket.stl) |
+| Lights and mounts | 2 × [searchlight](parts/deck_fittings/searchlight.stl) · 4 × [light_aa_mount](parts/deck_fittings/light_aa_mount.stl) |
+| Rails and ladders | 18 × [railing_shoe](parts/deck_fittings/railing_shoe.stl) · 2 × [ladder_foot](parts/deck_fittings/ladder_foot.stl) |
+
+</details>
+
+<details>
+<summary>Battleship aviation refit · 18 pieces</summary>
+
+These parts are included in the [aviation refit](flight_deck/README.md). The smaller spotter on carrier plate 02 uses the same launch track.
+
+| Group | Quantity × STL |
+|---|---|
+| Floatplane | 1 × [scout](flight_deck/parts/scout.stl) · 2 × [pontoon](flight_deck/parts/pontoon.stl) · 1 × [propeller](flight_deck/parts/propeller.stl) · 1 × [launch_track](flight_deck/parts/launch_track.stl) |
+| Crane and launch | 1 × [crane_base](flight_deck/parts/crane_base.stl) · 1 × [recovery_jib](flight_deck/parts/recovery_jib.stl) · 1 × [launch_hull](flight_deck/parts/launch_hull.stl) · 1 × [launch_cabin](flight_deck/parts/launch_cabin.stl) |
+| Deck fittings | 4 × [rescue_float](flight_deck/parts/rescue_float.stl) · 2 × [spark_screen](flight_deck/parts/spark_screen.stl) · 2 × [hawse_lip](flight_deck/parts/hawse_lip.stl) · 1 × [breakwater](flight_deck/parts/breakwater.stl) |
+
+</details>
+
+<details>
+<summary>Destroyer, submarine and joint test</summary>
+
+See the [escort guide](escorts/README.md) for support settings and assembly order.
+
+| Group | Quantity × STL |
+|---|---|
+| Joint test | 1 × [test_tab](escorts/parts/test_tab.stl) · 1 × [test_socket](escorts/parts/test_socket.stl) |
+| Destroyer hull | 1 × [dd_bow](escorts/parts/dd_bow.stl) · 1 × [dd_mid](escorts/parts/dd_mid.stl) · 1 × [dd_stern](escorts/parts/dd_stern.stl) |
+| Destroyer fittings | 1 × [dd_mast](escorts/parts/dd_mast.stl) · 5 × [dd_mount](escorts/parts/dd_mount.stl) |
+| Submarine | 1 × [ss_bow](escorts/parts/ss_bow.stl) · 1 × [ss_stern](escorts/parts/ss_stern.stl) · 1 × [ss_sail](escorts/parts/ss_sail.stl) |
+
+</details>
+
+<details>
+<summary>Carrier and aircraft · 73 pieces</summary>
+
+The numbers match the [carrier plates](carrier/README.md). Quantities cover one full set.
+
+| Group | Quantity × STL |
+|---|---|
+| 01 Aircraft | 2 × [fighter](carrier/parts/fighter.stl) · 2 × [avenger](carrier/parts/avenger.stl) · 4 × [folded](carrier/parts/folded.stl) |
+| 01 Vehicles | 2 × [tractor](carrier/parts/tractor.stl) · 1 × [fuel_cart](carrier/parts/fuel_cart.stl) · 1 × [rescue_truck](carrier/parts/rescue_truck.stl) |
+| 02 Aircraft and floats | 1 × [twin](carrier/parts/twin.stl) · 1 × [spotter](carrier/parts/spotter.stl) · 1 × [main_float](carrier/parts/main_float.stl) · 2 × [tip_float](carrier/parts/tip_float.stl) · 1 × [saddle](carrier/parts/saddle.stl) |
+| 02 Gear and propellers | 9 × [gear](carrier/parts/gear.stl) · 11 × [propeller](carrier/parts/propeller.stl) |
+| 03 Island | 1 × [island_shelf](carrier/parts/island_shelf.stl) · 1 × [island](carrier/parts/island.stl) · 1 × [bridge](carrier/parts/bridge.stl) · 1 × [flight_control](carrier/parts/flight_control.stl) · 1 × [mast](carrier/parts/mast.stl) · 1 × [radar](carrier/parts/radar.stl) |
+| 03 Stacks and galleries | 1 × [stack_shelf](carrier/parts/stack_shelf.stl) · 4 × [uptake](carrier/parts/uptake.stl) · 4 × [gallery](carrier/parts/gallery.stl) · 8 × [lamp_tub](carrier/parts/lamp_tub.stl) |
+| 04 Hangar | 12 × [shutters](carrier/parts/shutters.stl) |
+
+</details>
 
 ## Fleet scale and wooden carrier dimensions
 
