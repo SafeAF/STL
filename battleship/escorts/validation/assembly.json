@@ -1,0 +1,98 @@
+{
+  "dd": {
+    "assembled_mm": [
+      440.11349,
+      46.39956,
+      84.0
+    ],
+    "contacts_mm3": [
+      [
+        "dd_bow 01",
+        "dd_mid 01",
+        0.0
+      ],
+      [
+        "dd_bow 01",
+        "dd_mount 01",
+        0.0
+      ],
+      [
+        "dd_bow 01",
+        "dd_mount 02",
+        0.0
+      ],
+      [
+        "dd_bow 01",
+        "dd_mast 01",
+        0.0
+      ],
+      [
+        "dd_mid 01",
+        "dd_stern 01",
+        0.0
+      ],
+      [
+        "dd_stern 01",
+        "dd_mount 03",
+        0.0
+      ],
+      [
+        "dd_stern 01",
+        "dd_mount 04",
+        0.0
+      ],
+      [
+        "dd_stern 01",
+        "dd_mount 05",
+        0.0
+      ]
+    ],
+    "interference": [],
+    "disconnected": [],
+    "passed": true
+  },
+  "ss": {
+    "assembled_mm": [
+      364.66547,
+      31.87533,
+      57.65
+    ],
+    "contacts_mm3": [
+      [
+        "ss_bow 01",
+        "ss_stern 01",
+        0.0
+      ],
+      [
+        "ss_bow 01",
+        "ss_sail 01",
+        0.0
+      ],
+      [
+        "ss_stern 01",
+        "ss_sail 01",
+        0.0
+      ]
+    ],
+    "interference": [],
+    "disconnected": [],
+    "passed": true
+  },
+  "test": {
+    "assembled_mm": [
+      28.0,
+      20.0,
+      11.0
+    ],
+    "contacts_mm3": [
+      [
+        "test_tab 01",
+        "test_socket 01",
+        0.0
+      ]
+    ],
+    "interference": [],
+    "disconnected": [],
+    "passed": true
+  }
+}

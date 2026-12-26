@@ -1,0 +1,284 @@
+{
+  "slicer": "1.3.0",
+  "profile": "../validation/ender3v2.ini",
+  "profile_sha256": "360894bde47d89f7d10db63a53483d9b4bd44186b14ad2d994a1ab0c541d92be",
+  "method": "All successor STL types sliced individually at 0.16 mm; positive XY extrusion paths checked against 220 x 220 x 250 mm envelope. This is not a support-success, feature-retention or physical-print certification.",
+  "parts": [
+    {
+      "part": "01_destroyer",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/01_destroyer.gcode",
+        "./plates/01_destroyer.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "0005cdbb6b74de121e57a6546f38f5fe4a35b101de4d9bff38149a73e976df7c",
+      "extrusion_layers": 551,
+      "extrusion_bounds_mm": [
+        [
+          5.08,
+          213.907
+        ],
+        [
+          10.593,
+          209.407
+        ],
+        [
+          0.2,
+          58.76
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 434109,
+      "support_extrusion_segments": 165950,
+      "gcode_sha256": "acc89be36c5d9397f5ae6dcca966499879120f2709fcd66e29de880fbb9fd6c5",
+      "gcode_bytes": 30671677,
+      "passed": true,
+      "filament_mm": 69173.9
+    },
+    {
+      "part": "dd_bow",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/dd_bow.gcode",
+        "./parts/dd_bow.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "925d436426834ed054dbcf979b84ffddec68c30ff43bd36c00d1a89d1694afec",
+      "extrusion_layers": 499,
+      "extrusion_bounds_mm": [
+        [
+          34.244,
+          192.407
+        ],
+        [
+          82.691,
+          137.309
+        ],
+        [
+          0.2,
+          58.76
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 96421,
+      "support_extrusion_segments": 28694,
+      "gcode_sha256": "fbb4e51e00f76b794129e8d91df90e035fb60a1139952b8e7acbd4cf4729bd1d",
+      "gcode_bytes": 6300571,
+      "passed": true,
+      "filament_mm": 19367.6
+    },
+    {
+      "part": "dd_mast",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/dd_mast.gcode",
+        "./parts/dd_mast.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "8fe7b3590b2ce82adc5ab8ffa080c8899043be20d743c6a7cdef3ed6fb2c0ac8",
+      "extrusion_layers": 24,
+      "extrusion_bounds_mm": [
+        [
+          88.593,
+          131.407
+        ],
+        [
+          80.093,
+          139.907
+        ],
+        [
+          0.2,
+          3.88
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 5055,
+      "support_extrusion_segments": 0,
+      "gcode_sha256": "96e03ff41a67a67d8f7ea4d8c7f148a20f74370ccf6013968a657e1ffb42232f",
+      "gcode_bytes": 323424,
+      "passed": true,
+      "filament_mm": 561.2
+    },
+    {
+      "part": "dd_mid",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/dd_mid.gcode",
+        "./parts/dd_mid.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "50c3c70e93588001963ce95d2f3081a258e1f374eaf8a7764ca6d81f3621146f",
+      "extrusion_layers": 487,
+      "extrusion_bounds_mm": [
+        [
+          25.434,
+          193.407
+        ],
+        [
+          82.473,
+          137.527
+        ],
+        [
+          0.2,
+          52.04
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 206685,
+      "support_extrusion_segments": 61380,
+      "gcode_sha256": "136a3569cef94821194418e468a4572c985c6023e2b4f93d05a2e01af11cb1c3",
+      "gcode_bytes": 13563857,
+      "passed": true,
+      "filament_mm": 25416.2
+    },
+    {
+      "part": "dd_mount",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/dd_mount.gcode",
+        "./parts/dd_mount.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "1ecae3ea3d58d3592a5afb887dfd93f3168c8b2da2d42c83403a9e7b632c0dc3",
+      "extrusion_layers": 115,
+      "extrusion_bounds_mm": [
+        [
+          87.31,
+          130.949
+        ],
+        [
+          95.624,
+          124.376
+        ],
+        [
+          0.2,
+          12.04
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 7127,
+      "support_extrusion_segments": 5949,
+      "gcode_sha256": "a5834a3ecb4404f6aa031bd5479ccf976807c470724140bb36b38ee93119f602",
+      "gcode_bytes": 750592,
+      "passed": true,
+      "filament_mm": 768.6
+    },
+    {
+      "part": "dd_stern",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/dd_stern.gcode",
+        "./parts/dd_stern.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "da411e456ce99c4a61a375a66a8e662173cc7ee5adfb6be4d317b71e4309aeba",
+      "extrusion_layers": 345,
+      "extrusion_bounds_mm": [
+        [
+          27.24,
+          191.464
+        ],
+        [
+          82.809,
+          137.192
+        ],
+        [
+          0.2,
+          40.36
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 89959,
+      "support_extrusion_segments": 30640,
+      "gcode_sha256": "68d3aaf8a7c1aae7684ea1cab558253226c86ad9447859b371aad366b7f662bf",
+      "gcode_bytes": 6168621,
+      "passed": true,
+      "filament_mm": 19832.1
+    }
+  ],
+  "all_passed": true,
+  "piece_checks": [
+    {
+      "name": "dd_bow",
+      "model_layers": 367,
+      "last_model_z": 58.76
+    },
+    {
+      "name": "dd_mid",
+      "model_layers": 325,
+      "last_model_z": 52.04
+    },
+    {
+      "name": "dd_stern",
+      "model_layers": 252,
+      "last_model_z": 40.36
+    },
+    {
+      "name": "dd_mast",
+      "model_layers": 24,
+      "last_model_z": 3.88
+    },
+    {
+      "name": "dd_mount",
+      "model_layers": 75,
+      "last_model_z": 12.04
+    },
+    {
+      "name": "dd_mount",
+      "model_layers": 75,
+      "last_model_z": 12.04
+    },
+    {
+      "name": "dd_mount",
+      "model_layers": 75,
+      "last_model_z": 12.04
+    },
+    {
+      "name": "dd_mount",
+      "model_layers": 75,
+      "last_model_z": 12.04
+    },
+    {
+      "name": "dd_mount",
+      "model_layers": 75,
+      "last_model_z": 12.04
+    }
+  ]
+}

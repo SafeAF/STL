@@ -1,0 +1,33 @@
+{
+  "00_joint_test": {
+    "sha256": "af3cab33f29e6eb025b9e7236c2d07b3f3d3c7b49ec841cd37eafd9ab416d957",
+    "triangles": 64,
+    "contents": {
+      "test_tab": 1,
+      "test_socket": 1
+    },
+    "pieces": 2
+  },
+  "01_destroyer": {
+    "sha256": "b06cc88592aaa45b4f40a0bb3a8ce23ff99612c6c0d1704a91357e1af6a31c84",
+    "triangles": 30250,
+    "contents": {
+      "dd_bow": 1,
+      "dd_mid": 1,
+      "dd_stern": 1,
+      "dd_mast": 1,
+      "dd_mount": 5
+    },
+    "pieces": 9
+  },
+  "02_submarine": {
+    "sha256": "ebae59b05d3b6f4fa49d41af8ab885623926c823d80e8afca3c78534519c1211",
+    "triangles": 14104,
+    "contents": {
+      "ss_bow": 1,
+      "ss_stern": 1,
+      "ss_sail": 1
+    },
+    "pieces": 3
+  }
+}

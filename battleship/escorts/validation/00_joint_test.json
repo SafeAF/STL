@@ -1,0 +1,135 @@
+{
+  "slicer": "1.3.0",
+  "profile": "../validation/ender3v2.ini",
+  "profile_sha256": "360894bde47d89f7d10db63a53483d9b4bd44186b14ad2d994a1ab0c541d92be",
+  "method": "All successor STL types sliced individually at 0.16 mm; positive XY extrusion paths checked against 220 x 220 x 250 mm envelope. This is not a support-success, feature-retention or physical-print certification.",
+  "parts": [
+    {
+      "part": "00_joint_test",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/00_joint_test.gcode",
+        "./plates/00_joint_test.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "af3cab33f29e6eb025b9e7236c2d07b3f3d3c7b49ec841cd37eafd9ab416d957",
+      "extrusion_layers": 69,
+      "extrusion_bounds_mm": [
+        [
+          80.093,
+          139.907
+        ],
+        [
+          93.593,
+          126.407
+        ],
+        [
+          0.2,
+          11.08
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 8368,
+      "support_extrusion_segments": 0,
+      "gcode_sha256": "b3536c95cb8580eb5930a9a7f9a5b60ec55fe1a7b119e7f284823c99703a76b6",
+      "gcode_bytes": 451680,
+      "passed": true,
+      "filament_mm": 1569.6
+    },
+    {
+      "part": "test_socket",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/test_socket.gcode",
+        "./parts/test_socket.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "3f01ac76f1a89aac3ccfaa474cf1da4365517d24bd0c4fc4911c539ad1b2e970",
+      "extrusion_layers": 69,
+      "extrusion_bounds_mm": [
+        [
+          96.593,
+          123.407
+        ],
+        [
+          93.593,
+          126.407
+        ],
+        [
+          0.2,
+          11.08
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 4450,
+      "support_extrusion_segments": 0,
+      "gcode_sha256": "40fa78c527365fa489344709bcaeda1a31fd945b818957af725f223c427dd2d0",
+      "gcode_bytes": 236593,
+      "passed": true,
+      "filament_mm": 725.8
+    },
+    {
+      "part": "test_tab",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "../validation/ender3v2.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/test_tab.gcode",
+        "./parts/test_tab.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "140a1ce6cbff18019ba5fc70a6bd7c31b1b35d64a2af5e7fc8750e6a6260e0d0",
+      "extrusion_layers": 69,
+      "extrusion_bounds_mm": [
+        [
+          92.593,
+          127.407
+        ],
+        [
+          93.593,
+          126.407
+        ],
+        [
+          0.2,
+          11.08
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 3927,
+      "support_extrusion_segments": 0,
+      "gcode_sha256": "09842f9e7be0428aa1e069b5da038649e3e9bb9cd0d486054c99fca296837fe7",
+      "gcode_bytes": 212318,
+      "passed": true,
+      "filament_mm": 844.0
+    }
+  ],
+  "all_passed": true,
+  "piece_checks": [
+    {
+      "name": "test_tab",
+      "model_layers": 69,
+      "last_model_z": 11.08
+    },
+    {
+      "name": "test_socket",
+      "model_layers": 69,
+      "last_model_z": 11.08
+    }
+  ]
+}

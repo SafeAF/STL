@@ -1,0 +1,178 @@
+{
+  "slicer": "1.3.0",
+  "profile": "validation/submarine.ini",
+  "profile_sha256": "c27cae0f308e1174e8581d89676874f9b63395944b3b7a99d8d266d8450ba4d1",
+  "method": "All successor STL types sliced individually at 0.16 mm; positive XY extrusion paths checked against 220 x 220 x 250 mm envelope. This is not a support-success, feature-retention or physical-print certification.",
+  "parts": [
+    {
+      "part": "02_submarine",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "validation/submarine.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/02_submarine.gcode",
+        "./plates/02_submarine.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "ebae59b05d3b6f4fa49d41af8ab885623926c823d80e8afca3c78534519c1211",
+      "extrusion_layers": 277,
+      "extrusion_bounds_mm": [
+        [
+          9.593,
+          210.407
+        ],
+        [
+          54.123,
+          165.907
+        ],
+        [
+          0.2,
+          44.36
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 174220,
+      "support_extrusion_segments": 0,
+      "gcode_sha256": "4fc3830edebd63527eb1cc657474b067b08f516dd045675c1934e73d5b99f9e5",
+      "gcode_bytes": 7982141,
+      "passed": true,
+      "filament_mm": 22915.2
+    },
+    {
+      "part": "ss_bow",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "validation/submarine.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/ss_bow.gcode",
+        "./parts/ss_bow.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "744b65af0ed3a5d642ee1280cbb3062c28e29575b9194d0745123d220021be31",
+      "extrusion_layers": 181,
+      "extrusion_bounds_mm": [
+        [
+          14.353,
+          210.407
+        ],
+        [
+          88.185,
+          131.815
+        ],
+        [
+          0.2,
+          29.0
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 60663,
+      "support_extrusion_segments": 0,
+      "gcode_sha256": "c85317971f736d182a3af6167f51679c2c2949d093c18c1b2a9bd7461f5da563",
+      "gcode_bytes": 2793116,
+      "passed": true,
+      "filament_mm": 9974.4
+    },
+    {
+      "part": "ss_sail",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "validation/submarine.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/ss_sail.gcode",
+        "./parts/ss_sail.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "d03aacdda6e65791a072b5a41171748cf145b8de1776e7a91087ce28882b533e",
+      "extrusion_layers": 277,
+      "extrusion_bounds_mm": [
+        [
+          69.593,
+          150.407
+        ],
+        [
+          97.093,
+          122.907
+        ],
+        [
+          0.2,
+          44.36
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 61440,
+      "support_extrusion_segments": 0,
+      "gcode_sha256": "311236356cac79926b476dd4654384df6be83ef16de666c6890091caf9dbe577",
+      "gcode_bytes": 2940826,
+      "passed": true,
+      "filament_mm": 3438.8
+    },
+    {
+      "part": "ss_stern",
+      "command": [
+        "slic3r",
+        "--no-gui",
+        "--load",
+        "validation/submarine.ini",
+        "--print-center",
+        "110,110",
+        "--output",
+        "./validation/slices/ss_stern.gcode",
+        "./parts/ss_stern.stl"
+      ],
+      "returncode": 0,
+      "stl_sha256": "ecfb09f5db6761f9236c3cab3953edf7cc28bd292604719621ccc04760aeba87",
+      "extrusion_layers": 102,
+      "extrusion_bounds_mm": [
+        [
+          11.26,
+          208.74
+        ],
+        [
+          88.185,
+          131.815
+        ],
+        [
+          0.2,
+          16.36
+        ]
+      ],
+      "out_of_envelope_segments": 0,
+      "model_extrusion_segments": 54869,
+      "support_extrusion_segments": 0,
+      "gcode_sha256": "420ab66a8398308c96cfbb84d63be3be4366118346521a6d564920d60d626577",
+      "gcode_bytes": 2491573,
+      "passed": true,
+      "filament_mm": 9601.4
+    }
+  ],
+  "all_passed": true,
+  "piece_checks": [
+    {
+      "name": "ss_bow",
+      "model_layers": 181,
+      "last_model_z": 29.0
+    },
+    {
+      "name": "ss_stern",
+      "model_layers": 102,
+      "last_model_z": 16.36
+    },
+    {
+      "name": "ss_sail",
+      "model_layers": 277,
+      "last_model_z": 44.36
+    }
+  ]
+}

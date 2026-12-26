@@ -1,0 +1,52 @@
+{
+  "test_tab": {
+    "layer_centers": 68,
+    "new_islands": []
+  },
+  "test_socket": {
+    "layer_centers": 68,
+    "new_islands": []
+  },
+  "dd_bow": {
+    "layer_centers": 367,
+    "new_islands": []
+  },
+  "dd_mid": {
+    "layer_centers": 325,
+    "new_islands": []
+  },
+  "dd_stern": {
+    "layer_centers": 252,
+    "new_islands": []
+  },
+  "dd_mount": {
+    "layer_centers": 75,
+    "new_islands": [
+      {
+        "z": 7.8,
+        "bounds": [
+          -20.1705,
+          -0.6816,
+          -19.532,
+          0.6816
+        ]
+      }
+    ]
+  },
+  "dd_mast": {
+    "layer_centers": 24,
+    "new_islands": []
+  },
+  "ss_bow": {
+    "layer_centers": 181,
+    "new_islands": []
+  },
+  "ss_stern": {
+    "layer_centers": 102,
+    "new_islands": []
+  },
+  "ss_sail": {
+    "layer_centers": 277,
+    "new_islands": []
+  }
+}

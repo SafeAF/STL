@@ -1,0 +1,144 @@
+{
+ "00_joint_test": {
+  "file": "plates/00_joint_test.stl",
+  "dimensions_mm": [
+   47.0,
+   20.0,
+   11.0
+  ],
+  "pieces": [
+   {
+    "name": "test_tab",
+    "x": 0,
+    "y": 0,
+    "right": 22.0,
+    "top": 20.0,
+    "z": 11.0
+   },
+   {
+    "name": "test_socket",
+    "x": 33,
+    "y": 0,
+    "right": 47.0,
+    "top": 20.0,
+    "z": 11.0
+   }
+  ]
+ },
+ "01_destroyer": {
+  "file": "plates/01_destroyer.stl",
+  "dimensions_mm": [
+   195.0,
+   186.0,
+   58.7
+  ],
+  "pieces": [
+   {
+    "name": "dd_bow",
+    "x": 0,
+    "y": 0,
+    "right": 152.0,
+    "top": 46.06638,
+    "z": 58.7
+   },
+   {
+    "name": "dd_mid",
+    "x": 0,
+    "y": 57,
+    "right": 154.0,
+    "top": 103.39956,
+    "z": 52.1
+   },
+   {
+    "name": "dd_stern",
+    "x": 0,
+    "y": 114,
+    "right": 150.11349,
+    "top": 159.61364,
+    "z": 40.4
+   },
+   {
+    "name": "dd_mast",
+    "x": 165,
+    "y": 0,
+    "right": 195.0,
+    "top": 47.0,
+    "z": 3.95
+   },
+   {
+    "name": "dd_mount",
+    "x": 0,
+    "y": 170,
+    "right": 30.44643,
+    "top": 186.0,
+    "z": 12.0
+   },
+   {
+    "name": "dd_mount",
+    "x": 41,
+    "y": 170,
+    "right": 71.44643,
+    "top": 186.0,
+    "z": 12.0
+   },
+   {
+    "name": "dd_mount",
+    "x": 82,
+    "y": 170,
+    "right": 112.44643,
+    "top": 186.0,
+    "z": 12.0
+   },
+   {
+    "name": "dd_mount",
+    "x": 123,
+    "y": 170,
+    "right": 153.44643,
+    "top": 186.0,
+    "z": 12.0
+   },
+   {
+    "name": "dd_mount",
+    "x": 164,
+    "y": 170,
+    "right": 194.44643,
+    "top": 186.0,
+    "z": 12.0
+   }
+  ]
+ },
+ "02_submarine": {
+  "file": "plates/02_submarine.stl",
+  "dimensions_mm": [
+   188.0,
+   100.0,
+   44.3
+  ],
+  "pieces": [
+   {
+    "name": "ss_bow",
+    "x": 0,
+    "y": 0,
+    "right": 188.0,
+    "top": 31.87533,
+    "z": 29.00707
+   },
+   {
+    "name": "ss_stern",
+    "x": 0,
+    "y": 43,
+    "right": 184.66547,
+    "top": 74.87533,
+    "z": 16.35
+   },
+   {
+    "name": "ss_sail",
+    "x": 0,
+    "y": 86,
+    "right": 68.0,
+    "top": 100.0,
+    "z": 44.3
+   }
+  ]
+ }
+}
