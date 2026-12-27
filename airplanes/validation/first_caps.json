@@ -1,0 +1,285 @@
+{
+  "method": "Fresh process: independently parsed binary STL; welded at 0.00001 mm, bmesh topology + BVH. No physical print/fit proof.",
+  "blender": "3.4.1",
+  "parts": [
+    {
+      "part": "fortress",
+      "file": "parts/fortress.stl",
+      "sha256": "ca58e8c299c4f8ba9557d750af721706df3cd1eeef3fe90b739b338884da3e75",
+      "triangles": 10902,
+      "dimensions_mm": [
+        86.95044,
+        121.3602,
+        22.61
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 4,
+      "signed_volume_mm3": 14189.34973,
+      "bed_contact_mm2": 166.7823,
+      "downward_area_above_45deg_mm2": 2608.4497,
+      "nonadjacent_bvh_pairs": 23,
+      "bvh_pair_examples": [
+        [
+          6398,
+          7379
+        ],
+        [
+          9439,
+          9547
+        ],
+        [
+          9439,
+          9548
+        ],
+        [
+          9524,
+          9546
+        ],
+        [
+          9524,
+          9547
+        ],
+        [
+          9524,
+          9548
+        ],
+        [
+          9524,
+          9549
+        ],
+        [
+          10128,
+          10149
+        ],
+        [
+          10128,
+          10151
+        ],
+        [
+          10258,
+          10279
+        ]
+      ],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": false
+    },
+    {
+      "part": "lightning",
+      "file": "parts/lightning.stl",
+      "sha256": "2050d897489500b458f780fb03d331c330ab6d86836df6a9b84d12816e818671",
+      "triangles": 7186,
+      "dimensions_mm": [
+        44.25504,
+        60.82632,
+        9.57
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 1,
+      "signed_volume_mm3": 2950.53177,
+      "bed_contact_mm2": 125.1693,
+      "downward_area_above_45deg_mm2": 596.3793,
+      "nonadjacent_bvh_pairs": 42,
+      "bvh_pair_examples": [
+        [
+          3651,
+          3673
+        ],
+        [
+          3651,
+          3681
+        ],
+        [
+          3668,
+          3672
+        ],
+        [
+          3668,
+          3673
+        ],
+        [
+          3668,
+          3674
+        ],
+        [
+          3668,
+          3681
+        ],
+        [
+          3668,
+          3682
+        ],
+        [
+          3669,
+          3673
+        ],
+        [
+          3670,
+          3673
+        ],
+        [
+          3670,
+          3674
+        ]
+      ],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": false
+    },
+    {
+      "part": "mustang",
+      "file": "parts/mustang.stl",
+      "sha256": "cab35515125cde8c9918358c636f93bbc10ac88d090d712bc35e91ac30755af3",
+      "triangles": 3380,
+      "dimensions_mm": [
+        37.72401,
+        43.28026,
+        10.45
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 0,
+      "signed_volume_mm3": 1455.45761,
+      "bed_contact_mm2": 58.916,
+      "downward_area_above_45deg_mm2": 205.6262,
+      "nonadjacent_bvh_pairs": 21,
+      "bvh_pair_examples": [
+        [
+          2301,
+          2308
+        ],
+        [
+          2301,
+          2309
+        ],
+        [
+          2304,
+          2307
+        ],
+        [
+          2304,
+          2308
+        ],
+        [
+          2304,
+          2309
+        ],
+        [
+          2304,
+          2311
+        ],
+        [
+          2636,
+          2647
+        ],
+        [
+          2642,
+          2644
+        ],
+        [
+          2642,
+          2646
+        ],
+        [
+          2642,
+          2647
+        ]
+      ],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": false
+    },
+    {
+      "part": "corsair",
+      "file": "parts/corsair.stl",
+      "sha256": "4f3cb009b1ac595bb5a324c4f60089313295ba3a36901fc13e519145459cbac4",
+      "triangles": 4002,
+      "dimensions_mm": [
+        39.38114,
+        47.9592,
+        11.51
+      ],
+      "min_z_mm": 0.0,
+      "connected_components": 1,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_errors": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "loose_edges": 0,
+      "stored_normal_errors": 2,
+      "signed_volume_mm3": 2115.06212,
+      "bed_contact_mm2": 32.1298,
+      "downward_area_above_45deg_mm2": 398.8356,
+      "nonadjacent_bvh_pairs": 30,
+      "bvh_pair_examples": [
+        [
+          2871,
+          2893
+        ],
+        [
+          2871,
+          2899
+        ],
+        [
+          2891,
+          2892
+        ],
+        [
+          2891,
+          2893
+        ],
+        [
+          2891,
+          2899
+        ],
+        [
+          2891,
+          2906
+        ],
+        [
+          3256,
+          3276
+        ],
+        [
+          3256,
+          3280
+        ],
+        [
+          3462,
+          3470
+        ],
+        [
+          3462,
+          3480
+        ]
+      ],
+      "fits_ender3v2": true,
+      "bounds_match_manifest": true,
+      "passed": false
+    }
+  ],
+  "deck_bbox_clearances": [],
+  "all_stls_passed": false,
+  "all_deck_footprints_inside_reference": true
+}

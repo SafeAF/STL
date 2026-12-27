@@ -1,0 +1,9 @@
+{
+  "plate_sha256": "850d200fbbe3512c34d5289356963230311c0ed6ef0344cc7605859cd69e465b",
+  "native_sha256": "f3c089810d46a30311e4984dad847afd4adf33adf1db198a971c07f763913d27",
+  "plate_triangles": 27460,
+  "independent_models": 4,
+  "plate_manifold": true,
+  "plate_nonadjacent_bvh_pairs": 0,
+  "native_matches": true
+}
